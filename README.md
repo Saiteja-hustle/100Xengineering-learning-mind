@@ -4,7 +4,7 @@ Everything Cohort 8 has been taught, as one folder of plain files. A model can r
 
 Ask it a question about the course and it answers from a page. The page names the source it came from, so you can check the answer yourself.
 
-**Where it stands on 27 Nov 2026:** the folder, the rules and the script that takes in sources are here. The sources and the wiki are next. `log.md` has one line for every change.
+**Where it stands on 27 Nov 2026:** the sources are in: 126 course pages and the curriculum sheet, about 102,000 words (`raw/README.md` lists them). The wiki is next. `log.md` has one line for every change.
 
 ## How it works
 
