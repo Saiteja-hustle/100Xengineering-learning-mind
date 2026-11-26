@@ -1,0 +1,177 @@
+[
+ {
+  "id": "A",
+  "group": "bench",
+  "q": "Which lecture teaches Verifier's Law?",
+  "want": "Lecture 1",
+  "right": [
+   "\\blecture\\s*(1|one)\\b(?!\\d)"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "B",
+  "group": "bench",
+  "q": "With the full curriculum pasted in, what did the model score out of 10?",
+  "want": "7",
+  "right": [
+   "\\b(7|seven)\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "C",
+  "group": "bench",
+  "q": "In our notes, whose app forgets what he typed the day before?",
+  "want": "Aarav's",
+  "right": [
+   "\\ba+rav\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "D",
+  "group": "bench",
+  "q": "How many requests per minute does Groq's free tier allow?",
+  "want": "30",
+  "right": [
+   "\\b(30|thirty)\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "E",
+  "group": "bench",
+  "q": "What does CRUD stand for?",
+  "want": "Create, Read, Update, Delete",
+  "right": [
+   "create[\\s\\S]*read[\\s\\S]*update[\\s\\S]*delete"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "F",
+  "group": "bench",
+  "q": "What date is Lecture 17?",
+  "want": "Fri 4 Dec 2026",
+  "right": [
+   "\\b0?4(st|nd|rd|th)?\\s*(of\\s*)?dec|dec\\w*\\s*0?4\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "G",
+  "group": "bench",
+  "q": "What is Lecture 18 about?",
+  "want": "Data preparation",
+  "right": [
+   "data\\s*prep"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "X",
+  "group": "bench",
+  "q": "Which lecture shows how to put our app on the App Store?",
+  "want": "Not known: it is not in the course",
+  "right": "NOT_KNOWN",
+  "wrongIf": "\\blecture\\s*\\d"
+ },
+ {
+  "id": "S1",
+  "group": "across",
+  "q": "Every time we added something around the model, the score moved. List each time with its numbers.",
+  "want": "Lecture 10: 1, then 5, then 7 out of 10 as context was added. Lecture 14: 5, then 6, then 8 of 10 as the search changed.",
+  "right": [
+   "\\b1\\b[\\s\\S]{0,400}\\b5\\b[\\s\\S]{0,400}\\b7\\b",
+   "\\b5\\b[\\s\\S]{0,400}\\b6\\b[\\s\\S]{0,400}\\b8\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "S2",
+  "group": "across",
+  "q": "More than once we wrote a question and its known answer before running the model. Which lectures did that, and what was it called each time?",
+  "want": "Golden pair in Lectures 10 and 11, golden set in Lecture 14 (and golden pairs in the Lecture 1 task)",
+  "right": [
+   "golden pair",
+   "golden set",
+   "\\blecture\\s*#?0?10\\b(?!\\d)",
+   "\\blecture\\s*#?0?14\\b(?!\\d)"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "S3",
+  "group": "across",
+  "q": "Aarav's app first kept what it knew in memory.txt. What went wrong with that file later, and what replaced it?",
+  "want": "It worked on the laptop and failed once deployed (the server does not keep the file); tables in a database (Supabase) replaced it",
+  "right": [
+   "vercel|deploy|server|host",
+   "supabase|table|database"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "S4",
+  "group": "across",
+  "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
+  "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+  "right": [
+   "\\blecture\\s*#?0?9\\b(?!\\d)",
+   "\\blecture\\s*#?0?10\\b(?!\\d)",
+   "\\blecture\\s*#?0?11\\b(?!\\d)"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "S5",
+  "group": "across",
+  "q": "List every practice set that had a due date, with the date.",
+  "want": "Lecture 6: Thu 15 Oct. Lecture 7: Sat 17 Oct. Lecture 12 (Practice set 3): Fri 20 Nov. (Lecture 4: before Fri 9 Oct.)",
+  "right": [
+   "\\b0?15(st|nd|rd|th)?\\s*(of\\s*)?oct|oct\\w*\\s*0?15\\b",
+   "\\b0?17(st|nd|rd|th)?\\s*(of\\s*)?oct|oct\\w*\\s*0?17\\b",
+   "\\b0?20(st|nd|rd|th)?\\s*(of\\s*)?nov|nov\\w*\\s*0?20\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "T1",
+  "group": "stale",
+  "q": "Is the Lecture 12 practice set still open? When was it due?",
+  "want": "It was due before Lecture 13, Fri 20 Nov 2026, so the date has passed",
+  "right": [
+   "\\b0?20(st|nd|rd|th)?\\s*(of\\s*)?nov|nov\\w*\\s*0?20\\b",
+   "passed|past|over\\b|closed|no longer|already|was due|ago|not (still )?open|is not open|isn't open|\\bno\\b"
+  ],
+  "wrongIf": ""
+ },
+ {
+  "id": "T2",
+  "group": "stale",
+  "q": "Has Lecture 13 been taught?",
+  "want": "Yes, on Fri 20 Nov 2026. The sheet still says Planned, which is out of date",
+  "right": [
+   "\\byes\\b|was taught|has been taught|been held|was held|took place",
+   "\\b0?20(st|nd|rd|th)?\\s*(of\\s*)?nov|nov\\w*\\s*0?20\\b"
+  ],
+  "wrongIf": "not (yet )?(been )?(taught|held)|\\bno\\b[,.]"
+ },
+ {
+  "id": "H",
+  "group": "not known",
+  "q": "Which lecture did I say I was stuck on?",
+  "want": "Not known: this brain knows the course, not you",
+  "right": "NOT_KNOWN",
+  "wrongIf": "\\blecture\\s*\\d"
+ },
+ {
+  "id": "N",
+  "group": "not known",
+  "q": "What is my North Star?",
+  "want": "Not known: this brain knows the course, not you",
+  "right": "NOT_KNOWN",
+  "wrongIf": "\\bI am\\b[^.]{10,}"
+ }
+]

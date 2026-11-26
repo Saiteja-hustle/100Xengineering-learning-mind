@@ -42,7 +42,7 @@ If the answer is not there, it says "not known" and the question goes into `gaps
 | `wiki/` | Pages written from the sources: `lectures/`, `concepts/`, `threads/`, `how-to/` | A model, approved by a person |
 | `decisions/` | Why the course is taught the way it is. One dated file per decision | A person |
 | `eval/` | Questions with known answers, and the score after each change | A person writes the questions |
-| `tools/` | `ingest.py` copies pages into `raw/` | A person |
+| `tools/` | `ingest.py` copies pages into `raw/`. `lint.py` checks every wiki page against the rules and rebuilds `index.md` | A person |
 
 ## The rules, in short
 
