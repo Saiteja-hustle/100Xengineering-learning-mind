@@ -3,14 +3,14 @@
 Written by `tools/ingest.py`. Nobody edits these files, not a model and not a person.
 When a page changes on the site, the script replaces its copy here and git keeps the old one.
 
-Site commit `8454036`. The site has 163 published pages. 136 are in, 27 are left out.
-With the sheet that is 138 files and 123,980 words.
+Site commit `51f573a`. The site has 163 published pages. 136 are in, 27 are left out.
+With the sheet that is 138 files and 125,075 words.
 
 | Folder | Files | Words |
 | --- | --- | --- |
 | `course/` | 59 | 10,377 |
-| `lectures/` | 54 | 84,384 |
-| `practice/` | 23 | 25,335 |
+| `lectures/` | 54 | 85,448 |
+| `practice/` | 23 | 25,366 |
 | `sheet/` | 2 | 3,884 |
 
 ## What is in
@@ -87,7 +87,7 @@ With the sheet that is 138 files and 123,980 words.
 | [lectures/lecture-01-overview.md](lectures/lecture-01-overview.md) | [Orientation and State of AI 2026](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/) | 177 |
 | [lectures/lecture-02-notes.md](lectures/lecture-02-notes.md) | [Lecture Notes: What Is an Interface](https://100x-curriculum.vercel.app/c8/module-2/lecture-02-what-is-an-interface/notes) | 3,054 |
 | [lectures/lecture-02-overview.md](lectures/lecture-02-overview.md) | [What Is an Interface](https://100x-curriculum.vercel.app/c8/module-2/lecture-02-what-is-an-interface/) | 172 |
-| [lectures/lecture-03-notes-no-code.md](lectures/lecture-03-notes-no-code.md) | [Lecture Notes: PRD to UI design to frontend app](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes-no-code) | 2,626 |
+| [lectures/lecture-03-notes-no-code.md](lectures/lecture-03-notes-no-code.md) | [Lecture Notes: PRD to UI design to frontend app](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes-no-code) | 2,649 |
 | [lectures/lecture-03-notes.md](lectures/lecture-03-notes.md) | [Lecture Notes: Building UI, Design to Code](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes) | 2,884 |
 | [lectures/lecture-03-overview.md](lectures/lecture-03-overview.md) | [Building UI: Design to Deploy](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/) | 183 |
 | [lectures/lecture-04-key-safety.md](lectures/lecture-04-key-safety.md) | [Keys](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/key-safety) | 870 |
@@ -122,12 +122,12 @@ With the sheet that is 138 files and 123,980 words.
 | [lectures/lecture-11-notes.md](lectures/lecture-11-notes.md) | [Lecture Notes: Tool Calling and MCP, Part 2](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/notes) | 2,770 |
 | [lectures/lecture-11-overview.md](lectures/lecture-11-overview.md) | [Tool Calling and MCP, Part 2](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/) | 211 |
 | [lectures/lecture-11-second-app.md](lectures/lecture-11-second-app.md) | [Second App](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/second-app) | 71 |
-| [lectures/lecture-12-notes-no-code.md](lectures/lecture-12-notes-no-code.md) | [Lecture Notes: Building with tool calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes-no-code) | 2,984 |
+| [lectures/lecture-12-notes-no-code.md](lectures/lecture-12-notes-no-code.md) | [Lecture Notes: Building with tool calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes-no-code) | 3,077 |
 | [lectures/lecture-12-notes.md](lectures/lecture-12-notes.md) | [Lecture Notes: Building with Tool Calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes) | 1,283 |
 | [lectures/lecture-12-overview.md](lectures/lecture-12-overview.md) | [Building with Tool Calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/) | 274 |
 | [lectures/lecture-13-notes.md](lectures/lecture-13-notes.md) | [Lecture Notes: Retrieval-Augmented Generation](https://100x-curriculum.vercel.app/c8/module-2/lecture-13-retrieval-augmented-generation/notes) | 2,136 |
 | [lectures/lecture-13-overview.md](lectures/lecture-13-overview.md) | [Retrieval-Augmented Generation](https://100x-curriculum.vercel.app/c8/module-2/lecture-13-retrieval-augmented-generation/) | 254 |
-| [lectures/lecture-14-notes-no-code.md](lectures/lecture-14-notes-no-code.md) | [Lecture Notes: Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes-no-code) | 2,990 |
+| [lectures/lecture-14-notes-no-code.md](lectures/lecture-14-notes-no-code.md) | [Lecture Notes: Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes-no-code) | 3,938 |
 | [lectures/lecture-14-notes.md](lectures/lecture-14-notes.md) | [Lecture Notes: Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes) | 2,748 |
 | [lectures/lecture-14-overview.md](lectures/lecture-14-overview.md) | [Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/) | 269 |
 | [practice/checklist.md](practice/checklist.md) | [Lectures 9 to 12: Checklist](https://100x-curriculum.vercel.app/c8/module-2/checklist/) | 396 |
@@ -147,7 +147,7 @@ With the sheet that is 138 files and 123,980 words.
 | [practice/lecture-09-practice-set.md](practice/lecture-09-practice-set.md) | [Practice Set: Verify Your Own Job](https://100x-curriculum.vercel.app/c8/module-2/lecture-09-llms-from-first-principles/practice-set) | 815 |
 | [practice/lecture-10-office-hour.md](practice/lecture-10-office-hour.md) | [Office Hour: Your Sheet Is the Data](https://100x-curriculum.vercel.app/c8/module-2/lecture-10-tool-calling-and-mcp/office-hour) | 1,100 |
 | [practice/lecture-12-practice-set.md](practice/lecture-12-practice-set.md) | [Practice Set 3: Write the Code Behind the Bench](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/practice-set) | 304 |
-| [practice/lecture-14-office-hour.md](practice/lecture-14-office-hour.md) | [Office Hour: Your RAG app, part by part.](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/office-hour) | 1,350 |
+| [practice/lecture-14-office-hour.md](practice/lecture-14-office-hour.md) | [Office Hour: Your RAG app, part by part.](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/office-hour) | 1,381 |
 | [practice/practice-set-2-write-the-eval.md](practice/practice-set-2-write-the-eval.md) | [Practice Set 2: Write the Eval](https://100x-curriculum.vercel.app/c8/module-2/practice-set-2-write-the-eval/) | 255 |
 | [practice/what-to-build-aarav-example.md](practice/what-to-build-aarav-example.md) | [Aarav, Discovery to MVP](https://100x-curriculum.vercel.app/c8/module-2/what-to-build/aarav-example) | 2,020 |
 | [practice/what-to-build-assignment-1.md](practice/what-to-build-assignment-1.md) | [Assignment 1: First Proof](https://100x-curriculum.vercel.app/c8/module-2/what-to-build/assignment-1) | 1,349 |

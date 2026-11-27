@@ -5,8 +5,8 @@ file: c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes-no-code.ht
 lecture: 12
 about: Lecture notes · Lecture 12 · 14 November 2026 · No-code track
 taken: 2026-11-27
-site_commit: 0f4c65a
-words: 2984
+site_commit: 51f573a
+words: 3077
 ---
 
 # Design the tools first. Then connect one.
@@ -161,13 +161,16 @@ What your hands do, in order:
 
 1. **Install the right Antigravity.** The download page offers two: an app, and the coding tool (labelled IDE). Take the coding tool. Setup takes at least ten minutes.
 2. **Open a new window** on a new folder. The instructor used Gemini Flash as the LLM.
-3. **Ask for the connection.** Antigravity calls a connection a "plugin" on its screens, so the prompt uses that word. Type: `install Google Sheets plugin`
-4. **Sign in with Google** when it asks, once, and click Allow. A message then confirms that Google Sheets is installed and configured.
+3. **Ask for the connection.** Antigravity calls a connection a "plugin" on its screens, so the prompt uses that word. Type `/plugin search google sheets` (or `install Google Sheets plugin`), then click Install on the card that appears.
+4. **Sign in with Google**, once. Type `Connect my Google account`, open the link it gives you, pick your account and click Allow. A message then confirms that Google Sheets is installed and configured.
 5. **Make your own copy** of the shared order sheet (the link was shared in the session). Do not work in the shared one.
 6. **Share your copy.** Give editor access to the email you are signed in with in Antigravity, or set the link so anyone with it can edit.
 7. **Paste the sheet link** into the Antigravity chat. It fetches the sheet through the server.
-8. **See what the server offers.** Ask: `List all the actions that you can do with Google Sheets MCP.`
-9. **Ask the shop's questions.** "Who are the top customers?" "What is the highest sold product?" The second answer was kettles. The cancelled order was left out.
+8. **Check it is connected.** Type `/plugin list`, or ask: `List my recent Google Spreadsheets`. Your sheets come back.
+9. **See what the server offers.** Ask: `List all the actions that you can do with Google Sheets MCP.`
+10. **Ask the shop's questions.** "Who are the top customers?" "What is the highest sold product?" The second answer was kettles. The cancelled order was left out.
+
+The one-page quickstart for these steps is on the LMS, under Week 6, MCP Quickstart Guide. It also lists prompts to try on any sheet: create a sheet, add a header and two rows, append a row, read a sheet from its link, make the header bold, delete a row.
 
 Then one step further. The instructor asked Antigravity for a page that edits the sheet (his words, roughly):
 

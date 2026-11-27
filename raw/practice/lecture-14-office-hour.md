@@ -5,8 +5,8 @@ file: c8/module-2/lecture-14-building-rag-apps/office-hour.html
 lecture: 14
 about: Office hour · Tue 24 Nov 2026 · After Lecture 14 · Both tracks
 taken: 2026-11-27
-site_commit: 0f4c65a
-words: 1350
+site_commit: 51f573a
+words: 1381
 ---
 
 # Your RAG app, part by part.
@@ -58,6 +58,8 @@ From the room: "Why does Groq exist?" And in the practical's chat, some people t
 > Caption: Three parts, three jobs. The same gte-small handles the chunks once and every question after.
 
 When you ask a question, the same gte-small turns it into numbers. pgvector finds the closest chunks. The server sends them, with the question, to the LLM on Groq, which answers and cites the pages.
+
+The build guide for the car manual app names another small embedding model, all-MiniLM-L6-v2. Whichever one your app uses, the job is the same, and it does not come from Groq.
 
 Does pgvector do the chunking? No. It cuts nothing and converts nothing. It stores and it searches.
 

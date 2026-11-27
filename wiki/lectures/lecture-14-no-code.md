@@ -30,7 +30,8 @@ The room walked the Retrieval Bench, moved from one demo answer to a company's d
 - Pasting everything was refused: about 30,000 tokens asked for, and a free Groq key takes 8,000 a minute. [Notes, 02](../../raw/lectures/lecture-14-notes-no-code.md#02-seven-stations-on-the-retrieval-bench)
 - The search returns 20 chunks, and only 3 helped. The other 17 take up tokens. [Notes, 04](../../raw/lectures/lecture-14-notes-no-code.md#04-follow-one-question-through-the-app)
 - Chunk sizes to start from: 200 tokens with 20 repeated, 500 with 50, 1,000 with 100. [Notes, 06](../../raw/lectures/lecture-14-notes-no-code.md#06-cut-chunks-where-the-meaning-ends)
-- The car manual runs to about 114 pages. The plan takes 5 to 10 minutes. [Notes, 09](../../raw/lectures/lecture-14-notes-no-code.md#09-build-it-a-car-manual-you-can-question)
+- The car manual runs to 154 pages. A plan takes 5 to 10 minutes. [Notes, 09](../../raw/lectures/lecture-14-notes-no-code.md#09-build-it-a-car-manual-you-can-question)
+- The build guide has five prompts, printed in the notes: create the project, connect the services, load the manual automatically, build the question and answer flow, test before you trust it. The guide and the manual are on the LMS, under Week 7, RAG resources. [Notes, 09](../../raw/lectures/lecture-14-notes-no-code.md#09-build-it-a-car-manual-you-can-question)
 
 ## Words it introduced
 

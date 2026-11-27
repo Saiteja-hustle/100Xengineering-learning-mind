@@ -5,8 +5,8 @@ file: c8/module-2/lecture-03-building-ui/notes-no-code.html
 lecture: 3
 about: Lecture notes · Lecture 3 · 26 September 2026 · No-code track
 taken: 2026-11-27
-site_commit: 0f4c65a
-words: 2626
+site_commit: 51f573a
+words: 2649
 ---
 
 # Decide what it does, then draw it.
@@ -219,5 +219,7 @@ Do tonight what the room did, with your own idea from First Proof.
 1. Run the Discovery to PRD skill in Claude with your two First Proof files.
 2. Generate your screens in Stitch, then keep three things, change three and remove one.
 3. Build it in AI Studio and take a screenshot of it running.
+
+The instructor's salon files (the PRD, design.md and the Discovery to PRD skill) are on the LMS, under Week 1, PRD TO PRODUCT.
 
 You can outsource your thinking, but you cannot outsource your understanding.Next: the app leaves AI Studio and goes into Antigravity.
