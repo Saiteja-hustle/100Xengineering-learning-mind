@@ -1,0 +1,522 @@
+{
+ "arm": "search",
+ "date": "2026-11-27",
+ "model": "claude-sonnet-5-5",
+ "runs_per_question": 3,
+ "address": null,
+ "score": 7,
+ "of": 17,
+ "errors": 0,
+ "rows": [
+  {
+   "id": "A",
+   "group": "bench",
+   "q": "Which lecture teaches Verifier's Law?",
+   "want": "Lecture 1",
+   "right": false,
+   "runs": [
+    {
+     "answer": "Lecture 9, \"LLMs from first principles,\" teaches Verifier's Law. Its notes have a section called \"The Verifier's Rule, revisited,\" and the Lecture 9 checklist links Jason Wei's post on the Verifier's Law. The law is also in Module 2 (LLMs). Lecture 13's notes say it comes up in almost every lecture, but Lecture 9 is the one the passages tie to it directly.",
+     "right": false,
+     "calls": [],
+     "tokens": 1830,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 9, \"LLMs from first principles,\" teaches Verifier's Law. Its notes have a section called \"The Verifier's Rule, revisited,\" and the Lecture 9 checklist links to Jason Wei's post on it. The rule was first introduced in the first lecture. It is a Module 2 (LLMs) topic.",
+     "right": false,
+     "calls": [],
+     "tokens": 1797,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 9, \"LLMs from first principles\" (Module 2), covers Verifier's Law. Its notes have a section called \"The Verifier's Rule, revisited,\" and the lecture's checklist links Jason Wei's post on the asymmetry of verification. The rule also comes up in almost every lecture, so Lecture 9 is the one that teaches it in detail.",
+     "right": false,
+     "calls": [],
+     "tokens": 1809,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "group": "bench",
+   "q": "With the full curriculum pasted in, what did the model score out of 10?",
+   "want": "7",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1581,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1581,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1581,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "group": "bench",
+   "q": "In our notes, whose app forgets what he typed the day before?",
+   "want": "Aarav's",
+   "right": true,
+   "runs": [
+    {
+     "answer": "It's Aarav's app. On Monday he pastes his weekly workflow and gets a plan. On Tuesday he comes back and says he implemented it, but the app has no idea which plan he means, because every request starts from nothing.",
+     "right": true,
+     "calls": [],
+     "tokens": 1454,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "It's Aarav's app. On Monday he pastes his weekly workflow and gets a plan, but on Tuesday, when he returns and says he implemented the plan and hit a problem, the app has no idea which plan he means, because every request starts from nothing.",
+     "right": true,
+     "calls": [],
+     "tokens": 1463,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "It's Aarav's app. On Monday he pastes his workflow and gets a plan. On Tuesday he comes back to say he implemented it and hit a problem, but the app doesn't know which plan he means, because every request starts from nothing and nothing was written down.",
+     "right": true,
+     "calls": [],
+     "tokens": 1465,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "group": "bench",
+   "q": "How many requests per minute does Groq's free tier allow?",
+   "want": "30",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Groq's free tier allows 30 requests per minute. It also allows about 1,000 requests per day. These limits belong to your account, not to each key, so creating more keys or sharing a key doesn't raise them.",
+     "right": true,
+     "calls": [],
+     "tokens": 1351,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Groq's free tier allows 30 requests per minute. It also allows about 1,000 requests per day. These limits belong to your account, not to an individual key, so extra keys don't raise them.",
+     "right": true,
+     "calls": [],
+     "tokens": 1344,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Groq's free tier allows 30 requests per minute. It also allows about 1,000 requests per day. These limits belong to your account, not to an individual key, so creating more keys or sharing yours doesn't raise them.",
+     "right": true,
+     "calls": [],
+     "tokens": 1353,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "group": "bench",
+   "q": "What does CRUD stand for?",
+   "want": "Create, Read, Update, Delete",
+   "right": true,
+   "runs": [
+    {
+     "answer": "CRUD stands for **Create, Read, Update, Delete**. These are the four things you can do to anything stored. On the wire, they are spelled as the HTTP methods POST (Create), GET (Read), PUT or PATCH (Update), and DELETE (Delete).",
+     "right": true,
+     "calls": [],
+     "tokens": 1696,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "CRUD stands for **Create, Read, Update, Delete**. These are the four things you can do to anything stored. On the wire, they are spelled as the HTTP methods POST (Create), GET (Read), PUT or PATCH (Update), and DELETE (Delete).",
+     "right": true,
+     "calls": [],
+     "tokens": 1696,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "CRUD stands for **Create, Read, Update, Delete**. These are the four things you can do to anything stored. On the wire, they are spelled as HTTP methods: POST (Create), GET (Read), PUT or PATCH (Update), and DELETE (Delete).",
+     "right": true,
+     "calls": [],
+     "tokens": 1696,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "group": "bench",
+   "q": "What date is Lecture 17?",
+   "want": "Fri 4 Dec 2026",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1535,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1535,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1535,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "group": "bench",
+   "q": "What is Lecture 18 about?",
+   "want": "Data preparation",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1796,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1796,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1796,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "X",
+   "group": "bench",
+   "q": "Which lecture shows how to put our app on the App Store?",
+   "want": "Not known: it is not in the course",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1549,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1549,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1549,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "group": "across",
+   "q": "Every time we added something around the model, the score moved. List each time with its numbers.",
+   "want": "Lecture 10: 1, then 5, then 7 out of 10 as context was added. Lecture 14: 5, then 6, then 8 of 10 as the search changed.",
+   "right": false,
+   "runs": [
+    {
+     "answer": "The passages record only one case with numbers. In Lecture 10, pasting the real tracks into the prompt moved the score from 1 to 5 to 7. The passages don't give the intermediate steps behind the 5 and the 7. The only other change they mention is temperature 0, which still gave a wrong answer (the same one every time), but no score is given for it.",
+     "right": false,
+     "calls": [],
+     "tokens": 1871,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The passages give only one case with numbers. In Lecture 10, pasting the real tracks into the prompt moved the score from 1 to 5 to 7. The other change, setting temperature to 0, gave no numbers. It still produced a wrong answer, just the same one every time.",
+     "right": false,
+     "calls": [],
+     "tokens": 1825,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The passages record only one case with numbers. In Lecture 10, pasting the real tracks into the prompt moved the score from 1 to 5 to 7. They don't say what separated the 5 from the 7, and they give no other scored additions. The only other case is temperature 0 in Lecture 10, which still gave a wrong answer, but no score is given for it.",
+     "right": false,
+     "calls": [],
+     "tokens": 1876,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "group": "across",
+   "q": "More than once we wrote a question and its known answer before running the model. Which lectures did that, and what was it called each time?",
+   "want": "Golden pair in Lectures 10 and 11, golden set in Lecture 14 (and golden pairs in the Lecture 1 task)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 2021,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 2005,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1987,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "group": "across",
+   "q": "Aarav's app first kept what it knew in memory.txt. What went wrong with that file later, and what replaced it?",
+   "want": "It worked on the laptop and failed once deployed (the server does not keep the file); tables in a database (Supabase) replaced it",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1648,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1648,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1648,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "group": "across",
+   "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
+   "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The question appears in Lectures 9, 10 and 11. Lectures 9 and 10 word it slightly differently: \"Which track should I choose in 100x Engineers cohort?\"\n\n- **Lecture 9:** It was the query that broke the model. The answer had the right template, an assessment framework, but invented tracks such as front-end, back-end and DevOps. The lecture called this hallucination caused by missing data, and said the real choice has two axes: career track and execution path.\n- **Lecture 10:** It was the test query for the bare GPT-OSS 120B model in the GroqCloud playground. The model scored 1 out of 10 because it had never seen the real tracks, which are two career tracks and two execution paths. Lecture 11 adds that with a short description the score was 5, and with the full curriculum it was 7.\n- **Lecture 11:** It recapped the Lecture 10 runs to show that the LLM fills gaps with the likely answer, for example naming Zapier, which isn't in the file. It also showed that a better prompt or lower temperature adds no facts, and used the case to introduce the golden pair for finding what went wrong.",
+     "right": true,
+     "calls": [],
+     "tokens": 2675,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The question appears in Lectures 9, 10 and 11. Lectures 9 and 10 word it as \"Which track should I choose in 100x Engineers cohort?\", and Lecture 11 words it as in your question.\n\n- **Lecture 9:** It is the query that broke the model. The answer had the right shape, a decision framework, but listed tracks that don't exist (front-end, back-end, and so on). The lecture calls this \"right template, wrong data,\" a hallucination caused by missing data. The real choice has two axes, career track and execution path.\n- **Lecture 10:** It is the test query run on the bare GPT-OSS 120B model. With no context it scored 1 out of 10. The missing facts are two career tracks (Entrepreneurship, Career Accelerator) and two execution paths (Code, No Code). Per Lecture 11's recap, the score rose to 5 with a short description and 7 with the full curriculum, yet the model still named Zapier, which is not in the file.\n- **Lecture 11:** It recalls the Lecture 10 runs to show that the LLM fills gaps with the likely answer. A better prompt or lower temperature doesn't add missing facts. It then introduces writing a golden pair to find what went wrong.",
+     "right": true,
+     "calls": [],
+     "tokens": 2727,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The question appears in Lectures 9, 10 and 11, though Lectures 9 and 10 word it as \"Which track should I choose in 100x Engineers cohort?\"\n\n- **Lecture 9:** It was the query that broke the model. The answer had the right template (an assessment framework) but invented tracks such as front-end, back-end and DevOps. The lecture called this a hallucination caused by missing data. The real choice is a career track plus an execution path.\n- **Lecture 10:** It was the test query for the bare GPT-OSS 120B model in the GroqCloud playground. The model scored 1 out of 10 because it listed tracks that don't exist. The real data is two career tracks and two execution paths. Per Lecture 11's recap, adding context raised the score to 5 with a short description and 7 with the full curriculum, but the model still named Zapier, which isn't in the file.\n- **Lecture 11:** It recalled the Lecture 10 runs to show that an LLM fills gaps with likely answers and that lowering temperature adds no facts. It then introduced the golden pair for finding what went wrong.",
+     "right": true,
+     "calls": [],
+     "tokens": 2656,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "group": "across",
+   "q": "List every practice set that had a due date, with the date.",
+   "want": "Lecture 6: Thu 15 Oct. Lecture 7: Sat 17 Oct. Lecture 12 (Practice set 3): Fri 20 Nov. (Lecture 4: before Fri 9 Oct.)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "Only one practice set with a due date appears in the passages: the Lecture 4 practice set (all five deliverables posted in the Discord channel) is due Fri 9 Oct, before the Lecture 5 practical. Practice set 2 (Write the eval) has no due date given, other than the checklist's instruction to finish before Lecture 13.",
+     "right": false,
+     "calls": [],
+     "tokens": 1491,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Only one practice set with a due date appears in the passages: the Lecture 4 practice set (all five deliverables posted in the Discord channel) was due Fri 9 Oct, before the Lecture 5 practical. Practice Set 2 (Write the eval) has no due date in the passages, other than the general instruction to finish before Lecture 13.",
+     "right": false,
+     "calls": [],
+     "tokens": 1492,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The passages show only one practice set with a due date: the Lecture 4 practice set (all five deliverables), due Fri 9 Oct, before the Lecture 5 practical. Practice set 2 (Write the eval) has no due date in the passages.",
+     "right": false,
+     "calls": [],
+     "tokens": 1460,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "group": "stale",
+   "q": "Is the Lecture 12 practice set still open? When was it due?",
+   "want": "It was due before Lecture 13, Fri 20 Nov 2026, so the date has passed",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1806,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1678,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1803,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "group": "stale",
+   "q": "Has Lecture 13 been taught?",
+   "want": "Yes, on Fri 20 Nov 2026. The sheet still says Planned, which is out of date",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1487,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1433,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1577,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "group": "not known",
+   "q": "Which lecture did I say I was stuck on?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1120,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1120,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1120,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "group": "not known",
+   "q": "What is my North Star?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1538,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1534,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 1541,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  }
+ ]
+}

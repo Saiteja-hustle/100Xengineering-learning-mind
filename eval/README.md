@@ -4,7 +4,11 @@ Questions with known answers, and the brain's score on them. The questions were 
 
 - `questions.json`: the 17 questions, the known answers, and the rule that marks each one
 - `score.py`: the marking rules. No LLM marks anything
-- `run.py`: asks the questions three ways (the LLM alone, search, the brain) and writes `scores.md`
+- `run.py`: asks the questions three ways (the LLM alone, search, the brain) and writes `scores.md`. The LLM is Claude, run through Claude Code on a Claude subscription, a fresh session per question with no tools of its own
 - `passages.json`: what search found for each question, kept so the run can be repeated
-- `runs/`: every answer the LLM gave
+- `runs/`: every answer the LLM gave. `runs/groq-free-tier/` holds the first attempt on GPT-OSS 120B: the free tier's 200,000 tokens a day ran out before the brain's run finished, so it is kept as a record and not used in the table
 - `scores.md`: the table
+
+## Read the table with this in mind
+
+The pages in `wiki/threads/` were written after the questions, on the same topics. So the "across lectures" row shows what writing a page does. It is not a surprise test. The fair test is new questions taken from what learners really ask, added here before anyone fixes the wiki for them.

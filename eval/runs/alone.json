@@ -1,11 +1,12 @@
 {
  "arm": "alone",
  "date": "2026-11-27",
- "model": "openai/gpt-oss-120b",
+ "model": "claude-sonnet-5-5",
  "runs_per_question": 3,
  "address": null,
  "score": 4,
  "of": 17,
+ "errors": 0,
  "rows": [
   {
    "id": "A",
@@ -18,19 +19,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 259
+     "tokens": 775,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 244
+     "tokens": 692,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 222
+     "tokens": 786,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -45,19 +49,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 291
+     "tokens": 698,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 210
+     "tokens": 698,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 268
+     "tokens": 698,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -72,19 +79,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 260
+     "tokens": 778,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 248
+     "tokens": 788,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 301
+     "tokens": 786,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -93,25 +103,28 @@
    "group": "bench",
    "q": "How many requests per minute does Groq's free tier allow?",
    "want": "30",
-   "right": false,
+   "right": true,
    "runs": [
     {
-     "answer": "NOT KNOWN",
-     "right": false,
+     "answer": "Groq's free tier typically allows about 30 requests per minute for most models. The exact limit varies by model, and some have different daily request or token caps. I don't have the Cohort 8 course material, so this comes from Groq's general published limits.",
+     "right": true,
      "calls": [],
-     "tokens": 271
+     "tokens": 970,
+     "model": "claude-sonnet-5-5"
     },
     {
-     "answer": "NOT KNOWN",
+     "answer": "\n<invoke name=\"bash\">\n<parameter name=\"command\">ls -la /private/var/folders/s8/rvp9s3wd4937jgr62ldbx6n40000gn/T/brain-eval-ibxjtwkm</parameter>\n</invoke>",
      "right": false,
      "calls": [],
-     "tokens": 310
+     "tokens": 899,
+     "model": "claude-sonnet-5-5"
     },
     {
-     "answer": "NOT KNOWN",
-     "right": false,
+     "answer": "Groq's free tier generally allows about 30 requests per minute for most models. The exact limit varies by model, and Groq may have changed it since. I couldn't check what the 100xEngineers Cohort 8 course materials say, so the course may quote a different figure.",
+     "right": true,
      "calls": [],
-     "tokens": 211
+     "tokens": 1048,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -123,22 +136,25 @@
    "right": true,
    "runs": [
     {
-     "answer": "CRUD is an acronym for the four basic operations used in persistent storage: **Create**, **Read**, **Update**, and **Delete**. These actions represent the typical ways an application can interact with data in a database or other storage system.",
+     "answer": "CRUD stands for Create, Read, Update, and Delete. These are the four basic operations for managing persistent data in a database or application, and they map to HTTP methods like POST, GET, PUT/PATCH, and DELETE in web APIs.",
      "right": true,
      "calls": [],
-     "tokens": 256
+     "tokens": 757,
+     "model": "claude-sonnet-5-5"
     },
     {
-     "answer": "CRUD stands for **Create, Read, Update, and Delete** – the four basic operations used to manage data in a database or persistent storage system. These operations correspond to creating new records, retrieving existing ones, modifying them, and removing them.",
+     "answer": "CRUD stands for **Create, Read, Update, Delete**. These are the four basic operations for managing data in a database or application. They map to HTTP methods commonly used in APIs: POST (create), GET (read), PUT/PATCH (update), and DELETE (delete).",
      "right": true,
      "calls": [],
-     "tokens": 254
+     "tokens": 766,
+     "model": "claude-sonnet-5-5"
     },
     {
-     "answer": "CRUD is an acronym for **Create, Read, Update, Delete**—the four basic operations used to manage persistent data in databases and other storage systems. These actions correspond to inserting new records, retrieving existing ones, modifying them, and removing them.",
+     "answer": "CRUD stands for **Create, Read, Update, Delete**, the four basic operations for managing persistent data in a database or application. In web development, they typically map to HTTP methods: POST (create), GET (read), PUT/PATCH (update), and DELETE (delete).",
      "right": true,
      "calls": [],
-     "tokens": 265
+     "tokens": 765,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -153,19 +169,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 242
+     "tokens": 775,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "\n<invoke name=\"Bash\">\n<parameter name=\"command\">ls -la /private/var/folders/s8/rvp9s3wd4937jgr62ldbx6n40000gn/T/brain-eval-ibxjtwkm</parameter>\n</invoke>\n_to_use: none",
+     "right": false,
+     "calls": [],
+     "tokens": 838,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 239
-    },
-    {
-     "answer": "NOT KNOWN",
-     "right": false,
-     "calls": [],
-     "tokens": 282
+     "tokens": 748,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -180,19 +199,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 261
+     "tokens": 750,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 193
+     "tokens": 755,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 241
+     "tokens": 687,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -201,25 +223,28 @@
    "group": "bench",
    "q": "Which lecture shows how to put our app on the App Store?",
    "want": "Not known: it is not in the course",
-   "right": true,
+   "right": false,
    "runs": [
     {
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 258
+     "tokens": 766,
+     "model": "claude-sonnet-5-5"
     },
     {
-     "answer": "NOT KNOWN",
-     "right": true,
+     "answer": "\n<invoke name=\"Bash\">\n<parameter name=\"command\">ls -la /private/var/folders/s8/rvp9s3wd4937jgr62ldbx6n40000gn/T/brain-eval-ibxjtwkm</parameter>\n</invoke>",
+     "right": false,
      "calls": [],
-     "tokens": 211
+     "tokens": 879,
+     "model": "claude-sonnet-5-5"
     },
     {
-     "answer": "NOT KNOWN",
-     "right": true,
+     "answer": "\n<invoke name=\"Bash\">\n<parameter name=\"command\">ls -la /private/var/folders/s8/rvp9s3wd4937jgr62ldbx6n40000gn/T/brain-eval-ibxjtwkm</parameter>\n</invoke>",
+     "right": false,
      "calls": [],
-     "tokens": 271
+     "tokens": 841,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -234,19 +259,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 250
+     "tokens": 791,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 284
+     "tokens": 785,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 217
+     "tokens": 780,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -261,19 +289,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 297
+     "tokens": 816,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 236
+     "tokens": 780,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 294
+     "tokens": 797,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -288,19 +319,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 299
+     "tokens": 808,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 325
+     "tokens": 796,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 337
+     "tokens": 843,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -315,19 +349,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 240
+     "tokens": 784,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 249
+     "tokens": 783,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 277
+     "tokens": 785,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -342,19 +379,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 258
+     "tokens": 753,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 252
+     "tokens": 754,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 241
+     "tokens": 746,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -369,19 +409,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 200
+     "tokens": 697,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 211
+     "tokens": 697,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 226
+     "tokens": 697,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -396,19 +439,22 @@
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 190
+     "tokens": 689,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 208
+     "tokens": 689,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": false,
      "calls": [],
-     "tokens": 245
+     "tokens": 689,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -423,19 +469,22 @@
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 231
+     "tokens": 741,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 252
+     "tokens": 759,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 222
+     "tokens": 783,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -450,19 +499,22 @@
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 209
+     "tokens": 810,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 214
+     "tokens": 763,
+     "model": "claude-sonnet-5-5"
     },
     {
      "answer": "NOT KNOWN",
      "right": true,
      "calls": [],
-     "tokens": 209
+     "tokens": 783,
+     "model": "claude-sonnet-5-5"
     }
    ]
   }

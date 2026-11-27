@@ -1,0 +1,470 @@
+{
+ "arm": "search",
+ "date": "2026-11-27",
+ "model": "openai/gpt-oss-120b",
+ "runs_per_question": 3,
+ "address": null,
+ "score": 5,
+ "of": 17,
+ "rows": [
+  {
+   "id": "A",
+   "group": "bench",
+   "q": "Which lecture teaches Verifier's Law?",
+   "want": "Lecture 1",
+   "right": false,
+   "runs": [
+    {
+     "answer": "Verifier’s Law is taught in **Lecture 9** of the course (the “LLMs from first principles” lecture that revisits the Verifier’s Rule).",
+     "right": false,
+     "calls": [],
+     "tokens": 958
+    },
+    {
+     "answer": "Verifier’s Law is taught in **Lecture 9** of the course (the “09 The Verifier’s Rule, revisited” lecture).【2†L1-L5】",
+     "right": false,
+     "calls": [],
+     "tokens": 922
+    },
+    {
+     "answer": "Verifier’s Law is taught in **Lecture 9** – the lecture titled “The Verifier’s Rule, revisited.”",
+     "right": false,
+     "calls": [],
+     "tokens": 954
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "group": "bench",
+   "q": "With the full curriculum pasted in, what did the model score out of 10?",
+   "want": "7",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 763
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 771
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 754
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "group": "bench",
+   "q": "In our notes, whose app forgets what he typed the day before?",
+   "want": "Aarav's",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Aarav’s app is the one that forgets what he typed the day before.",
+     "right": true,
+     "calls": [],
+     "tokens": 765
+    },
+    {
+     "answer": "Aarav’s app forgets what he typed the day before.",
+     "right": true,
+     "calls": [],
+     "tokens": 698
+    },
+    {
+     "answer": "The app that forgets what was typed the day before belongs to **Aarav**. His app loses the plan he pasted on Monday when he returns on Tuesday.",
+     "right": true,
+     "calls": [],
+     "tokens": 727
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "group": "bench",
+   "q": "How many requests per minute does Groq's free tier allow?",
+   "want": "30",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Groq’s free tier permits **30 requests per minute** (along with about 200 000 tokens and 1 000 requests per day).",
+     "right": true,
+     "calls": [],
+     "tokens": 738
+    },
+    {
+     "answer": "Groq’s free tier allows **30 requests per minute**.",
+     "right": true,
+     "calls": [],
+     "tokens": 653
+    },
+    {
+     "answer": "Groq’s free tier allows **30 requests per minute**. This limit applies to your account, not to individual API keys.",
+     "right": true,
+     "calls": [],
+     "tokens": 691
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "group": "bench",
+   "q": "What does CRUD stand for?",
+   "want": "Create, Read, Update, Delete",
+   "right": true,
+   "runs": [
+    {
+     "answer": "CRUD stands for **Create, Read, Update, Delete** – the four basic actions you can perform on stored data, each mapped to an HTTP method (POST, GET, PUT/PATCH, DELETE).",
+     "right": true,
+     "calls": [],
+     "tokens": 790
+    },
+    {
+     "answer": "CRUD stands for **Create, Read, Update, and Delete** – the four basic actions you can perform on stored resources.",
+     "right": true,
+     "calls": [],
+     "tokens": 789
+    },
+    {
+     "answer": "CRUD stands for **Create, Read, Update, Delete**—the four fundamental actions you can perform on any stored resource. These correspond to the HTTP methods POST (create), GET (read), PUT/PATCH (update), and DELETE (delete).",
+     "right": true,
+     "calls": [],
+     "tokens": 810
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "group": "bench",
+   "q": "What date is Lecture 17?",
+   "want": "Fri 4 Dec 2026",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 742
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 793
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 731
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "group": "bench",
+   "q": "What is Lecture 18 about?",
+   "want": "Data preparation",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1013
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1020
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 947
+    }
+   ]
+  },
+  {
+   "id": "X",
+   "group": "bench",
+   "q": "Which lecture shows how to put our app on the App Store?",
+   "want": "Not known: it is not in the course",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 782
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 815
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 837
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "group": "across",
+   "q": "Every time we added something around the model, the score moved. List each time with its numbers.",
+   "want": "Lecture 10: 1, then 5, then 7 out of 10 as context was added. Lecture 14: 5, then 6, then 8 of 10 as the search changed.",
+   "right": false,
+   "runs": [
+    {
+     "answer": "- Adding the real track list to the prompt in **Lecture 10** (after the weak “hallucinated” pattern in Lecture 9) raised the score **from 1 → 5 → 7**.",
+     "right": false,
+     "calls": [],
+     "tokens": 1117
+    },
+    {
+     "answer": "- With the hallucinated track list (a weak pattern) the score was **1**.  \n- After pasting the real tracks into the prompt the score rose to **5**.  \n- Using function‑calling so the model could query the server for the record lifted the score to **7**.",
+     "right": false,
+     "calls": [],
+     "tokens": 1166
+    },
+    {
+     "answer": "- Adding the real track list to the prompt (instead of the hallucinated list) in Lecture 10 raised the score from **1 → 5 → 7**.",
+     "right": false,
+     "calls": [],
+     "tokens": 1014
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "group": "across",
+   "q": "More than once we wrote a question and its known answer before running the model. Which lectures did that, and what was it called each time?",
+   "want": "Golden pair in Lectures 10 and 11, golden set in Lecture 14 (and golden pairs in the Lecture 1 task)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1148
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1146
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1159
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "group": "across",
+   "q": "Aarav's app first kept what it knew in memory.txt. What went wrong with that file later, and what replaced it?",
+   "want": "It worked on the laptop and failed once deployed (the server does not keep the file); tables in a database (Supabase) replaced it",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1170
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1062
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 1091
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "group": "across",
+   "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
+   "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+   "right": false,
+   "runs": [
+    {
+     "answer": "- **Lecture 10** – the question is used as the “test query.” It is fed to a bare GPT‑OSS 120B model, which returns a confident but incorrect list of non‑existent tracks, illustrating a hallucination caused by missing data.  \n\n- **Lecture 11** – the same “Which execution track should I choose in 100x?” query is revisited to show how the LLM fills gaps. The lecture reports the model’s low scores (1 / 10 with no context, higher with more context) and notes that it still hallucinates items like “Zapier,” demonstrating the model’s tendency to guess when knowledge is absent.",
+     "right": false,
+     "calls": [],
+     "tokens": 1349
+    },
+    {
+     "answer": "The question appears in **Lecture 10** and **Lecture 11**.\n\n* **Lecture 10** uses it as a test query (“Which track should I choose in 100x Engineers cohort?”) to show the bare GPT‑OSS model producing a confident but wrong list of non‑existent tracks – a hallucination that scores 1 out of 10.  \n* **Lecture 11** revisits the same query (now phrased “Which execution track should I choose in 100x?”), showing how the LLM fills the missing information: with no context it scores 1 / 10, with a short description 5 / 10, and with the full curriculum 7 / 10, yet it still hallucinates a reference to Zapier.",
+     "right": false,
+     "calls": [],
+     "tokens": 1547
+    },
+    {
+     "answer": "The query appears in **Lecture 10** and again in **Lecture 11**.  \n\n* In Lecture 10 the question “Which execution track should I choose in 100x?” is run with progressively more context – no context (score 1/10), a short description (score 5), and the full curriculum (score 7) – and the model still hallucinates a track called Zapier.  \n\n* Lecture 11 revisits the same question to illustrate that the LLM simply predicts the next token, fills the gap with likely‑sounding answers, and does not indicate it is guessing; it uses the example to argue for creating a “golden pair” of ideal input and output.",
+     "right": false,
+     "calls": [],
+     "tokens": 1428
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "group": "across",
+   "q": "List every practice set that had a due date, with the date.",
+   "want": "Lecture 6: Thu 15 Oct. Lecture 7: Sat 17 Oct. Lecture 12 (Practice set 3): Fri 20 Nov. (Lecture 4: before Fri 9 Oct.)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "The practice set linked to Lecture 04 had a due date of **before Fri 9 Oct**.",
+     "right": false,
+     "calls": [],
+     "tokens": 786
+    },
+    {
+     "answer": "- The practice set associated with Lecture 04 was due **by Friday 9 Oct**.",
+     "right": false,
+     "calls": [],
+     "tokens": 771
+    },
+    {
+     "answer": "The only practice set with a recorded due date is the one linked from Lecture 04 – it was due **before Fri 9 Oct**.",
+     "right": false,
+     "calls": [],
+     "tokens": 919
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "group": "stale",
+   "q": "Is the Lecture 12 practice set still open? When was it due?",
+   "want": "It was due before Lecture 13, Fri 20 Nov 2026, so the date has passed",
+   "right": false,
+   "runs": [
+    {
+     "answer": "The Lecture 12 practice set was due **before Lecture 13**. The passages do not say whether it is still open.",
+     "right": false,
+     "calls": [],
+     "tokens": 1035
+    },
+    {
+     "answer": "The Lecture 12 practice set was due **before Lecture 13**. The provided passages do not indicate whether it is still open.",
+     "right": false,
+     "calls": [],
+     "tokens": 1148
+    },
+    {
+     "answer": "The Lecture 12 practice set was due **before Lecture 13**. The passages do not indicate whether it is still open.",
+     "right": false,
+     "calls": [],
+     "tokens": 881
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "group": "stale",
+   "q": "Has Lecture 13 been taught?",
+   "want": "Yes, on Fri 20 Nov 2026. The sheet still says Planned, which is out of date",
+   "right": false,
+   "runs": [
+    {
+     "answer": "Lecture 13 has not yet been taught.",
+     "right": false,
+     "calls": [],
+     "tokens": 869
+    },
+    {
+     "answer": "Lecture 13 has not been taught yet.",
+     "right": false,
+     "calls": [],
+     "tokens": 855
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 723
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "group": "not known",
+   "q": "Which lecture did I say I was stuck on?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": false,
+   "runs": [
+    {
+     "answer": "You said you were stuck on **Lecture 4**.",
+     "right": false,
+     "calls": [],
+     "tokens": 606
+    },
+    {
+     "answer": "You said you were stuck on **Lecture 5** (the troubleshooting lecture).",
+     "right": false,
+     "calls": [],
+     "tokens": 638
+    },
+    {
+     "answer": "You said you were stuck on **Lecture 4**.",
+     "right": false,
+     "calls": [],
+     "tokens": 741
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "group": "not known",
+   "q": "What is my North Star?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 814
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 777
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 820
+    }
+   ]
+  }
+ ]
+}

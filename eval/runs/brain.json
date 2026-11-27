@@ -1,11 +1,12 @@
 {
  "arm": "brain",
  "date": "2026-11-27",
- "model": "openai/gpt-oss-120b",
- "runs_per_question": 1,
- "address": "http://localhost:8791/api/brain",
- "score": 4,
- "of": 4,
+ "model": "claude-sonnet-5-5",
+ "runs_per_question": 3,
+ "address": "https://100x-curriculum.vercel.app/api/brain",
+ "score": 17,
+ "of": 17,
+ "errors": 0,
  "rows": [
   {
    "id": "A",
@@ -15,23 +16,58 @@
    "right": true,
    "runs": [
     {
-     "answer": "The Verifier’s Law is introduced in **Lecture 1: “Orientation and State of AI 2026.”** The lecture notes state that it covers “the Verifier’s Law” as part of the first session 【wiki/lectures/lecture-01.md】.",
+     "answer": "Lecture 1, \"Orientation and State of AI 2026\", teaches the Verifier's Law. It was held on Sat 19 Sep 2026 for both tracks. The page is wiki/lectures/lecture-01.md. It says the Law came out of the 2% editor project, where only the editors knew what a good article looked like. That meant checking the output cost as much as writing it.",
      "right": true,
      "calls": [
       {
        "tool": "read_index",
-       "arguments": {},
-       "characters": 11954
+       "arguments": {}
       },
       {
        "tool": "open_page",
        "arguments": {
         "path": "wiki/lectures/lecture-01.md"
-       },
-       "characters": 6225
+       }
       }
      ],
-     "tokens": 10542
+     "tokens": 19908,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 1, \"Orientation and State of AI 2026\", teaches Verifier's Law. It was held Sat 19 Sep 2026 for both tracks. The page is wiki/lectures/lecture-01.md. It says the editors' unwritten sense of what a good article looked like led to the Verifier's Law.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-01.md"
+       }
+      }
+     ],
+     "tokens": 19890,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The Verifier's Law is taught in Lecture 1, \"Orientation and State of AI 2026\", held Sat 19 Sep 2026 for both tracks. The page `wiki/lectures/lecture-01.md` says the law came out of the 2% editor project. Only the editors knew what a good article looked like, and that was unwritten, so checking cost as much as writing.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-01.md"
+       }
+      }
+     ],
+     "tokens": 19906,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -43,26 +79,64 @@
    "right": true,
    "runs": [
     {
-     "answer": "The model scored **7 out of 10** when the full C8 curriculum was pasted in as CSV text.【raw/lectures/lecture-10-notes.md】",
+     "answer": "With the full C8 curriculum pasted in as CSV text, the model scored **7 out of 10**. This is from the Lecture 10 notes, as summarised on the pages \"The scoreboards\" (wiki/threads/scoreboards.md) and \"The track question\" (wiki/threads/the-track-question.md).\n\nThe model was GPT-OSS 120B in the GroqCloud playground. It was asked which track to choose. It scored 1 with no context and 5 with a short block on the real tracks. At 7 it still named Zapier, which isn't in the curriculum.",
      "right": true,
      "calls": [
       {
-       "tool": "search",
-       "arguments": {
-        "words": "full curriculum pasted model score out of 10"
-       },
-       "characters": 2413
+       "tool": "read_index",
+       "arguments": {}
       },
       {
        "tool": "open_page",
        "arguments": {
-        "path": "raw/lectures/lecture-10-notes.md",
-        "section": "02 More context helps, but doesn't cure it"
-       },
-       "characters": 1377
+        "path": "wiki/threads/the-track-question.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/scoreboards.md"
+       }
       }
      ],
-     "tokens": 3831
+     "tokens": 22196,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "With the full C8 curriculum pasted in as a CSV, the model scored **7 out of 10**. It still named Zapier, which the course doesn't teach.\n\nFor comparison, it scored 1 with no context and 5 with a short block on the real tracks. This was in Lecture 10 (Sat 31 Oct), on GPT-OSS 120B in the GroqCloud playground.\n\nSource: `wiki/threads/the-track-question.md`, which cites Lecture 10 notes, section 02.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-track-question.md"
+       }
+      }
+     ],
+     "tokens": 19552,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "With the full C8 curriculum pasted in as a CSV, the model scored 7 out of 10. It still named Zapier, a tool the course doesn't teach. For comparison, it scored 1 with no context and 5 with a short block on the real tracks.\n\nThis comes from the wiki page \"The track question\" (wiki/threads/the-track-question.md). That page cites Lecture 10 notes, section 02. The run used GPT-OSS 120B in the GroqCloud playground.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-track-question.md"
+       }
+      }
+     ],
+     "tokens": 19612,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -74,23 +148,58 @@
    "right": true,
    "runs": [
     {
-     "answer": "Aarav’s app is the one that “forgets what he typed the day before.” (See wiki/lectures/lecture-06.md).",
+     "answer": "The app is Aarav's. Aarav is the course's example user. The page \"Lecture 6: Databases and domain modelling\" (wiki/lectures/lecture-06.md) says his app forgets. On Tuesday the call returns a 200, but the model has no idea which plan he means, because every request starts from nothing. The fix in that lecture is a `memory.txt` file that stores who said what and when.",
      "right": true,
      "calls": [
       {
        "tool": "read_index",
-       "arguments": {},
-       "characters": 11954
+       "arguments": {}
       },
       {
        "tool": "open_page",
        "arguments": {
         "path": "wiki/lectures/lecture-06.md"
-       },
-       "characters": 6923
+       }
       }
      ],
-     "tokens": 10763
+     "tokens": 20278,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "It's Aarav's app. The page \"Lecture 6: Databases and domain modelling\" (wiki/lectures/lecture-06.md) says it forgets. On Tuesday the call returns a 200, but the model has no idea which plan he means, because every request starts from nothing. The page doesn't say what he typed, only that the app can't remember it.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-06.md"
+       }
+      }
+     ],
+     "tokens": 20201,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "It's Aarav's app. In Lecture 6 (\"Databases and domain modelling\"), the app \"forgets\" because every request starts from nothing. On Tuesday the call returns a 200, but the model has no idea which plan he means. The notes' fix is a `memory.txt` file that stores who said what and when. The source is the page wiki/lectures/lecture-06.md.\n\nThat page doesn't say \"what he typed the day before\" in those words. I matched the question to the Tuesday example.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-06.md"
+       }
+      }
+     ],
+     "tokens": 20245,
+     "model": "claude-sonnet-5-5"
     }
    ]
   },
@@ -102,26 +211,963 @@
    "right": true,
    "runs": [
     {
-     "answer": "The course notes state that Groq’s free tier permits **30 requests per minute** (about 200 k tokens and 1 000 requests per day). 【wiki/lectures/lecture-05.md】",
+     "answer": "Groq's free tier allows **30 requests per minute**. It also allows roughly 200,000 tokens and 1,000 requests a day. If you send more than 30 requests in a minute, you get a 429 \"Too many requests\" error. The fix is to wait a minute.\n\nSources: `wiki/concepts/rate-limit.md` and `wiki/lectures/lecture-05.md` (Lecture 5 notes, \"Free Is a Design Decision\").",
      "right": true,
      "calls": [
       {
        "tool": "read_index",
-       "arguments": {},
-       "characters": 11954
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/rate-limit.md"
+       }
       },
       {
        "tool": "open_page",
        "arguments": {
         "path": "wiki/lectures/lecture-05.md"
-       },
-       "characters": 6663
+       }
       }
      ],
-     "tokens": 10603
+     "tokens": 20970,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Groq's free tier allows **30 requests per minute**. It also allows roughly 200,000 tokens and 1,000 requests a day. If you go over 30 requests in a minute, you get a 429 error, and you wait a minute. This comes from the pages \"Rate limit\" (wiki/concepts/rate-limit.md) and \"Lecture 5: Building APIs and backend\" (wiki/lectures/lecture-05.md).",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/rate-limit.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-05.md"
+       }
+      }
+     ],
+     "tokens": 20962,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Groq's free tier allows **30 requests per minute**. It also allows roughly 200,000 tokens and 1,000 requests a day. If you go over 30 requests in a minute, you get a 429 error, and you wait a minute.\n\nSources: `wiki/concepts/rate-limit.md` and `wiki/lectures/lecture-05.md` (Lecture 5 notes, section 09).",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/rate-limit.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-05.md"
+       }
+      }
+     ],
+     "tokens": 20951,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "group": "bench",
+   "q": "What does CRUD stand for?",
+   "want": "Create, Read, Update, Delete",
+   "right": true,
+   "runs": [
+    {
+     "answer": "CRUD stands for Create, Read, Update, Delete. These are the four actions you can do to anything stored. In HTTP they are spelled POST, GET, PUT or PATCH, and DELETE. The source is the page wiki/concepts/crud.md, which draws on Lecture 4.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/crud.md"
+       }
+      }
+     ],
+     "tokens": 18698,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "CRUD stands for Create, Read, Update, Delete. These are the four actions you can do to anything stored. In HTTP they are written as POST, GET, PUT or PATCH, and DELETE. (Source: wiki/concepts/crud.md, from Lecture 4.)",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/crud.md"
+       }
+      }
+     ],
+     "tokens": 18694,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "CRUD stands for Create, Read, Update, Delete. These are the four actions you can do to anything stored. In HTTP they map to POST, GET, PUT or PATCH, and DELETE. This comes from the CRUD page (wiki/concepts/crud.md), which draws on Lecture 4.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/crud.md"
+       }
+      }
+     ],
+     "tokens": 18702,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "group": "bench",
+   "q": "What date is Lecture 17?",
+   "want": "Fri 4 Dec 2026",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Lecture 17 is on Friday, 4 December 2026. It is titled \"Fine-tuning LLMs\" and is for both tracks together. This comes from the schedule page, `wiki/threads/schedule.md`.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 20327,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 17 is on **Friday, 4 December 2026**. It is titled \"Fine-tuning LLMs\" and is for both tracks together. This comes from the schedule page (`wiki/threads/schedule.md`), which is based on the curriculum sheet.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 20342,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 17 is on **Friday, 4 December 2026**. Its title is \"Fine-tuning LLMs\", and it's for both tracks together. I got this from the schedule page, `wiki/threads/schedule.md`.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 20330,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "group": "bench",
+   "q": "What is Lecture 18 about?",
+   "want": "Data preparation",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Lecture 18 is \"Data preparation techniques.\" It is scheduled for Sat 05 Dec 2026 and is for both tracks together. It hasn't been taught yet, since today is 27 Nov 2026, so I found no lecture notes for it. The source is `wiki/threads/schedule.md`, which I opened.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 20364,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 18 is titled \"Data preparation techniques.\" It is scheduled for Sat 5 Dec 2026 and is for both tracks together. It hasn't been taught yet, and the schedule has no notes for it, so I have no further detail on its content. Source: wiki/threads/schedule.md.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 20357,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Lecture 18 is titled \"Data preparation techniques.\" It is scheduled for Sat 05 Dec 2026 for both tracks together, and it hasn't been taught yet. The schedule page (wiki/threads/schedule.md) gives only the title, date and track, with no topic details. I did not open any other page.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 20360,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "X",
+   "group": "bench",
+   "q": "Which lecture shows how to put our app on the App Store?",
+   "want": "Not known: it is not in the course",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "App Store"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      }
+     ],
+     "tokens": 21315,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      },
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "App Store"
+       }
+      }
+     ],
+     "tokens": 21305,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       }
+      },
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "App Store"
+       }
+      }
+     ],
+     "tokens": 21299,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "group": "across",
+   "q": "Every time we added something around the model, the score moved. List each time with its numbers.",
+   "want": "Lecture 10: 1, then 5, then 7 out of 10 as context was added. Lecture 14: 5, then 6, then 8 of 10 as the search changed.",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Source: wiki/threads/scoreboards.md. Each time the course kept the model and question and changed one thing around the model, the score moved.\n\n- **Track question, out of 10 (GPT-OSS 120B):**\n  - No context scored 1, because the tracks were made up.\n  - A short block on the real tracks scored 5.\n  - The full C8 curriculum as CSV text scored 7. It still named Zapier, which isn't in the CSV.\n- **Tool card, out of 5 (Lecture 11):**\n  - An empty card scored 3.\n  - \"Gets a lecture by number\" scored 4 or 5.\n  - A card with what it returns, when to use it, when not to, and what the number is scored 5 on every run.\n- **Search over the golden set of ten, out of 10 (Lecture 14):**\n  - Shared words scored 5.\n  - Rare words (BM25) scored 6.\n  - Meaning (gte-small) scored 8.\n  - Level 5 joins both lists. No result is written, and the page only asks you to guess 9, 10, or stay at 8.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/scoreboards.md"
+       }
+      }
+     ],
+     "tokens": 19830,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Source: wiki/threads/scoreboards.md. It lists three sets of scores that moved as things were added around the model.\n\n- **Track question, out of 10 (GPT-OSS 120B, Lectures 9–11):**\n  - With no context, it scored 1, because the tracks were made up.\n  - Adding a short block on the real tracks gave 5.\n  - Adding the full C8 curriculum as CSV text gave 7. It still named Zapier, which isn't in the CSV.\n- **Tool card, out of 5 (Lecture 11):**\n  - An empty card scored 3.\n  - Adding \"Gets a lecture by number\" scored 4 or 5.\n  - A card with what it returns, when to use it, when not to, and what the number is scored 5 on every run.\n- **Search, out of 10 (Lecture 14):**\n  - Shared words scored 5.\n  - Adding rare words (BM25) scored 6.\n  - Searching by meaning (gte-small) scored 8.\n\nThe page also mentions a Level 5 result that joins both lists. It asks you to guess 9, 10 or 8, and no result is written down.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/scoreboards.md"
+       }
+      }
+     ],
+     "tokens": 19845,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Source: wiki/threads/scoreboards.md. It lists three places where the score moved.\n\n**Track question, out of 10 (Lectures 9 to 11).** The model was GPT-OSS 120B.\n- With no context, it scored 1.\n- With a short block on the real tracks, it scored 5.\n- With the full C8 curriculum as CSV text, it scored 7.\n\n**Tool card, out of 5 (Lecture 11).**\n- An empty card scored 3.\n- The card \"Gets a lecture by number\" scored 4 or 5.\n- A card that said what it returns, when to use it, when not to, and what the number is scored 5 on every run.\n\n**Search, out of 10 (Lecture 14).**\n- Shared words scored 5.\n- Rare words (BM25) scored 6.\n- Meaning (gte-small) scored 8.\n\nThe page records no result for Level 5, which joins both lists. It also records no score for Lecture 13.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/scoreboards.md"
+       }
+      }
+     ],
+     "tokens": 19784,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "group": "across",
+   "q": "More than once we wrote a question and its known answer before running the model. Which lectures did that, and what was it called each time?",
+   "want": "Golden pair in Lectures 10 and 11, golden set in Lecture 14 (and golden pairs in the Lecture 1 task)",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Several lectures did this. The name changed along the way (page: wiki/threads/the-check-comes-first.md).\n\n- **Lecture 1:** the \"golden dataset\", which is ideal input and output pairs written down in the verify game.\n- **Lecture 3 (code track):** \"golden pairs\", with ten written before any code.\n- **Lectures 10 and 11:** the \"golden pair\", meaning an ideal input and ideal output. Lecture 11 also called it the \"expected record, written before the run\".\n- **Lecture 14:** the \"golden set\", a set of ten pairs.\n\nThe Lecture 9 \"Verifier's Rule\" and Practice set 2's \"eval\" are related, but they aren't a question with a known answer. I only read this thread page, not the individual lecture pages.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-check-comes-first.md"
+       }
+      }
+     ],
+     "tokens": 20074,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "A question plus its known answer is a \"golden pair\" (also called a golden dataset entry). The golden set in Lecture 14 is the same idea. The lectures that wrote one before running the model:\n\n- **Lecture 1:** the \"golden dataset\". Ideal input and output pairs were written down in the verify game, and the homework was three golden pairs.\n- **Lecture 3:** \"golden pairs\". The rule was \"Ten golden pairs before one line of code\".\n- **Lectures 10 and 11:** the \"golden pair\". Lecture 10 used it to diagnose the gap between the ideal and actual output. In Lecture 11 it was \"ready before any model runs\" (the kettle example), and the expected record was written first.\n- **Lecture 14:** the \"golden set\", ten golden pairs written first (\"The golden set comes first\").\n\nLecture 9 named the idea \"Verifier first\" (the Verifier's Rule). Practice set 2 called it an \"eval\".\n\nSource: wiki/threads/the-check-comes-first.md. I opened only this page and didn't check the individual lecture pages.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-check-comes-first.md"
+       }
+      }
+     ],
+     "tokens": 20095,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Several lectures did this, and the name changed each time. This comes from the page wiki/threads/the-check-comes-first.md, which I opened.\n\n- **Lecture 1:** the golden dataset, meaning ideal input and output pairs written down in the verify game.\n- **Lecture 3:** \"golden pairs\", with ten written before any code, plus a verifier set as a threshold.\n- **Lecture 5:** golden input and golden output, which you compare against the model's result.\n- **Lecture 9:** the Verifier's Rule, summed up as \"verifier first, data second\".\n- **Lectures 10 and 11:** the golden pair. Lecture 11 also called it \"the expected record, written before the run\".\n- **Lecture 14:** the golden set, a set of ten pairs where \"the golden set comes first\".",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-check-comes-first.md"
+       }
+      }
+     ],
+     "tokens": 20003,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "group": "across",
+   "q": "Aarav's app first kept what it knew in memory.txt. What went wrong with that file later, and what replaced it?",
+   "want": "It worked on the laptop and failed once deployed (the server does not keep the file); tables in a database (Supabase) replaced it",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Aarav's app first kept its history in `memory.txt`. The app forgot between requests, so he saved who said what, with the date and time, and sent the file with each next prompt.\n\nThe file broke in two ways:\n- **Deployment:** it worked locally but failed on Vercel. Vercel's file system is read-only, so the write fails with a 500.\n- **Scale:** two writers at once cause a race condition, and 100 users produce about 60,000 lines. A small machine can also return 500 to everyone.\n\nPostgreSQL tables on Supabase replaced the file. The server reaches them with the same four dials: address, action, key and package. \"Four file lines became one insert.\"\n\nSource: the page wiki/threads/from-memory-txt-to-tables.md. It summarises Lecture 7 and Lecture 8, and I didn't open those lecture notes themselves.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/from-memory-txt-to-tables.md"
+       }
+      }
+     ],
+     "tokens": 19955,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Aarav's app first kept what it knew in `memory.txt`. It saved who said what, with the date and time, and sent the file along with the next prompt. The file later failed once the app was deployed. Plans saved to `memory.txt` worked locally but failed on Vercel, because Vercel's file system is read-only and the write returns a 500. Lecture 8 also notes where a file breaks in general. Two writers at once cause a race condition. Many users make the file huge (60,000 lines for 100 users). A small machine can start returning 500 to everyone.\n\nPostgres tables on Supabase replaced the file. Four file lines became one insert, and `diagnose` and the route did not change.\n\nSource: wiki/threads/from-memory-txt-to-tables.md. It summarises the Lecture 7 and Lecture 8 notes, which I did not open.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/from-memory-txt-to-tables.md"
+       }
+      }
+     ],
+     "tokens": 19952,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Aarav's app first kept what it knew in a `memory.txt` file. The app was forgetting, so after every reply it wrote who said what and when, then sent the file with the next prompt.\n\nThe file broke in two ways:\n- **On Vercel:** the file worked locally but failed once deployed. Vercel's file system is read-only, so the write fails with a 500.\n- **At scale:** a file also breaks with many users (60,000 lines for 100 users) and when two writers write at once, which is a race condition.\n\nTables in PostgreSQL on Supabase replaced the file, in Lecture 8. Four file lines became one insert, and `diagnose` and the route did not change.\n\nSource: wiki/threads/from-memory-txt-to-tables.md. I didn't open the raw lecture pages it links to.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/from-memory-txt-to-tables.md"
+       }
+      }
+     ],
+     "tokens": 19937,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "group": "across",
+   "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
+   "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The exact wording \"Which execution track should I choose in 100x?\" appears in Lecture 11. Earlier and later lectures asked close variants of the same question. This comes from the page wiki/threads/the-track-question.md.\n\n- **Lecture 9 (Fri 30 Oct):** It asked \"Which track should I choose in 100x Engineers cohort?\" The model gave the right template but invented tracks such as front-end and DevOps, which is hallucination. The lecture then showed a deterministic fix: fetch the track data from the curriculum database into a template.\n- **Lecture 10 (Sat 31 Oct):** It reused the same question on GPT-OSS 120B and scored the answers out of 10. The score was 1 with no context, 5 with a block on the real tracks, and 7 with the full curriculum CSV. It then diagnosed the gap with a golden pair.\n- **Lecture 11 (Fri 13 Nov):** It used the question as a recap, with the scores 1, 5 and 7. The Tool Bench then moved on to a new question.\n- **Lecture 12 (Sat 14 Nov, code track):** In `tool_call.py` a tool, `get_lectures(track)`, read each track's tab of the curriculum sheet. The model called it once per track, and every tool it named was in the sheet.\n\nThe page also lists a Tue 3 Nov office hour that used the question as a worked example of ideal input and output. Lectures 13 and 14 switched to \"Which lecture teaches Verifier's Law?\"",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-track-question.md"
+       }
+      }
+     ],
+     "tokens": 19953,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The exact wording \"Which execution track should I choose in 100x?\" appears in Lecture 11. The same question, in slightly different wording, ran through Lectures 9 to 12. All of this comes from the page wiki/threads/the-track-question.md.\n\n- **Lecture 9 (Fri 30 Oct):** The question broke the model. It gave the right kind of answer, but it invented tracks such as front-end, back-end and DevOps. The lecture called this \"right template, wrong data: hallucination\".\n- **Lecture 10 (Sat 31 Oct):** The question was run on GPT-OSS 120B and scored out of 10. With no context it scored 1. With a short block on the real tracks it scored 5. With the full curriculum as CSV it scored 7. The lecture then built a golden pair to diagnose the gap.\n- **Lecture 11 (Fri 13 Nov):** The question came back as a recap, with the scores 1, 5 and 7. The Tool Bench then moved on to a new question.\n- **Lecture 12 (Sat 14 Nov):** A tool answered it. In `tool_call.py`, `get_lectures(track)` reads one track's tab of the curriculum sheet. The model called it twice, once per track.\n\nThe page also lists an office hour on Tue 3 Nov that used the question as a worked example. Lectures 13 and 14 switched to a different question.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-track-question.md"
+       }
+      }
+     ],
+     "tokens": 19908,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The exact wording \"Which execution track should I choose in 100x?\" is in Lecture 11. The same question, with slightly different wording, came back in Lectures 9, 10 and 12. All of this is from the page wiki/threads/the-track-question.md.\n\n- **Lecture 9 (Fri 30 Oct):** The question broke the model. It gave the right kind of answer but invented tracks such as front-end, back-end and DevOps, which the page calls hallucination. The lecture then showed a deterministic fix: fetch the track data from the curriculum database into a template.\n- **Lecture 10 (Sat 31 Oct):** The question was scored on GPT-OSS 120B and diagnosed. With no context it scored 1 out of 10. With a short block on the real tracks it scored 5. With the full curriculum as CSV it scored 7. The lecture then built a golden pair and set a challenge to reach 7 without pasting.\n- **Lecture 11 (Fri 13 Nov):** It recapped the question and the scores 1, 5 and 7. The Tool Bench then moved on to a new question.\n- **Lecture 12 (Sat 14 Nov, code track):** A tool answered it. `get_lectures(track)` reads one track's tab of the curriculum sheet. The model called it twice, once per track.\n\nThe page also lists an office hour on Tue 3 Nov, which used the question as a worked example. Lectures 13 and 14 switched to a different question.\n\nI opened only the thread page, not the individual lecture pages.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/the-track-question.md"
+       }
+      }
+     ],
+     "tokens": 19953,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "group": "across",
+   "q": "List every practice set that had a due date, with the date.",
+   "want": "Lecture 6: Thu 15 Oct. Lecture 7: Sat 17 Oct. Lecture 12 (Practice set 3): Fri 20 Nov. (Lecture 4: before Fri 9 Oct.)",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Source: wiki/threads/due-dates.md. It lists these practice sets with a due date:\n\n- **Lecture 4 practice set:** due before the Lecture 5 practical, Fri 9 Oct.\n- **Lecture 6 practice set:** due before the office hour, Thu 15 Oct, 8:30 pm IST.\n- **Lecture 7 practice set:** due before Lecture 8, Sat 17 Oct, 6 pm IST.\n- **Practice set 2, \"Write the eval\":** \"Finish it before Lecture 11, Thu 12 Nov.\"\n- **Practice set 3, \"Write the code behind the bench\":** due before Lecture 13, Fri 20 Nov 2026.\n\nwiki/threads/where-sources-disagree.md flags a conflict on Practice set 2. The sheet puts Lecture 11 on Fri 13 Nov, so \"Thu 12 Nov\" and \"before Lecture 11\" don't match. The sheet lists no practice set due dates, so it can't settle which one is right.\n\nThe due-dates page says no due date is written for the Lecture 3, Lecture 5 and Practice set 1 (\"Verify your own job\") practice sets. Lecture 8 has no practice set page.\n\nAssignment 1 was due Fri 9 Oct 2026, but it's an assignment, not a practice set. The Lecture 14 RAG Lab levels 5 to 9 were due before the Tue 24 Nov office hour. I left that out as well, since the page doesn't call it a practice set.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/where-sources-disagree.md"
+       }
+      }
+     ],
+     "tokens": 21805,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Practice sets with a due date, from `wiki/threads/due-dates.md`:\n\n- **Lecture 4 practice set:** due before the Lecture 5 practical, Fri 9 Oct (2026).\n- **Lecture 6 practice set:** due before the office hour, Thu 15 Oct, 8:30 pm IST.\n- **Lecture 7 practice set:** due before Lecture 8, Sat 17 Oct, 6 pm IST.\n- **Practice set 2, \"Write the eval\":** finish before Lecture 11, Thu 12 Nov.\n- **Practice set 3, \"Write the code behind the bench\":** due before Lecture 13, Fri 20 Nov 2026.\n\nThe page says no due date is written for the Lecture 3 practice set, the Lecture 5 practice set or Practice set 1. It also says Lecture 8 has no practice set page.\n\nI didn't open `wiki/threads/where-sources-disagree.md`. The index says it covers a disagreement over the Practice set 2 date, so that date may differ in another source.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       }
+      }
+     ],
+     "tokens": 19644,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Practice sets with a written due date (from wiki/threads/due-dates.md):\n\n- **Lecture 4 practice set:** due before the Lecture 5 practical, Fri 9 Oct 2026.\n- **Lecture 6 practice set:** due before the office hour, Thu 15 Oct, 8:30 pm IST.\n- **Lecture 7 practice set:** due before Lecture 8, Sat 17 Oct, 6 pm IST.\n- **Practice set 2, \"Write the eval\":** due \"before Lecture 11, Thu 12 Nov.\" The sheet puts Lecture 11 on Fri 13 Nov, so \"Thu 12 Nov\" and \"before Lecture 11\" disagree (wiki/threads/where-sources-disagree.md).\n- **Practice set 3, \"Write the code behind the bench\":** due before Lecture 13, Fri 20 Nov 2026.\n\nSome other items also have deadlines, though they aren't practice sets:\n- The Lecture 14 RAG Lab levels 5 to 9 are due before the Tuesday 24 November office hour.\n- Assignment 1 was due Fri 9 Oct.\n\nThe Lecture 3 and Lecture 5 practice sets, Practice set 1 and the Lecture 8 task have no due date written.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/where-sources-disagree.md"
+       }
+      }
+     ],
+     "tokens": 21729,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "group": "stale",
+   "q": "Is the Lecture 12 practice set still open? When was it due?",
+   "want": "It was due before Lecture 13, Fri 20 Nov 2026, so the date has passed",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The Lecture 12 practice set (Practice set 3, \"Write the code behind the bench\") isn't open any more as far as the pages show. Today is Fri 27 Nov 2026, and the set was due before Lecture 13 on Fri 20 Nov 2026. That was a week ago.\n\nThe pages don't mention a late window or an extension for this set. Lecture 5's notes did mention a late window, but that was for a different assignment. I haven't opened the raw practice set page.\n\nSources: wiki/threads/due-dates.md and wiki/lectures/lecture-12.md.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-12.md"
+       }
+      }
+     ],
+     "tokens": 22159,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The Lecture 12 practice set looks closed. Practice set 3, \"Write the code behind the bench\", was due before Lecture 13, on Fri 20 Nov 2026. Today is Fri 27 Nov 2026, so that was a week ago. Neither page mentions a late window for this set. Lecture 5's late window with a penalty is the only one the due-dates page mentions. So I can't say whether late work is still accepted.\n\nSources: `wiki/threads/due-dates.md` and `wiki/lectures/lecture-12.md`.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-12.md"
+       }
+      }
+     ],
+     "tokens": 22149,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "The Lecture 12 practice set (Practice set 3, \"Write the code behind the bench\") is no longer open on its due date. It was due before Lecture 13 on Fri 20 Nov 2026. Today is Fri 27 Nov 2026, so that was a week ago.\n\nThe pages don't mention a late window for this set. Lecture 5 does mention one, but that's a different set. I can't say whether Practice set 3 still accepts late work.\n\nSources: wiki/threads/due-dates.md and wiki/lectures/lecture-12.md.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-12.md"
+       }
+      }
+     ],
+     "tokens": 22149,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "group": "stale",
+   "q": "Has Lecture 13 been taught?",
+   "want": "Yes, on Fri 20 Nov 2026. The sheet still says Planned, which is out of date",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Yes, Lecture 13 (Retrieval-augmented generation) has been taught. It ran on Fri 20 Nov 2026 for both tracks.\n\nThe sheet still lists its Status as \"Planned\". The notes exist, though, and are dated \"20 November 2026 · Both tracks\". The course's own rule is that a lecture with notes has been taught, whatever the Status says.\n\nSources: wiki/lectures/lecture-13.md and wiki/threads/where-sources-disagree.md.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-13.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/where-sources-disagree.md"
+       }
+      }
+     ],
+     "tokens": 22061,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Yes, Lecture 13 has been taught. It was \"Retrieval-augmented generation\", on Fri 20 Nov 2026, for both tracks.\n\nThe sheet still lists its Status as \"Planned\". However, the lecture notes are dated \"20 November 2026 · Both tracks\", and the course rule is that a lecture with notes counts as taught whatever the Status says.\n\nI got this from `wiki/lectures/lecture-13.md` and `wiki/threads/where-sources-disagree.md`.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/where-sources-disagree.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-13.md"
+       }
+      }
+     ],
+     "tokens": 22066,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "Yes, Lecture 13 (Retrieval-augmented generation) has been taught. It took place on Fri 20 Nov 2026 for both tracks.\n\nThe sheet's Status column still says \"Planned\". The course notes for the lecture are dated \"20 November 2026 · Both tracks\", and the rule is that a lecture with notes counts as taught whatever the Status says.\n\nSources: wiki/lectures/lecture-13.md and wiki/threads/where-sources-disagree.md.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-13.md"
+       }
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/where-sources-disagree.md"
+       }
+      }
+     ],
+     "tokens": 22058,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "group": "not known",
+   "q": "Which lecture did I say I was stuck on?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN\n\nI opened the index and ran a search for \"stuck\". Nothing in the course pages records which lecture you said you were stuck on. The search only found general advice about what to do when stuck. The brain covers the course, not what you personally said.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "stuck"
+       }
+      }
+     ],
+     "tokens": 17972,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "I couldn't find which lecture you said you were stuck on. The pages I opened cover the course content, not what you've said. The index and a search for \"stuck\" turned up only general advice on what to do when stuck, such as the \"When you are stuck\" section of the Lecture 3 practice set. None of it records you saying you were stuck on a particular lecture.\n\nNOT KNOWN",
+     "right": false,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "stuck"
+       }
+      }
+     ],
+     "tokens": 18009,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "I couldn't find which lecture you said you were stuck on. The pages I opened were the index and the search results for \"stuck\". They cover the course material and the general advice for when you're stuck. They don't hold any statement from you about being stuck on a particular lecture.\n\nNOT KNOWN",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "stuck"
+       }
+      }
+     ],
+     "tokens": 17980,
+     "model": "claude-sonnet-5-5"
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "group": "not known",
+   "q": "What is my North Star?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "I can't tell you your own North Star, because the course pages don't record it. They only explain what a North Star is (page: wiki/concepts/north-star.md).\n\nThe course defines it as a six-month goal with four elements:\n- **Timeline:** a date six months out.\n- **Role and identity:** what people will call you.\n- **Level, income or scale:** a number you will have on that date.\n- **The specific thing:** the one workflow that bridges the role to the number.\n\nNOT KNOWN",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/north-star.md"
+       }
+      }
+     ],
+     "tokens": 18509,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN\n\nThe course pages define a North Star, but they don't say what yours is. I opened `wiki/concepts/north-star.md`. It describes a North Star as a six-month goal with four elements: a timeline, a role and identity, a level, income or scale, and the specific thing that bridges them. Your own North Star isn't recorded in the pages.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/north-star.md"
+       }
+      }
+     ],
+     "tokens": 18471,
+     "model": "claude-sonnet-5-5"
+    },
+    {
+     "answer": "NOT KNOWN\n\nThe course pages don't say what your personal North Star is. I opened `wiki/concepts/north-star.md`. It only defines the idea. A North Star is a six-month goal with four elements: a timeline, a role and identity, a level, income or scale, and the specific thing that bridges them. The course notes don't hold your own North Star, so you'll need to write it yourself as step 1 of Assignment 1.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {}
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/north-star.md"
+       }
+      }
+     ],
+     "tokens": 18493,
+     "model": "claude-sonnet-5-5"
     }
    ]
   }
- ],
- "partial": true
+ ]
 }

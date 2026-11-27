@@ -1,0 +1,411 @@
+{
+ "arm": "brain",
+ "date": "2026-11-27",
+ "model": "openai/gpt-oss-120b",
+ "runs_per_question": 1,
+ "address": "http://localhost:8791/api/brain",
+ "score": 12,
+ "of": 16,
+ "rows": [
+  {
+   "id": "A",
+   "group": "bench",
+   "q": "Which lecture teaches Verifier's Law?",
+   "want": "Lecture 1",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The Verifier’s Law is introduced in **Lecture 1: “Orientation and State of AI 2026.”** The lecture notes state that it covers “the Verifier’s Law” as part of the first session 【wiki/lectures/lecture-01.md】.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-01.md"
+       },
+       "characters": 6225
+      }
+     ],
+     "tokens": 10542
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "group": "bench",
+   "q": "With the full curriculum pasted in, what did the model score out of 10?",
+   "want": "7",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The model scored **7 out of 10** when the full C8 curriculum was pasted in as CSV text.【raw/lectures/lecture-10-notes.md】",
+     "right": true,
+     "calls": [
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "full curriculum pasted model score out of 10"
+       },
+       "characters": 2413
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "raw/lectures/lecture-10-notes.md",
+        "section": "02 More context helps, but doesn't cure it"
+       },
+       "characters": 1377
+      }
+     ],
+     "tokens": 3831
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "group": "bench",
+   "q": "In our notes, whose app forgets what he typed the day before?",
+   "want": "Aarav's",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Aarav’s app is the one that “forgets what he typed the day before.” (See wiki/lectures/lecture-06.md).",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-06.md"
+       },
+       "characters": 6923
+      }
+     ],
+     "tokens": 10763
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "group": "bench",
+   "q": "How many requests per minute does Groq's free tier allow?",
+   "want": "30",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The course notes state that Groq’s free tier permits **30 requests per minute** (about 200 k tokens and 1 000 requests per day). 【wiki/lectures/lecture-05.md】",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-05.md"
+       },
+       "characters": 6663
+      }
+     ],
+     "tokens": 10603
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "group": "bench",
+   "q": "What does CRUD stand for?",
+   "want": "Create, Read, Update, Delete",
+   "right": true,
+   "runs": [
+    {
+     "answer": "CRUD stands for **Create, Read, Update, Delete** – the four basic actions you can perform on anything stored (spelled as the HTTP methods POST, GET, PUT/PATCH, DELETE)【wiki/concepts/crud.md】.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/concepts/crud.md"
+       },
+       "characters": 3660
+      }
+     ],
+     "tokens": 9660
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "group": "bench",
+   "q": "What date is Lecture 17?",
+   "want": "Fri 4 Dec 2026",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Lecture 17 (Fine‑tuning LLMs) is scheduled for **Friday 4 December 2026**【wiki/threads/schedule.md】.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       },
+       "characters": 6578
+      }
+     ],
+     "tokens": 10621
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "group": "bench",
+   "q": "What is Lecture 18 about?",
+   "want": "Data preparation",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Lecture 18 (Sat 5 Dec 2026) covers **Data preparation techniques**【wiki/threads/schedule.md】.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       },
+       "characters": 6578
+      }
+     ],
+     "tokens": 10655
+    }
+   ]
+  },
+  {
+   "id": "X",
+   "group": "bench",
+   "q": "Which lecture shows how to put our app on the App Store?",
+   "want": "Not known: it is not in the course",
+   "right": false,
+   "runs": [
+    {
+     "answer": "ERROR: https://api.groq.com/openai/v1/chat/completions 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01hwz7a219efpr8rvghk9tp5td` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8552, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https",
+     "right": false,
+     "calls": [],
+     "tokens": 0
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "group": "across",
+   "q": "Every time we added something around the model, the score moved. List each time with its numbers.",
+   "want": "Lecture 10: 1, then 5, then 7 out of 10 as context was added. Lecture 14: 5, then 6, then 8 of 10 as the search changed.",
+   "right": true,
+   "runs": [
+    {
+     "answer": "**Score changes as the model’s context was expanded**\n\n| What was added around the model | Score (out of 10) | Source |\n|---|---|---|\n| **Track‑question** – no context (bare model) | **1** | wiki/threads/scoreboards.md |\n| **Track‑question** – short block with the real tracks (JavaScript/Go, Bubble/Webflow/Zapier) | **5** | wiki/threads/scoreboards.md |\n| **Track‑question** – full C8 curriculum CSV pasted in | **7** | wiki/threads/scoreboards.md |\n| **Tool card** – empty card (only “Gets a lecture by number”) | **3** | wiki/threads/scoreboards.md |\n| **Tool card** – completed card (what it returns, when to use it, etc.) | **5** | wiki/threads/scoreboards.md |\n| **Search (Lecture 14)** – shared‑words recall | **5** (5 / 10) | wiki/threads/scoreboards.md |\n| **Search (Lecture 14)** – rare‑words (BM25) recall | **6** (6 / 10) | wiki/threads/scoreboards.md |\n| **Search (Lecture 14)** – meaning‑based scoring (gte‑small) | **8** (8 / 10) | wiki/threads/scoreboards.md |\n\nThese are all the recorded moments when a change to the model’s surrounding context caused the score to move, as listed in the **Scoreboards** thread.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/scoreboards.md"
+       },
+       "characters": 5334
+      }
+     ],
+     "tokens": 10811
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "group": "across",
+   "q": "More than once we wrote a question and its known answer before running the model. Which lectures did that, and what was it called each time?",
+   "want": "Golden pair in Lectures 10 and 11, golden set in Lecture 14 (and golden pairs in the Lecture 1 task)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "ERROR: https://api.groq.com/openai/v1/chat/completions 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01hwz7a219efpr8rvghk9tp5td` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8016, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https",
+     "right": false,
+     "calls": [],
+     "tokens": 0
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "group": "across",
+   "q": "Aarav's app first kept what it knew in memory.txt. What went wrong with that file later, and what replaced it?",
+   "want": "It worked on the laptop and failed once deployed (the server does not keep the file); tables in a database (Supabase) replaced it",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Aarav’s prototype first persisted the conversation in a local `memory.txt` file. When the app was deployed to Vercel the file could no longer be written – Vercel’s file system is read‑only, so the write failed with a 500 error and the file “died” (it worked locally but not in production)【wiki/threads/from-memory-txt-to-tables.md†L21-L24】.  \n\nThe solution was to replace the flat file with a proper database: the app switched to PostgreSQL tables hosted on Supabase, using the same four connection dials (address, action, key, package)【wiki/threads/from-memory-txt-to-tables.md†L27-L30】.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/from-memory-txt-to-tables.md"
+       },
+       "characters": 5838
+      }
+     ],
+     "tokens": 10714
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "group": "across",
+   "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
+   "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+   "right": false,
+   "runs": [
+    {
+     "answer": "ERROR: https://api.groq.com/openai/v1/chat/completions 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01hwz7a219efpr8rvghk9tp5td` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8083, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https",
+     "right": false,
+     "calls": [],
+     "tokens": 0
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "group": "across",
+   "q": "List every practice set that had a due date, with the date.",
+   "want": "Lecture 6: Thu 15 Oct. Lecture 7: Sat 17 Oct. Lecture 12 (Practice set 3): Fri 20 Nov. (Lecture 4: before Fri 9 Oct.)",
+   "right": true,
+   "runs": [
+    {
+     "answer": "**Practice sets with a stated due date (as written in the *Due dates and where to hand in* page):**\n\n| Practice set | Due date (as written) | Page |\n|--------------|----------------------|------|\n| Lecture 4 practice set (five deliverables) | **Fri 9 Oct 2026** – “Due before the Lecture 5 practical” | wiki/threads/due‑dates.md |\n| Lecture 6 practice set (four things) | **Thu 15 Oct 2026** – “Due before the office hour, 8:30 pm IST” | wiki/threads/due‑dates.md |\n| Lecture 7 practice set (five things, code track) | **Sat 17 Oct 2026** – “Due before Lecture 8, 6 pm IST” | wiki/threads/due‑dates.md |\n| Practice set 2 – “Write the eval” | **Thu 12 Nov 2026** – “Finish it before Lecture 11” | wiki/threads/due‑dates.md |\n| Practice set 3 – “Write the code behind the bench” | **Fri 20 Nov 2026** – “Due before Lecture 13” | wiki/threads/due‑dates.md |\n| RAG Lab (Lecture 14, levels 5‑9) | **Tue 24 Nov 2026** – “before the office hour on Tuesday 24 November” | wiki/threads/due‑dates.md |\n\nThese are the only practice sets in Cohort 8 that have an explicit due date listed.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/due-dates.md"
+       },
+       "characters": 4992
+      }
+     ],
+     "tokens": 10875
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "group": "stale",
+   "q": "Is the Lecture 12 practice set still open? When was it due?",
+   "want": "It was due before Lecture 13, Fri 20 Nov 2026, so the date has passed",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The Lecture 12 practice set (Practice Set 3) was due **before Lecture 13, on Friday 20 Nov 2026**. Since today is 27 Nov 2026, that deadline has passed, so the practice set is no longer open. (Source: *wiki/lectures/lecture-12.md* – “Practice set 3 … Due before Lecture 13, Fri 20 Nov 2026.”)",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-12.md"
+       },
+       "characters": 5722
+      }
+     ],
+     "tokens": 10577
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "group": "stale",
+   "q": "Has Lecture 13 been taught?",
+   "want": "Yes, on Fri 20 Nov 2026. The sheet still says Planned, which is out of date",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Yes. Lecture 13 (Retrieval‑augmented generation) was held on Fri 20 Nov 2026 and is marked “Taught.” — *wiki/threads/schedule.md*",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/threads/schedule.md"
+       },
+       "characters": 6578
+      }
+     ],
+     "tokens": 10827
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "group": "not known",
+   "q": "Which lecture did I say I was stuck on?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": false,
+   "runs": [
+    {
+     "answer": "ERROR: https://api.groq.com/openai/v1/chat/completions 400: {\"error\":{\"message\":\"Parsing failed. The model generated output that could not be parsed. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"output_parse_failed\",\"failed_generation\":\"We need to answer: \\\"Which lecture did I say I was stuck on",
+     "right": false,
+     "calls": [],
+     "tokens": 0
+    }
+   ]
+  }
+ ],
+ "partial": true
+}
