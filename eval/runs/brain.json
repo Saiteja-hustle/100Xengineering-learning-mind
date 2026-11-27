@@ -1,0 +1,40 @@
+{
+ "arm": "brain",
+ "date": "2026-11-27",
+ "model": "openai/gpt-oss-120b",
+ "runs_per_question": 1,
+ "address": "http://localhost:8791/api/brain",
+ "score": 1,
+ "of": 1,
+ "rows": [
+  {
+   "id": "A",
+   "group": "bench",
+   "q": "Which lecture teaches Verifier's Law?",
+   "want": "Lecture 1",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The Verifier’s Law is introduced in **Lecture 1: “Orientation and State of AI 2026.”** The lecture notes state that it covers “the Verifier’s Law” as part of the first session 【wiki/lectures/lecture-01.md】.",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-01.md"
+       },
+       "characters": 6225
+      }
+     ],
+     "tokens": 10542
+    }
+   ]
+  }
+ ],
+ "partial": true
+}

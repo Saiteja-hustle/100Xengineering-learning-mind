@@ -24,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOLDERS = [("lectures", "Lectures"), ("concepts", "Ideas"), ("threads", "Across lectures"),
            ("how-to", "How to"), ("course", "From sand to language models")]
 MAX_WORDS, MAX_INDEX = 600, 200
+SUMMARISED = ("lectures", "threads")   # idea, how-to and course pages are listed by title only
 NEED = ["title", "summary", "updated", "written_by", "approved_by"]
 _cache = {}
 
@@ -123,14 +124,16 @@ def check_page(page):
 
 def build_index(pages):
     lines = ["# Index", "", "One line per wiki page. Read this first, then open only the pages you need.",
-             "Dates, lecture titles and due dates: open `wiki/threads/schedule.md`.", ""]
+             "For a date or a lecture title, open `wiki/threads/schedule.md`. For a due date, open `wiki/threads/due-dates.md`.", ""]
     for folder, label in FOLDERS:
         mine = sorted((rel, meta) for rel, meta in pages if rel.split(os.sep)[1] == folder)
         if not mine:
             continue
         lines += ["## " + label, ""]
         for rel, meta in mine:
-            lines.append("- [%s](%s): %s" % (meta.get("title", rel), rel.replace(os.sep, "/"), meta.get("summary", "")))
+            line = "- [%s](%s)" % (meta.get("title", rel), rel.replace(os.sep, "/"))
+            # the index is read on every question, so only the pages that need a summary get one
+            lines.append(line + (": " + meta.get("summary", "") if folder in SUMMARISED else ""))
         lines.append("")
     out = "\n".join(lines).rstrip() + "\n"
     with open(os.path.join(ROOT, "index.md"), "w", encoding="utf-8") as f:

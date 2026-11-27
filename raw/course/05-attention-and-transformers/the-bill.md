@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/05-attention-and-transformers/the-bill.html
 about: Chapter 5 · attention Lesson 6 of 7 · 2 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 63
+words: 64
 ---
 
 # Why long prompts cost more
 
-All this listening has a cost. Every listens to every token before it.
+All this listening has a cost. Every token listens to every token before it.
 
 > Caption: Work out the pairs in a 1,000-token prompt.
 

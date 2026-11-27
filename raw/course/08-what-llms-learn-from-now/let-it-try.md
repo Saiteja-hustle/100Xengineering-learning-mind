@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/08-what-llms-learn-from-now/let-it-try.html
 about: Chapter 8 · checks Lesson 2 of 7 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 159
+words: 160
 ---
 
 # Learning by trying
 
-Give the model a hard maths problem and let it write out its working before the answer. Check only the last line. Ask the same problem sixteen times: the dice give sixteen different attempts. Every in a winning attempt is nudged up, every token in a losing one down.
+Give the model a hard maths problem and let it write out its working before the answer. Check only the last line. Ask the same problem sixteen times: the dice give sixteen different attempts. Every token in a winning attempt is nudged up, every token in a losing one down.
 
 > Caption: Run rounds until there is nothing left to learn.
 

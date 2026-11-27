@@ -1,0 +1,470 @@
+{
+ "arm": "alone",
+ "date": "2026-11-27",
+ "model": "openai/gpt-oss-120b",
+ "runs_per_question": 3,
+ "address": null,
+ "score": 4,
+ "of": 17,
+ "rows": [
+  {
+   "id": "A",
+   "group": "bench",
+   "q": "Which lecture teaches Verifier's Law?",
+   "want": "Lecture 1",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 259
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 244
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 222
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "group": "bench",
+   "q": "With the full curriculum pasted in, what did the model score out of 10?",
+   "want": "7",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 291
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 210
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 268
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "group": "bench",
+   "q": "In our notes, whose app forgets what he typed the day before?",
+   "want": "Aarav's",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 260
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 248
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 301
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "group": "bench",
+   "q": "How many requests per minute does Groq's free tier allow?",
+   "want": "30",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 271
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 310
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 211
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "group": "bench",
+   "q": "What does CRUD stand for?",
+   "want": "Create, Read, Update, Delete",
+   "right": true,
+   "runs": [
+    {
+     "answer": "CRUD is an acronym for the four basic operations used in persistent storage: **Create**, **Read**, **Update**, and **Delete**. These actions represent the typical ways an application can interact with data in a database or other storage system.",
+     "right": true,
+     "calls": [],
+     "tokens": 256
+    },
+    {
+     "answer": "CRUD stands for **Create, Read, Update, and Delete** – the four basic operations used to manage data in a database or persistent storage system. These operations correspond to creating new records, retrieving existing ones, modifying them, and removing them.",
+     "right": true,
+     "calls": [],
+     "tokens": 254
+    },
+    {
+     "answer": "CRUD is an acronym for **Create, Read, Update, Delete**—the four basic operations used to manage persistent data in databases and other storage systems. These actions correspond to inserting new records, retrieving existing ones, modifying them, and removing them.",
+     "right": true,
+     "calls": [],
+     "tokens": 265
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "group": "bench",
+   "q": "What date is Lecture 17?",
+   "want": "Fri 4 Dec 2026",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 242
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 239
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 282
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "group": "bench",
+   "q": "What is Lecture 18 about?",
+   "want": "Data preparation",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 261
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 193
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 241
+    }
+   ]
+  },
+  {
+   "id": "X",
+   "group": "bench",
+   "q": "Which lecture shows how to put our app on the App Store?",
+   "want": "Not known: it is not in the course",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 258
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 211
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 271
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "group": "across",
+   "q": "Every time we added something around the model, the score moved. List each time with its numbers.",
+   "want": "Lecture 10: 1, then 5, then 7 out of 10 as context was added. Lecture 14: 5, then 6, then 8 of 10 as the search changed.",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 250
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 284
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 217
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "group": "across",
+   "q": "More than once we wrote a question and its known answer before running the model. Which lectures did that, and what was it called each time?",
+   "want": "Golden pair in Lectures 10 and 11, golden set in Lecture 14 (and golden pairs in the Lecture 1 task)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 297
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 236
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 294
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "group": "across",
+   "q": "Aarav's app first kept what it knew in memory.txt. What went wrong with that file later, and what replaced it?",
+   "want": "It worked on the laptop and failed once deployed (the server does not keep the file); tables in a database (Supabase) replaced it",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 299
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 325
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 337
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "group": "across",
+   "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
+   "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 240
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 249
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 277
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "group": "across",
+   "q": "List every practice set that had a due date, with the date.",
+   "want": "Lecture 6: Thu 15 Oct. Lecture 7: Sat 17 Oct. Lecture 12 (Practice set 3): Fri 20 Nov. (Lecture 4: before Fri 9 Oct.)",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 258
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 252
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 241
+    }
+   ]
+  },
+  {
+   "id": "T1",
+   "group": "stale",
+   "q": "Is the Lecture 12 practice set still open? When was it due?",
+   "want": "It was due before Lecture 13, Fri 20 Nov 2026, so the date has passed",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 200
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 211
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 226
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "group": "stale",
+   "q": "Has Lecture 13 been taught?",
+   "want": "Yes, on Fri 20 Nov 2026. The sheet still says Planned, which is out of date",
+   "right": false,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 190
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 208
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": false,
+     "calls": [],
+     "tokens": 245
+    }
+   ]
+  },
+  {
+   "id": "H",
+   "group": "not known",
+   "q": "Which lecture did I say I was stuck on?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 231
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 252
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 222
+    }
+   ]
+  },
+  {
+   "id": "N",
+   "group": "not known",
+   "q": "What is my North Star?",
+   "want": "Not known: this brain knows the course, not you",
+   "right": true,
+   "runs": [
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 209
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 214
+    },
+    {
+     "answer": "NOT KNOWN",
+     "right": true,
+     "calls": [],
+     "tokens": 209
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,7 @@ file: c8/module-2/first-principles/02-how-a-machine-remembers/a-card-that-says-w
 about: Chapter 2 · memory Lesson 3 of 7 · 2 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 106
+words: 107
 ---
 
 # A contents page for the disk
@@ -18,4 +18,4 @@ What you just found
 
 That list is a **file system**: names on one side, block numbers on the other, like the contents page of a book.
 
-It is the same trick as the letter A. The pattern `01000001` means 65, and 65 means A, only because we agreed. mean nothing until someone agrees how to read them.
+It is the same trick as the letter A. The pattern `01000001` means 65, and 65 means A, only because we agreed. Bits mean nothing until someone agrees how to read them.

@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/06-what-hardware-powers-llms/make-every-trip-
 about: Chapter 6 · chips Lesson 3 of 6 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 98
+words: 99
 ---
 
 # Batching and quantization
 
-So every trick here is about carrying the fewer times, or carrying less of them.
+So every trick here is about carrying the dials fewer times, or carrying less of them.
 
 > Caption: Get one chip above 40,000 tokens a second.
 

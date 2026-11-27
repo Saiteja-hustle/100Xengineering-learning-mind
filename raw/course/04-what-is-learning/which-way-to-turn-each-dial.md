@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/04-what-is-learning/which-way-to-turn-each-di
 about: Chapter 4 · learning Lesson 8 of 11 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 138
+words: 140
 ---
 
 # Loss and gradient: which way to turn each dial
 
-A new model starts with random. Cover the last of a real sentence, let it guess, then uncover. It gave Paris a 2% chance. The score for how far off it was is the **loss**. Lower is better. Picture the loss as hills and valleys, with you standing on them in fog.
+A new model starts with random dials. Cover the last token of a real sentence, let it guess, then uncover. It gave Paris a 2% chance. The score for how far off it was is the **loss**. Lower is better. Picture the loss as hills and valleys, with you standing on them in fog.
 
 > Caption: Reach the bottom in 8 steps or fewer.
 

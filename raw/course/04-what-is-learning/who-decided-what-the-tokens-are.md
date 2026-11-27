@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/04-what-is-learning/who-decided-what-the-toke
 about: Chapter 4 · learning Lesson 3 of 11 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 138
+words: 140
 ---
 
 # Tokens: who decided them?
 
-Start with 256, one for each possible. In English that is about one per letter. It works, but then " the capital of France is" is 25 tokens, and the model must guess 25 times to write it. Bigger tokens mean fewer guesses. Nobody picks them by hand. The machine counts.
+Start with 256 tokens, one for each possible byte. In English that is about one per letter. It works, but then " the capital of France is" is 25 tokens, and the model must guess 25 times to write it. Bigger tokens mean fewer guesses. Nobody picks them by hand. The machine counts.
 
 > Caption: Merge pairs until "the" is one token.
 

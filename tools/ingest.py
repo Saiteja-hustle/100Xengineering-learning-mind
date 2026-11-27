@@ -158,7 +158,11 @@ class Page:
                 if type(c) is NavigableString:
                     out.append(squash(str(c)))
                 continue
-            if not isinstance(c, Tag) or c.name in DROP or c.name == "svg":
+            if not isinstance(c, Tag) or c.name == "svg":
+                continue
+            # a word you can tap for its meaning is still a word of the sentence
+            term = c.name == "button" and (c.has_attr("data-term") or c.has_attr("data-def"))
+            if c.name in DROP and not term:
                 continue
             t = self.inline(c).strip()
             if c.name == "br":
@@ -200,7 +204,8 @@ class Page:
                 if type(c) is NavigableString:
                     run.append(c)
                 continue
-            if c.name in DROP or c.get("hidden") is not None:
+            term = c.name == "button" and (c.has_attr("data-term") or c.has_attr("data-def"))
+            if (c.name in DROP and not term) or c.get("hidden") is not None:
                 continue
             if c.name not in BLOCKS:
                 run.append(c)

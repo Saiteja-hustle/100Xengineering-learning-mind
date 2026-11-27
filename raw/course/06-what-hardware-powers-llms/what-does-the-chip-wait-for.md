@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/06-what-hardware-powers-llms/what-does-the-ch
 about: Chapter 6 · chips Lesson 2 of 6 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 131
+words: 135
 ---
 
 # What does the chip wait for?
 
-But the do not live inside the workers. They sit in the 's memory, its own workbench, a short trip away.
+But the dials do not live inside the workers. They sit in the GPU's memory, its own workbench, a short trip away.
 
 > Caption: For one token, what takes longer?
 
@@ -20,6 +20,6 @@ But the do not live inside the workers. They sit in the 's memory, its own workb
 
 What you just found
 
-Each dial is stored in 16, which is 2. Eight billion dials × 2 bytes = 16 gigabytes, carried to the workers for every single. GPU memory moves about 3 terabytes a second, so that trip takes about 5 thousandths of a second: some 300 times longer than the maths. The workers spend almost all their time waiting.
+Each dial is stored in 16 bits, which is 2 bytes. Eight billion dials × 2 bytes = 16 gigabytes, carried to the workers for every single token. GPU memory moves about 3 terabytes a second, so that trip takes about 5 thousandths of a second: some 300 times longer than the maths. The workers spend almost all their time waiting.
 
 > Principle 11The maths is cheap. Moving the numbers is the cost.

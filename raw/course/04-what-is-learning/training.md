@@ -5,7 +5,7 @@ file: c8/module-2/first-principles/04-what-is-learning/training.html
 about: Chapter 4 · learning Lesson 9 of 11 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 115
+words: 118
 ---
 
 # Training, a trillion times
@@ -21,4 +21,4 @@ Guess, measure the mistake, feed it back. Then the next sentence. A trillion tim
 
 What you just found
 
-"France" and "Paris" sat side by side in millions of sentences. Each time, the dropped a little. That is how the came to know. Rule of thumb: about twenty of reading for every dial. Recent models read more than 15 trillion tokens.
+"France" and "Paris" sat side by side in millions of sentences. Each time, the loss dropped a little. That is how the dials came to know. Rule of thumb: about twenty tokens of reading for every dial. Recent models read more than 15 trillion tokens.

@@ -5,7 +5,7 @@ file: c8/module-2/first-principles/07-guesser-to-assistant/same-loop-different-t
 about: Chapter 7 · assistant Lesson 4 of 7 · 2 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 61
+words: 62
 ---
 
 # Same loop, different teachers
@@ -20,4 +20,4 @@ Three stages, one recipe.
 
 What you just found
 
-The goal, the and the loop never change. Only the feedback does. That recipe, in November 2022, produced ChatGPT.
+The goal, the loss and the loop never change. Only the feedback does. That recipe, in November 2022, produced ChatGPT.

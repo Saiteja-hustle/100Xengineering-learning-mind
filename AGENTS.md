@@ -1,7 +1,7 @@
 # The rules
 
 This folder is the 100x brain: what Cohort 8 has been taught, as plain files.
-Every model that works here follows these rules. So does every person.
+Every LLM that works here follows these rules. So does every person.
 
 ## When you answer a question
 
@@ -15,7 +15,7 @@ Every model that works here follows these rules. So does every person.
 ## When you write
 
 1. Never change a file in `raw/`. Only `tools/ingest.py` writes there.
-2. A model writes in `wiki/`, `index.md`, `gaps.md` and `log.md`. People write `decisions/`, `eval/` and this file.
+2. An LLM writes in `wiki/`, `index.md`, `gaps.md` and `log.md`. People write `decisions/`, `eval/` and this file.
 3. Every paragraph and every list line ends with a link to its source: the file in `raw/` and the section. No source, no line.
 4. Copy numbers, dates, names and quoted words exactly as the source has them.
 5. Use the course's own words. If a lecture gave an idea a name, use that name and say which lecture.
@@ -36,7 +36,7 @@ Every model that works here follows these rules. So does every person.
 title: The golden set
 summary: Questions whose right passage you already know, used to score a search. Lecture 14.
 updated: 2026-11-27
-written_by: the model's name
+written_by: the LLM's name
 approved_by:
 ---
 

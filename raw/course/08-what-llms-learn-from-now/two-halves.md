@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/08-what-llms-learn-from-now/two-halves.html
 about: Chapter 8 · checks Lesson 6 of 7 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 174
+words: 175
 ---
 
 # The model and the rules around it
 
-Every useful AI system has two halves, the purple and orange boxes from [Lecture 9](https://100x-curriculum.vercel.app/c8/module-2/lecture-09-llms-from-first-principles/notes#s01). Purple predicts: the model and its. Orange follows rules: the tools, the records, the checks.
+Every useful AI system has two halves, the purple and orange boxes from [Lecture 9](https://100x-curriculum.vercel.app/c8/module-2/lecture-09-llms-from-first-principles/notes#s01). Purple predicts: the model and its dials. Orange follows rules: the tools, the records, the checks.
 
 > Caption: Which half does each job belong to?
 

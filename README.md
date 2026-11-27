@@ -1,6 +1,6 @@
 # The 100x brain
 
-Everything Cohort 8 has been taught, as one folder of plain files. A model can read it. A person can check it.
+Everything Cohort 8 has been taught, as one folder of plain files. An LLM can read it. A person can check it.
 
 Ask it a question about the course and it answers from a page. The page names the source it came from, so you can check the answer yourself.
 
@@ -10,15 +10,15 @@ Ask it a question about the course and it answers from a page. The page names th
 
 Three steps, always in this order.
 
-1. **Sources go in.** Every published page of the course is copied into `raw/`. Nobody edits those copies, not a model and not a person.
-2. **A model writes.** It reads the sources and writes short pages in `wiki/`: one per lecture, one per idea. Every line ends with a link to its source.
+1. **Sources go in.** Every published page of the course is copied into `raw/`. Nobody edits those copies, not an LLM and not a person.
+2. **An LLM writes.** It reads the sources and writes short pages in `wiki/`: one per lecture, one per idea. Every line ends with a link to its source.
 3. **A person approves.** Each change is a commit. A person reads it before it is kept, and can undo it.
 
 ```
  the course site          this folder
  ───────────────          ─────────────────────────────────────────────
  published pages  ──▶  raw/  ──▶  wiki/  ──▶  index.md  ──▶  an answer,
- the sheet             copied,     a model     one line        with its
+ the sheet             copied,     an LLM     one line        with its
                        never       writes,     per page,       source
                        edited      a person    read first
                                    approves
@@ -26,7 +26,7 @@ Three steps, always in this order.
                                        └──── gaps.md ◀── "not known"
 ```
 
-To answer, the model does not read every page. It reads `index.md`, opens the few pages it needs, and answers from them.
+To answer, the LLM does not read every page. It reads `index.md`, opens the few pages it needs, and answers from them.
 
 If the answer is not there, it says "not known" and the question goes into `gaps.md`. The next write fixes it. That is how the brain grows.
 
@@ -35,14 +35,14 @@ If the answer is not there, it says "not known" and the question goes into `gaps
 | Path | What it is | Who writes it |
 | --- | --- | --- |
 | `AGENTS.md` | The rules. Any tool that opens this folder reads them first | A person |
-| `index.md` | One line per wiki page. Read first, every time | A model, approved by a person |
+| `index.md` | One line per wiki page. Read first, every time | An LLM, approved by a person |
 | `log.md` | One dated line per change | Whoever made the change |
 | `gaps.md` | Questions the brain could not answer | Whoever asked |
 | `raw/` | The sources: lecture notes, the first-principles course, practice sets, the curriculum sheet | Only `tools/ingest.py` |
-| `wiki/` | Pages written from the sources: `lectures/`, `concepts/`, `threads/`, `how-to/` | A model, approved by a person |
+| `wiki/` | Pages written from the sources: `lectures/`, `concepts/`, `threads/`, `how-to/`, `course/` | An LLM, approved by a person |
 | `decisions/` | Why the course is taught the way it is. One dated file per decision | A person |
 | `eval/` | Questions with known answers, and the score after each change | A person writes the questions |
-| `tools/` | `ingest.py` copies pages into `raw/`. `lint.py` checks every wiki page against the rules and rebuilds `index.md` | A person |
+| `tools/` | `ingest.py` copies pages into `raw/`. `lint.py` checks every wiki page and rebuilds `index.md`. `pack.py` packs the pages for the address | A person |
 
 ## The rules, in short
 
@@ -53,26 +53,41 @@ The full list is in [AGENTS.md](AGENTS.md).
 - Every claim names its source.
 - Date every page. Replace a line that is no longer true, and keep the old one.
 - Say "not known" when the pages do not hold the answer.
-- A model proposes. A person approves.
+- An LLM proposes. A person approves.
 
 ## What counts as a source
 
 A page goes into `raw/` when it is published, the curriculum map links to it, its lecture has been taught, and it has prose to read. `raw/README.md` lists every page that is in, and every page that is left out with the reason.
 
-To take in the latest pages:
-
-```
-python3 tools/ingest.py
-```
-
-It needs the course site's repo next to this one, and `pip install beautifulsoup4`. A second run on an unchanged site changes nothing.
-
 ## Three ways to use it
 
-| Way in | What you do | Ready? |
-| --- | --- | --- |
-| Browse | Open `index.md` here on GitHub and click through | When the wiki is written |
-| Ask | Give the brain's address to your chat app and ask a question | Not built yet |
-| Copy | Start your own brain from a blank template with the same folders and rules | Not built yet |
+| Way in | What you do |
+| --- | --- |
+| Browse | Open [index.md](index.md) here on GitHub and click through. Every line of a wiki page links to its source |
+| Ask | Give your chat app the brain's address, the way you added the sheet's server in Lecture 11, and ask a question |
+| Copy | Start your own from [my-brain](https://github.com/Siddhant-Goswami/my-brain), a blank template with the same folders and rules |
+
+The address:
+
+```
+https://100x-curriculum.vercel.app/api/brain
+```
+
+It has three tools, all read only: `read_index`, `open_page` and `search`. It serves exactly the files in this folder, packed by `tools/pack.py`.
 
 Your own brain does not copy the course notes. It keeps your files, and asks this one about the course.
+
+## Does it work?
+
+`eval/` holds 17 questions with known answers, written before the first wiki page. The same LLM answers them three ways, and rules mark the answers. The table is in [eval/scores.md](eval/scores.md).
+
+## Keeping it current
+
+```
+python3 tools/ingest.py      # take in new and changed course pages
+python3 tools/lint.py        # check every wiki page against the rules, rebuild index.md
+python3 eval/run.py brain    # score the 17 questions again
+python3 tools/pack.py        # pack the approved pages for the address
+```
+
+`ingest.py` needs the course site's repo next to this one, and `pip install beautifulsoup4`. A second run on an unchanged site changes nothing.

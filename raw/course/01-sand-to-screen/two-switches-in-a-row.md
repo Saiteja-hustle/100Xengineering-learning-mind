@@ -5,7 +5,7 @@ file: c8/module-2/first-principles/01-sand-to-screen/two-switches-in-a-row.html
 about: Chapter 1 · sand to bits Lesson 3 of 7 · 2 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 129
+words: 130
 ---
 
 # The carry: two switches in a row
@@ -16,7 +16,7 @@ Now wire two switches one after the other on the same wire.
 
 What you just found
 
-Current gets through only when both are on. Now look at what adding two digits needs:
+Current gets through only when both are on. Now look at what adding two binary digits needs:
 
 | A + B | In binary | Carry digit |
 | --- | --- | --- |

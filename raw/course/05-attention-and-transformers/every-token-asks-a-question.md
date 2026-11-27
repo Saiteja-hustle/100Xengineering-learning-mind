@@ -5,12 +5,12 @@ file: c8/module-2/first-principles/05-attention-and-transformers/every-token-ask
 about: Chapter 5 · attention Lesson 3 of 7 · 3 min
 taken: 2026-11-27
 site_commit: 4fd0f0d
-words: 181
+words: 182
 ---
 
 # Attention: every token asks a question
 
-Every makes three things from its list of numbers: a **question** (what it is looking for), a **label** (what it offers) and a **message** (what it passes on if chosen). Follow the last token, "is".
+Every token makes three things from its list of numbers: a **question** (what it is looking for), a **label** (what it offers) and a **message** (what it passes on if chosen). Follow the last token, "is".
 
 > Caption: Pick the two words "is" should listen to most.
 
