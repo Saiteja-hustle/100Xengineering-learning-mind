@@ -64,5 +64,6 @@ Lecture 7 ran on Fri 16 Oct 2026, titled "Connect backend to database" on the sh
 - Overview: https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/ [Overview](../../raw/lectures/lecture-07-overview.md)
 - Notes with sketches: https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes [Notes](../../raw/lectures/lecture-07-notes.md)
 - Practice set: https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/practice-set [Practice set](../../raw/practice/lecture-07-practice-set.md)
+- No-code notes: https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes-no-code [source](../../raw/lectures/lecture-07-notes-no-code.md)
 
-See also: [Lecture 6](lecture-06.md), [Lecture 8](lecture-08.md), [FastAPI](../concepts/fastapi.md), [Pydantic](../concepts/pydantic.md), [Deploy a FastAPI app to Vercel](../how-to/deploy-a-fastapi-app-to-vercel.md)
+See also: [No-code track](lecture-07-no-code.md), [Lecture 6](lecture-06.md), [Lecture 8](lecture-08.md), [FastAPI](../concepts/fastapi.md), [Pydantic](../concepts/pydantic.md), [Deploy a FastAPI app to Vercel](../how-to/deploy-a-fastapi-app-to-vercel.md)

@@ -34,6 +34,8 @@ MIN_WORDS = 40
 # Pages held back until their lecture is taught. Remove a line to take them in.
 HOLD = {
     "c8/module-2/lecture-16-": "held until Lecture 16 is taught (Sat 28 Nov 2026)",
+    "c8/module-2/lecture-15-": "held until Lecture 15 is taught (Fri 27 Nov 2026)",
+    "harness-engineering-2/": "held until Lecture 16 is taught (Sat 28 Nov 2026): it uses the name Lecture 16 derives",
 }
 # Parts of a page that are cut before it is saved, with the reason.
 CUT = {

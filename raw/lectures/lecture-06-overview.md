@@ -5,8 +5,8 @@ file: c8/module-2/lecture-06-databases-and-domain-modelling/index.html
 lecture: 6
 about: Cohort 8 · Module 2 · Lecture 6 · Sat 10 Oct 2026
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 242
+site_commit: 0f4c65a
+words: 246
 ---
 
 # Databases and domain modelling
@@ -47,6 +47,6 @@ The lab is seven levels and takes about 2 hours. It saves on your device, so you
 
 ## When you need it
 
-[Do thisThe Modelling Lab](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/playgrounds/modelling-lab) [ReadNotes](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/notes) [SubmitPractice set](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/practice-set) [StuckTroubleshooting](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/troubleshooting) Track progressChecklist on the map [RefresherLecture 4 · your API table](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/practice-set#s04)
+[ReadOffice hour, 15 Oct](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/office-hour) [Do thisThe Modelling Lab](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/playgrounds/modelling-lab) [ReadNotes](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/notes) [SubmitPractice set](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/practice-set) [StuckTroubleshooting](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/troubleshooting) Track progressChecklist on the map [RefresherLecture 4 · your API table](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/practice-set#s04)
 
 Decide what is worth storing before you pick where to store it.Next: [Lecture 7, Fri 16 Oct](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/), the key leaves the browser. Then [Lecture 8, Sat 17 Oct](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/): these tables, typed into Supabase, and a row that survives a refresh.

@@ -3,14 +3,14 @@
 Written by `tools/ingest.py`. Nobody edits these files, not a model and not a person.
 When a page changes on the site, the script replaces its copy here and git keeps the old one.
 
-Site commit `4fd0f0d`. The site has 150 published pages. 126 are in, 24 are left out.
-With the sheet that is 128 files and 101,878 words.
+Site commit `8454036`. The site has 163 published pages. 136 are in, 27 are left out.
+With the sheet that is 138 files and 123,980 words.
 
 | Folder | Files | Words |
 | --- | --- | --- |
 | `course/` | 59 | 10,377 |
-| `lectures/` | 48 | 67,648 |
-| `practice/` | 19 | 19,969 |
+| `lectures/` | 54 | 84,384 |
+| `practice/` | 23 | 25,335 |
 | `sheet/` | 2 | 3,884 |
 
 ## What is in
@@ -84,11 +84,12 @@ With the sheet that is 128 files and 101,878 words.
 | [lectures/code-track-tick-list.md](lectures/code-track-tick-list.md) | [The Checklist](https://100x-curriculum.vercel.app/c8/tick-list) | 703 |
 | [lectures/code-track-troubleshooting.md](lectures/code-track-troubleshooting.md) | [Troubleshooting: Building UI](https://100x-curriculum.vercel.app/c8/troubleshooting) | 322 |
 | [lectures/lecture-01-notes.md](lectures/lecture-01-notes.md) | [Lecture Notes: Orientation and State of AI 2026](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/notes) | 2,701 |
-| [lectures/lecture-01-overview.md](lectures/lecture-01-overview.md) | [Orientation and State of AI 2026](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/) | 167 |
+| [lectures/lecture-01-overview.md](lectures/lecture-01-overview.md) | [Orientation and State of AI 2026](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/) | 177 |
 | [lectures/lecture-02-notes.md](lectures/lecture-02-notes.md) | [Lecture Notes: What Is an Interface](https://100x-curriculum.vercel.app/c8/module-2/lecture-02-what-is-an-interface/notes) | 3,054 |
 | [lectures/lecture-02-overview.md](lectures/lecture-02-overview.md) | [What Is an Interface](https://100x-curriculum.vercel.app/c8/module-2/lecture-02-what-is-an-interface/) | 172 |
+| [lectures/lecture-03-notes-no-code.md](lectures/lecture-03-notes-no-code.md) | [Lecture Notes: PRD to UI design to frontend app](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes-no-code) | 2,626 |
 | [lectures/lecture-03-notes.md](lectures/lecture-03-notes.md) | [Lecture Notes: Building UI, Design to Code](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes) | 2,884 |
-| [lectures/lecture-03-overview.md](lectures/lecture-03-overview.md) | [Building UI: Design to Deploy](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/) | 160 |
+| [lectures/lecture-03-overview.md](lectures/lecture-03-overview.md) | [Building UI: Design to Deploy](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/) | 183 |
 | [lectures/lecture-04-key-safety.md](lectures/lecture-04-key-safety.md) | [Keys](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/key-safety) | 870 |
 | [lectures/lecture-04-kit.md](lectures/lecture-04-kit.md) | [Lecture 4 Kit](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/kit) | 2,183 |
 | [lectures/lecture-04-network-tab.md](lectures/lecture-04-network-tab.md) | [Reading the Network Tab](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/network-tab) | 1,521 |
@@ -97,18 +98,21 @@ With the sheet that is 128 files and 101,878 words.
 | [lectures/lecture-04-request-builder.md](lectures/lecture-04-request-builder.md) | [Request Builder](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/playgrounds/request-builder) | 2,442 |
 | [lectures/lecture-04-the-wire.md](lectures/lecture-04-the-wire.md) | [The Wire](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/playgrounds/the-wire) | 1,275 |
 | [lectures/lecture-04-troubleshooting.md](lectures/lecture-04-troubleshooting.md) | [Troubleshooting: When a Request Fails](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/troubleshooting) | 1,935 |
+| [lectures/lecture-05-notes-no-code.md](lectures/lecture-05-notes-no-code.md) | [Lecture Notes: Building APIs and backend](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/notes-no-code) | 2,767 |
 | [lectures/lecture-05-notes.md](lectures/lecture-05-notes.md) | [Lecture Notes: APIs, Rip Off the Cushion](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/notes) | 1,670 |
-| [lectures/lecture-05-overview.md](lectures/lecture-05-overview.md) | [Building APIs and Backend](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/) | 229 |
+| [lectures/lecture-05-overview.md](lectures/lecture-05-overview.md) | [Building APIs and Backend](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/) | 231 |
 | [lectures/lecture-05-troubleshooting.md](lectures/lecture-05-troubleshooting.md) | [Troubleshooting: Lecture 5](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/troubleshooting) | 303 |
 | [lectures/lecture-06-modelling-lab.md](lectures/lecture-06-modelling-lab.md) | [The Modelling Lab](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/playgrounds/modelling-lab) | 959 |
 | [lectures/lecture-06-notes.md](lectures/lecture-06-notes.md) | [Lecture Notes: Databases and Domain Modelling](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/notes) | 2,331 |
-| [lectures/lecture-06-overview.md](lectures/lecture-06-overview.md) | [Databases and Domain Modelling](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/) | 242 |
+| [lectures/lecture-06-overview.md](lectures/lecture-06-overview.md) | [Databases and Domain Modelling](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/) | 246 |
 | [lectures/lecture-06-troubleshooting.md](lectures/lecture-06-troubleshooting.md) | [Troubleshooting: Lecture 6](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/troubleshooting) | 1,050 |
 | [lectures/lecture-06-whiteboard.md](lectures/lecture-06-whiteboard.md) | [Lecture 6 on a Whiteboard](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/whiteboard) | 2,261 |
+| [lectures/lecture-07-notes-no-code.md](lectures/lecture-07-notes-no-code.md) | [Lecture Notes: Connect backend to the database](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes-no-code) | 2,640 |
 | [lectures/lecture-07-notes.md](lectures/lecture-07-notes.md) | [Lecture Notes: Connect Backend to the Database](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes) | 2,616 |
-| [lectures/lecture-07-overview.md](lectures/lecture-07-overview.md) | [Connect Backend to the Database](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/) | 202 |
+| [lectures/lecture-07-overview.md](lectures/lecture-07-overview.md) | [Connect Backend to the Database](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/) | 204 |
+| [lectures/lecture-08-notes-no-code.md](lectures/lecture-08-notes-no-code.md) | [Lecture Notes: End to end MVP build and deploy](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/notes-no-code) | 2,644 |
 | [lectures/lecture-08-notes.md](lectures/lecture-08-notes.md) | [Lecture Notes: End to End MVP](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/notes) | 2,180 |
-| [lectures/lecture-08-overview.md](lectures/lecture-08-overview.md) | [End to End MVP](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/) | 229 |
+| [lectures/lecture-08-overview.md](lectures/lecture-08-overview.md) | [End to End MVP](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/) | 239 |
 | [lectures/lecture-08-whiteboard.md](lectures/lecture-08-whiteboard.md) | [Lecture 8 on a Whiteboard](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/whiteboard) | 3,268 |
 | [lectures/lecture-09-notes.md](lectures/lecture-09-notes.md) | [Lecture Notes: LLMs from First Principles](https://100x-curriculum.vercel.app/c8/module-2/lecture-09-llms-from-first-principles/notes) | 3,036 |
 | [lectures/lecture-09-overview.md](lectures/lecture-09-overview.md) | [LLMs from First Principles](https://100x-curriculum.vercel.app/c8/module-2/lecture-09-llms-from-first-principles/) | 180 |
@@ -118,26 +122,32 @@ With the sheet that is 128 files and 101,878 words.
 | [lectures/lecture-11-notes.md](lectures/lecture-11-notes.md) | [Lecture Notes: Tool Calling and MCP, Part 2](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/notes) | 2,770 |
 | [lectures/lecture-11-overview.md](lectures/lecture-11-overview.md) | [Tool Calling and MCP, Part 2](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/) | 211 |
 | [lectures/lecture-11-second-app.md](lectures/lecture-11-second-app.md) | [Second App](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/second-app) | 71 |
+| [lectures/lecture-12-notes-no-code.md](lectures/lecture-12-notes-no-code.md) | [Lecture Notes: Building with tool calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes-no-code) | 2,984 |
 | [lectures/lecture-12-notes.md](lectures/lecture-12-notes.md) | [Lecture Notes: Building with Tool Calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes) | 1,283 |
-| [lectures/lecture-12-overview.md](lectures/lecture-12-overview.md) | [Building with Tool Calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/) | 263 |
+| [lectures/lecture-12-overview.md](lectures/lecture-12-overview.md) | [Building with Tool Calling and MCP](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/) | 274 |
 | [lectures/lecture-13-notes.md](lectures/lecture-13-notes.md) | [Lecture Notes: Retrieval-Augmented Generation](https://100x-curriculum.vercel.app/c8/module-2/lecture-13-retrieval-augmented-generation/notes) | 2,136 |
 | [lectures/lecture-13-overview.md](lectures/lecture-13-overview.md) | [Retrieval-Augmented Generation](https://100x-curriculum.vercel.app/c8/module-2/lecture-13-retrieval-augmented-generation/) | 254 |
+| [lectures/lecture-14-notes-no-code.md](lectures/lecture-14-notes-no-code.md) | [Lecture Notes: Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes-no-code) | 2,990 |
 | [lectures/lecture-14-notes.md](lectures/lecture-14-notes.md) | [Lecture Notes: Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes) | 2,748 |
-| [lectures/lecture-14-overview.md](lectures/lecture-14-overview.md) | [Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/) | 246 |
+| [lectures/lecture-14-overview.md](lectures/lecture-14-overview.md) | [Building RAG apps](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/) | 269 |
 | [practice/checklist.md](practice/checklist.md) | [Lectures 9 to 12: Checklist](https://100x-curriculum.vercel.app/c8/module-2/checklist/) | 396 |
 | [practice/delegation-framework.md](practice/delegation-framework.md) | [AI Delegation Framework](https://100x-curriculum.vercel.app/c8/delegation-framework/) | 1,259 |
 | [practice/hackathon-billshield.md](practice/hackathon-billshield.md) | [BillShield brief](https://100x-curriculum.vercel.app/c8/module-2/hackathon/billshield) | 1,089 |
 | [practice/hackathon-concept-check.md](practice/hackathon-concept-check.md) | [Concept Check brief](https://100x-curriculum.vercel.app/c8/module-2/hackathon/concept-check) | 1,126 |
 | [practice/hackathon-eval-copilot.md](practice/hackathon-eval-copilot.md) | [Eval Co-pilot brief](https://100x-curriculum.vercel.app/c8/module-2/hackathon/eval-copilot) | 1,130 |
 | [practice/hackathon.md](practice/hackathon.md) | [Hackathon](https://100x-curriculum.vercel.app/c8/module-2/hackathon/) | 541 |
+| [practice/lecture-01-office-hour.md](practice/lecture-01-office-hour.md) | [Office Hour: Tools change. The foundation stays.](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/office-hour) | 1,295 |
+| [practice/lecture-03-office-hour.md](practice/lecture-03-office-hour.md) | [Office Hour: When Software Stops Waiting for a Click](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/office-hour) | 1,412 |
 | [practice/lecture-03-practice-set.md](practice/lecture-03-practice-set.md) | [Practice Set: Replay Before You Render](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/practice-set) | 792 |
 | [practice/lecture-04-practice-set.md](practice/lecture-04-practice-set.md) | [Practice Set: API as the Second Interface](https://100x-curriculum.vercel.app/c8/module-2/lecture-04-the-second-interface/post-lecture/practice-set) | 1,145 |
 | [practice/lecture-05-practice-set.md](practice/lecture-05-practice-set.md) | [Practice Set: Building APIs](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/practice-set) | 1,471 |
+| [practice/lecture-06-office-hour.md](practice/lecture-06-office-hour.md) | [Office Hour: Write the Logic Before the Code](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/office-hour) | 1,309 |
 | [practice/lecture-06-practice-set.md](practice/lecture-06-practice-set.md) | [Practice Set: Databases and Domain Modelling](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/practice-set) | 604 |
 | [practice/lecture-07-practice-set.md](practice/lecture-07-practice-set.md) | [Practice Set: Connect Backend to the Database](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/practice-set) | 1,085 |
 | [practice/lecture-09-practice-set.md](practice/lecture-09-practice-set.md) | [Practice Set: Verify Your Own Job](https://100x-curriculum.vercel.app/c8/module-2/lecture-09-llms-from-first-principles/practice-set) | 815 |
 | [practice/lecture-10-office-hour.md](practice/lecture-10-office-hour.md) | [Office Hour: Your Sheet Is the Data](https://100x-curriculum.vercel.app/c8/module-2/lecture-10-tool-calling-and-mcp/office-hour) | 1,100 |
 | [practice/lecture-12-practice-set.md](practice/lecture-12-practice-set.md) | [Practice Set 3: Write the Code Behind the Bench](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/practice-set) | 304 |
+| [practice/lecture-14-office-hour.md](practice/lecture-14-office-hour.md) | [Office Hour: Your RAG app, part by part.](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/office-hour) | 1,350 |
 | [practice/practice-set-2-write-the-eval.md](practice/practice-set-2-write-the-eval.md) | [Practice Set 2: Write the Eval](https://100x-curriculum.vercel.app/c8/module-2/practice-set-2-write-the-eval/) | 255 |
 | [practice/what-to-build-aarav-example.md](practice/what-to-build-aarav-example.md) | [Aarav, Discovery to MVP](https://100x-curriculum.vercel.app/c8/module-2/what-to-build/aarav-example) | 2,020 |
 | [practice/what-to-build-assignment-1.md](practice/what-to-build-assignment-1.md) | [Assignment 1: First Proof](https://100x-curriculum.vercel.app/c8/module-2/what-to-build/assignment-1) | 1,349 |
@@ -156,9 +166,14 @@ With the sheet that is 128 files and 101,878 words.
 | `c8/module-2/lecture-13-retrieval-augmented-generation/bench.html` | an interactive page with almost no prose (1 words) |
 | `c8/module-2/lecture-14-building-rag-apps/lab.html` | an interactive page with almost no prose (12 words) |
 | `c8/module-2/lecture-11-tool-calling-and-mcp/bench.html` | an interactive page with almost no prose (18 words) |
+| `c8/module-2/lecture-15-building-a-second-brain/bench.html` | held until Lecture 15 is taught (Fri 27 Nov 2026) |
+| `c8/module-2/lecture-15-building-a-second-brain/index.html` | held until Lecture 15 is taught (Fri 27 Nov 2026) |
+| `c8/module-2/lecture-15-building-a-second-brain/your-brain.html` | held until Lecture 15 is taught (Fri 27 Nov 2026) |
 | `c8/module-2/lecture-16-deriving-harness-engineering/bench.html` | held until Lecture 16 is taught (Sat 28 Nov 2026) |
 | `c8/module-2/lecture-16-deriving-harness-engineering/card.html` | held until Lecture 16 is taught (Sat 28 Nov 2026) |
 | `c8/module-2/lecture-16-deriving-harness-engineering/index.html` | held until Lecture 16 is taught (Sat 28 Nov 2026) |
+| `harness-engineering-2/index.html` | held until Lecture 16 is taught (Sat 28 Nov 2026): it uses the name Lecture 16 derives |
+| `harness-engineering-2/tutorial/index.html` | held until Lecture 16 is taught (Sat 28 Nov 2026): it uses the name Lecture 16 derives |
 | `c8/100x-tutor/index.html` | published, but the curriculum map does not link to it |
 | `c8/design-for-non-designers/index.html` | published, but the curriculum map does not link to it |
 | `c8/design-for-non-designers/resources.html` | published, but the curriculum map does not link to it |
@@ -172,8 +187,6 @@ With the sheet that is 128 files and 101,878 words.
 | `c8/writing-evals/index.html` | published, but the curriculum map does not link to it |
 | `c8/writing-evals/prework.html` | published, but the curriculum map does not link to it |
 | `c8/writing-evals/room.html` | published, but the curriculum map does not link to it |
-| `harness-engineering-2/index.html` | published, but the curriculum map does not link to it |
-| `harness-engineering-2/tutorial/index.html` | published, but the curriculum map does not link to it |
 | `c8/module-2/hackathon/index.html`, the part `#winners` | names learners |
 | Curriculum sheet: prep notes and owner columns | notes for the teaching team |
 | Lecture transcripts | they name learners |

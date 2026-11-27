@@ -8,35 +8,39 @@ approved_by: Siddhant, 2026-11-27
 
 # Lecture 12: Building with tool calling and MCP
 
-Lecture 12, "Building with tool calling and MCP", was on Sat 14 Nov 2026, a separate practical. Code track tools: Python, Groq, FastMCP. [Sheet, code track, Lecture 12](../../raw/sheet/code-track.md#sat-14-nov-2026--12-building-with-tool-calling-and-mcp)
+Lecture 12, "Building with tool calling and MCP", was on Sat 14 Nov 2026, a separate practical. Code track tools: Python, Groq, FastMCP. [Code sheet](../../raw/sheet/code-track.md#sat-14-nov-2026--12-building-with-tool-calling-and-mcp)
 
-The no-code track row has the same title and date, tools "[TO NAME]". [Sheet, no-code track, Lecture 12](../../raw/sheet/no-code-track.md#sat-14-nov-2026--12-building-with-tool-calling-and-mcp)
+The no-code track row has the same title and date, tools "[TO NAME]". [No-code sheet](../../raw/sheet/no-code-track.md#sat-14-nov-2026--12-building-with-tool-calling-and-mcp) Replaced on 2026-11-27 by the line below.
 
-The notes, overview and practice set are for the code track. [Lecture 12 overview](../../raw/lectures/lecture-12-overview.md)
+The no-code notes name the tools: Antigravity, the Google Sheets MCP server. [No-code, 08](../../raw/lectures/lecture-12-notes-no-code.md#08-connect-google-sheets-in-antigravity)
 
-The question: asked which track to choose, the model on its own makes up the answer. Today you write the tool in Python. [Lecture 12 notes](../../raw/lectures/lecture-12-notes.md#one-tool-call-then-an-mcp-server)
+The notes, overview and practice set are for the code track. [Overview](../../raw/lectures/lecture-12-overview.md) Replaced on 2026-11-27 by the line below.
+
+The no-code track has its own notes. [No-code notes](../../raw/lectures/lecture-12-notes-no-code.md#design-the-tools-first-then-connect-one)
+
+The question: asked which track to choose, the model on its own makes up the answer. Today you write the tool in Python. [Notes](../../raw/lectures/lecture-12-notes.md#one-tool-call-then-an-mcp-server)
 
 ## What happened, in order
 
-- 01: A plain Python function, `get_lectures(track)`, reads one track's tab of the curriculum sheet and returns each lecture with its tools. [Lecture 12 notes, 01](../../raw/lectures/lecture-12-notes.md#01-step-1-the-function)
-- 02: The model can't see your function. It reads a card: a name, what it does, and what to pass in. The Groq request gets one new field, `tools`. [Lecture 12 notes, 02](../../raw/lectures/lecture-12-notes.md#02-step-1-the-card)
-- 03: The model replies with a tool call, not an answer. Your code runs the function and sends the result back until the model stops asking. It asked twice, once per track, and never touched the sheet. [Lecture 12 notes, 03](../../raw/lectures/lecture-12-notes.md#03-step-1-the-tool-call)
-- 04: `mcp_server.py` puts the same function at an address any app can reach. `@mcp.tool` writes the card from the name, the docstring and the type hint. `fastmcp list` returns the card; `fastmcp call` runs the tool. [Lecture 12 notes, 04](../../raw/lectures/lecture-12-notes.md#04-step-2-the-mcp-server)
-- 05: The thing the model was missing in Practice set 1, step 04, is your first tool. [Lecture 12 notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
+- 01: A plain Python function, `get_lectures(track)`, reads one track's tab of the curriculum sheet and returns each lecture with its tools. [Notes, 01](../../raw/lectures/lecture-12-notes.md#01-step-1-the-function)
+- 02: The model can't see your function. It reads a card: a name, what it does, and what to pass in. The Groq request gets one new field, `tools`. [Notes, 02](../../raw/lectures/lecture-12-notes.md#02-step-1-the-card)
+- 03: The model replies with a tool call, not an answer. Your code runs the function and sends the result back until the model stops asking. It asked twice, once per track, and never touched the sheet. [Notes, 03](../../raw/lectures/lecture-12-notes.md#03-step-1-the-tool-call)
+- 04: `mcp_server.py` puts the same function at an address any app can reach. `@mcp.tool` writes the card from the name, the docstring and the type hint. `fastmcp list` returns the card; `fastmcp call` runs the tool. [Notes, 04](../../raw/lectures/lecture-12-notes.md#04-step-2-the-mcp-server)
+- 05: The thing the model was missing in Practice set 1, step 04, is your first tool. [Notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
 
 ## Numbers to remember
 
-- Model: `openai/gpt-oss-120b` on Groq. [Lecture 12 notes, 02](../../raw/lectures/lecture-12-notes.md#02-step-1-the-card)
-- A 429 error means wait a minute and run again. [Lecture 12 notes, 02](../../raw/lectures/lecture-12-notes.md#02-step-1-the-card)
-- The server runs at http://localhost:8000/mcp. [Lecture 12 notes, 04](../../raw/lectures/lecture-12-notes.md#04-step-2-the-mcp-server)
+- Model: `openai/gpt-oss-120b` on Groq. [Notes, 02](../../raw/lectures/lecture-12-notes.md#02-step-1-the-card)
+- A 429 error means wait a minute and run again. [Notes, 02](../../raw/lectures/lecture-12-notes.md#02-step-1-the-card)
+- The server runs at http://localhost:8000/mcp. [Notes, 04](../../raw/lectures/lecture-12-notes.md#04-step-2-the-mcp-server)
 
 ## Words it introduced
 
-- Tool: a function your code runs when the model asks for it. [Lecture 12 notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
-- Card: the description of a tool that the model reads: its name, what it does, and what to pass in. [Lecture 12 notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
-- Tool call: the model's reply naming a tool and what to pass in. A request, not an action. [Lecture 12 notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
-- MCP server: tools at an address, so any app can list them and call them. [Lecture 12 notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
-- FastMCP: the Python library that turns a function into an MCP server. [Lecture 12 notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
+- Tool: a function your code runs when the model asks for it. [Notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
+- Card: the description of a tool that the model reads: its name, what it does, and what to pass in. [Notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
+- Tool call: the model's reply naming a tool and what to pass in. A request, not an action. [Notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
+- MCP server: tools at an address, so any app can list them and call them. [Notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
+- FastMCP: the Python library that turns a function into an MCP server. [Notes, 05](../../raw/lectures/lecture-12-notes.md#05-your-turn)
 
 ## After the lecture
 
@@ -49,8 +53,9 @@ The question: asked which track to choose, the model on its own makes up the ans
 
 ## Pages
 
-- Overview: Tool Bench steps, Practice set 3, done equals. https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/ [Lecture 12 overview](../../raw/lectures/lecture-12-overview.md)
-- Notes: the worked example in Python. https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes [Lecture 12 notes](../../raw/lectures/lecture-12-notes.md)
+- Overview: Tool Bench steps, Practice set 3, done equals. https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/ [Overview](../../raw/lectures/lecture-12-overview.md)
+- Notes: the worked example in Python. https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes [Notes](../../raw/lectures/lecture-12-notes.md)
 - Practice set 3. https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/practice-set [Practice set 3](../../raw/practice/lecture-12-practice-set.md)
+- No-code notes: https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes-no-code [raw](../../raw/lectures/lecture-12-notes-no-code.md#design-the-tools-first-then-connect-one)
 
-See also: [Tool](../concepts/tool.md), [Tool card](../concepts/tool-card.md), [MCP](../concepts/mcp.md), [FastMCP](../concepts/fastmcp.md), [Practice set 3 steps](../how-to/write-a-tool-call-and-an-mcp-server-in-python.md), [Checklist](../how-to/use-the-lectures-9-to-12-checklist.md)
+See also: [No-code track](lecture-12-no-code.md), [Tool](../concepts/tool.md), [Tool card](../concepts/tool-card.md), [MCP](../concepts/mcp.md), [FastMCP](../concepts/fastmcp.md), [Practice set 3 steps](../how-to/write-a-tool-call-and-an-mcp-server-in-python.md), [Checklist](../how-to/use-the-lectures-9-to-12-checklist.md)

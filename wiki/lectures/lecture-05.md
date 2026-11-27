@@ -55,6 +55,7 @@ The notes, "APIs: Rip Off the Cushion", are for the code track: from an echo cha
 - Overview ([page](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/)). [Overview](../../raw/lectures/lecture-05-overview.md)
 - Notes ([page](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/notes)). [Lecture 5 notes](../../raw/lectures/lecture-05-notes.md)
 - Troubleshooting: each error, its cause and fix ([page](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/troubleshooting)). [Troubleshooting](../../raw/lectures/lecture-05-troubleshooting.md)
-- Practice set with a live raw request and prediction log ([page](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/practice-set)). [Practice set](../../raw/practice/lecture-05-practice-set.md)
+- Practice set ([page](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/practice-set)). [Practice set](../../raw/practice/lecture-05-practice-set.md)
+- No-code notes ([page](https://100x-curriculum.vercel.app/c8/module-2/lecture-05-building-apis/notes-no-code)). [No-code notes](../../raw/lectures/lecture-05-notes-no-code.md)
 
-See also: [Endpoint](../concepts/endpoint.md), [Abstraction](../concepts/abstraction.md), [SDK](../concepts/sdk.md), [Environment variable](../concepts/environment-variable.md), [Rate limit](../concepts/rate-limit.md), [Fix a failed LLM API request](../how-to/fix-a-failed-llm-api-request.md), [Call an LLM with requests.post](../how-to/call-an-llm-with-requests-post.md)
+See also: [No-code track](lecture-05-no-code.md), [Endpoint](../concepts/endpoint.md), [Abstraction](../concepts/abstraction.md), [SDK](../concepts/sdk.md), [Environment variable](../concepts/environment-variable.md), [Rate limit](../concepts/rate-limit.md), [Fix a failed LLM API request](../how-to/fix-a-failed-llm-api-request.md), [Call an LLM with requests.post](../how-to/call-an-llm-with-requests-post.md)

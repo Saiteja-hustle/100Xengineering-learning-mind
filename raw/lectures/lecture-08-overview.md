@@ -5,8 +5,8 @@ file: c8/module-2/lecture-08-end-to-end-mvp/index.html
 lecture: 8
 about: Cohort 8 · Module 2 · Lecture 8 · Sat 17 Oct 2026, 6 pm IST · Code track
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 229
+site_commit: 0f4c65a
+words: 239
 ---
 
 # End to end MVP
@@ -48,6 +48,7 @@ A classmate opens your URL, gets a plan, refreshes, and the plan is still there.
 
 ## When you need it
 
+- [No-code track notes: from localhost to a live link](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/notes-no-code)
 - [Notes: what was said, in order](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/notes)
 - [Lecture 8 on a whiteboard](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/whiteboard)
 - [The lecture repository, steps 01 to 08](https://github.com/Siddhant-Goswami/c8-db)

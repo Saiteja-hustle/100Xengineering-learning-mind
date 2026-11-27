@@ -5,8 +5,8 @@ file: c8/module-2/lecture-12-building-with-tool-calling-and-mcp/index.html
 lecture: 12
 about: Cohort 8 · Module 2 · Lecture 12 · Sat 14 Nov 2026 · Code track
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 263
+site_commit: 0f4c65a
+words: 274
 ---
 
 # Building with tool calling and MCP
@@ -60,6 +60,7 @@ Your fork with the five-question table filled in, and your MCP server's address 
 
 ## When you need it
 
+- [No-code track notes: design the tools first, then connect one](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes-no-code)
 - [Lecture 12 notes: a worked example in Python](https://100x-curriculum.vercel.app/c8/module-2/lecture-12-building-with-tool-calling-and-mcp/notes)
 - [Tool Bench notes](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/bench-notes)
 - [Lecture 11 notes](https://100x-curriculum.vercel.app/c8/module-2/lecture-11-tool-calling-and-mcp/notes)

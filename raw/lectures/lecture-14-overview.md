@@ -5,8 +5,8 @@ file: c8/module-2/lecture-14-building-rag-apps/index.html
 lecture: 14
 about: Cohort 8 · Module 2 · Lecture 14 · Sat 21 Nov 2026 · Code track
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 246
+site_commit: 0f4c65a
+words: 269
 ---
 
 # Building RAG apps
@@ -45,6 +45,8 @@ The RAG Lab has nine levels. We did 1 to 4 in the lecture; finish 5 to 9 before 
 
 ## When you need it
 
+- [No-code track notes: from one right answer to a dependable app](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes-no-code)
+- [Office hour, 24 Nov: your RAG app, part by part](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/office-hour)
 - [Notes: the lecture, with the whiteboard](https://100x-curriculum.vercel.app/c8/module-2/lecture-14-building-rag-apps/notes)
 - [Lecture 13: find the few chunks that matter](https://100x-curriculum.vercel.app/c8/module-2/lecture-13-retrieval-augmented-generation/notes)
 - [The Retrieval Bench](https://100x-curriculum.vercel.app/c8/module-2/lecture-13-retrieval-augmented-generation/bench)

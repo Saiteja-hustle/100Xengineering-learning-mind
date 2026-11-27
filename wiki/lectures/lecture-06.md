@@ -8,9 +8,9 @@ approved_by: Siddhant, 2026-11-27
 
 # Lecture 6: Databases and domain modelling
 
-Lecture 6, "Databases and domain modelling", was on Sat 10 Oct 2026 for both tracks, as combined theory. [No-code sheet](../../raw/sheet/no-code-track.md#sat-10-oct-2026--6-databases-and-domain-modelling), [code sheet](../../raw/sheet/code-track.md#sat-10-oct-2026--6-databases-and-domain-modelling)
+Lecture 6, "Databases and domain modelling": Sat 10 Oct 2026, both tracks, combined theory. [No-code sheet](../../raw/sheet/no-code-track.md#sat-10-oct-2026--6-databases-and-domain-modelling), [code sheet](../../raw/sheet/code-track.md#sat-10-oct-2026--6-databases-and-domain-modelling)
 
-Its question: Aarav's app can think but cannot remember, so what is worth storing? [Overview](../../raw/lectures/lecture-06-overview.md)
+Question: Aarav's app can think but cannot remember, so what is worth storing? [Overview](../../raw/lectures/lecture-06-overview.md)
 
 ## What happened, in order
 
@@ -59,5 +59,6 @@ Its question: Aarav's app can think but cannot remember, so what is worth storin
 - [Modelling Lab](../../raw/lectures/lecture-06-modelling-lab.md): seven levels. [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/playgrounds/modelling-lab)
 - [Troubleshooting](../../raw/lectures/lecture-06-troubleshooting.md): each lab cross. [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/troubleshooting)
 - [Practice set](../../raw/practice/lecture-06-practice-set.md): what to submit. [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/practice-set)
+- [Office hour](../../raw/practice/lecture-06-office-hour.md): Thu 15 Oct 2026. [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/office-hour)
 
 See also: [Domain model](../concepts/domain-model.md), [Storage](../concepts/storage.md), [High-level design](../concepts/high-level-design.md), [Key](../concepts/key.md), [Pointer](../concepts/pointer.md), [Decide what your app stores](../how-to/decide-what-your-app-stores.md), [Lecture 05](lecture-05.md), [Lecture 07](lecture-07.md)

@@ -5,8 +5,8 @@ file: c8/module-2/lecture-03-building-ui/index.html
 lecture: 3
 about: Cohort 8 · Module 2 · Lecture 3 · Sat 26 Sep 2026 · Code track
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 160
+site_commit: 0f4c65a
+words: 183
 ---
 
 # Building UI: design to deploy
@@ -39,6 +39,8 @@ A spec with 10 golden pairs and a numeric verifier, one replayed follow-up that 
 
 ## When you need it
 
+- [No-code track notes: decide what it does, then draw it](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes-no-code)
+- [Office hour, 1 Oct: when software stops waiting for a click](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/office-hour)
 - [Practice set: replay before you render](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/practice-set)
 - [Notes: what was said, with the whiteboard](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes)
 - Lecture 3 on the map: the office hour checklist

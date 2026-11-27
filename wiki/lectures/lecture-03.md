@@ -59,5 +59,7 @@ Lecture 3, Sat 26 Sep 2026, was a separate practical: each track had its own ses
 - Overview: [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/), [raw](../../raw/lectures/lecture-03-overview.md)
 - Notes, with sketches: [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes), [raw](../../raw/lectures/lecture-03-notes.md)
 - Practice set: [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/practice-set), [raw](../../raw/practice/lecture-03-practice-set.md)
+- No-code: [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/notes-no-code), [raw](../../raw/lectures/lecture-03-notes-no-code.md)
+- Office hour, Thu 1 Oct 2026: [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-03-building-ui/office-hour), [raw](../../raw/practice/lecture-03-office-hour.md)
 
-See also: [Lecture 2](lecture-02.md), [Lecture 4](lecture-04.md), [Spec](../concepts/spec.md), [Run a Gradio app locally](../how-to/run-a-gradio-app-locally.md)
+See also: [No-code](lecture-03-no-code.md), [Lecture 2](lecture-02.md), [Lecture 4](lecture-04.md), [Spec](../concepts/spec.md), [Run a Gradio app locally](../how-to/run-a-gradio-app-locally.md)

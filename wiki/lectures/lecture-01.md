@@ -54,5 +54,6 @@ Question: why do models improve while businesses earn little from them? Answer: 
 
 - Overview: one-line summary, links into the notes, "Done equals". [Public page](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/), [raw](../../raw/lectures/lecture-01-overview.md)
 - Notes: what was said, with whiteboard sketches. [Public page](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/notes), [raw](../../raw/lectures/lecture-01-notes.md)
+- Office hour, Tue 22 Sep 2026: [page](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/office-hour), [raw](../../raw/practice/lecture-01-office-hour.md)
 
 See also: [The Verifier's Law](../concepts/verifiers-law.md), [Verifier](../concepts/verifier.md), [Golden dataset](../concepts/golden-dataset.md), [Input, process, output](../concepts/input-process-output.md), [Judgment-based verification](../concepts/judgment-based-verification.md), [Lecture 2](lecture-02.md)

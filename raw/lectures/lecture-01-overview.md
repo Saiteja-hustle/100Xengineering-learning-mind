@@ -5,8 +5,8 @@ file: c8/module-2/lecture-01-orientation/index.html
 lecture: 1
 about: Cohort 8 · Module 2 · Lecture 1 · Sat 19 Sep 2026 · Both tracks
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 167
+site_commit: 0f4c65a
+words: 177
 ---
 
 # Orientation and State of AI 2026
@@ -39,6 +39,7 @@ Your high-judgment task in one line, three golden pairs written by hand plus one
 
 ## When you need it
 
+- [Office hour, 22 Sep: tools change, the foundation stays](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/office-hour)
 - [Notes: what was said, with the whiteboard](https://100x-curriculum.vercel.app/c8/module-2/lecture-01-orientation/notes)
 - Lecture 1 on the map
 

@@ -59,5 +59,6 @@ The sheet gives both tracks "8. End to end MVP build and deploy" that day, with 
 - Overview: https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/ [raw](../../raw/lectures/lecture-08-overview.md)
 - Notes: https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/notes [raw](../../raw/lectures/lecture-08-notes.md)
 - Whiteboard, twenty scenes: https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/whiteboard [raw](../../raw/lectures/lecture-08-whiteboard.md)
+- No-code notes: https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/notes-no-code [raw](../../raw/lectures/lecture-08-notes-no-code.md#from-localhost-to-a-live-link)
 
-See also: [Race condition](../concepts/race-condition.md), [PostgreSQL](../concepts/postgresql.md), [RLS](../concepts/rls.md), [ER diagram](../concepts/er-diagram.md), [localhost](../concepts/localhost.md), [Create a Supabase project and tables](../how-to/create-a-supabase-project-and-tables.md)
+See also: [No-code](lecture-08-no-code.md), [Race condition](../concepts/race-condition.md), [PostgreSQL](../concepts/postgresql.md), [RLS](../concepts/rls.md), [ER diagram](../concepts/er-diagram.md), [localhost](../concepts/localhost.md), [Supabase tables](../how-to/create-a-supabase-project-and-tables.md)

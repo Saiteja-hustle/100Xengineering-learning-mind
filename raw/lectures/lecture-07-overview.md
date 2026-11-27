@@ -5,8 +5,8 @@ file: c8/module-2/lecture-07-connect-backend-to-the-database/index.html
 lecture: 7
 about: Cohort 8 · Module 2 · Lecture 7 · Fri 16 Oct 2026 · Code track
 taken: 2026-11-27
-site_commit: 4fd0f0d
-words: 202
+site_commit: 0f4c65a
+words: 204
 ---
 
 # Connect backend to the database
@@ -38,6 +38,6 @@ By Saturday 6 pm: a POST to your `vercel.app` URL returns your output, and no ke
 
 ## When you need it
 
-[Read afterNotes, with the whiteboard sketches](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes) [Do thisPractice set: four steps before Lecture 8](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/practice-set) [The codeThe lecture repository, step by step](https://github.com/Siddhant-Goswami/c8-db) [Your tablesThe Modelling Lab](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/playgrounds/modelling-lab) Track progressChecklist on the map
+[ReadNo-code notes](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes-no-code) [Read afterNotes, with the whiteboard sketches](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/notes) [Do thisPractice set: four steps before Lecture 8](https://100x-curriculum.vercel.app/c8/module-2/lecture-07-connect-backend-to-the-database/practice-set) [The codeThe lecture repository, step by step](https://github.com/Siddhant-Goswami/c8-db) [Your tablesThe Modelling Lab](https://100x-curriculum.vercel.app/c8/module-2/lecture-06-databases-and-domain-modelling/playgrounds/modelling-lab) Track progressChecklist on the map
 
 The key lives on the machine that spends the money.Next: [Lecture 8](https://100x-curriculum.vercel.app/c8/module-2/lecture-08-end-to-end-mvp/), Saturday 6 pm. Then the hackathon.
