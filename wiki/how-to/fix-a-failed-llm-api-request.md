@@ -3,7 +3,7 @@ title: Fix a failed LLM API request
 summary: Read the status code and message, find the part that broke, apply the fix; Groq errors 401, 404, 400, 429, 5xx (Lecture 5).
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Fix a failed LLM API request

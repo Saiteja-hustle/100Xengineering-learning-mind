@@ -3,7 +3,7 @@ title: Request and response
 summary: An HTTP API request carries four things (address, action, key, package); the reply carries two (code, package). Derived in Lecture 4 Round Three.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Request and response

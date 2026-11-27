@@ -3,7 +3,7 @@ title: CRUD
 summary: Create, Read, Update, Delete, the four actions on anything stored, spelled POST, GET, PUT or PATCH, DELETE. Derived in Lecture 4.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # CRUD

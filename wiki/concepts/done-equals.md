@@ -3,7 +3,7 @@ title: Done Equals
 summary: The artefact that proves an outcome, such as a tracker link. Named in the Idea to App workshop, Week 0; every curriculum sheet row has one.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Done Equals

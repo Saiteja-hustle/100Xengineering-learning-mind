@@ -3,7 +3,7 @@ title: LLM assistant
 summary: The whole system around the model: client, APIs, data, tools. Lecture 10: the model has no hallucination problem; the LLM assistant does.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # LLM assistant

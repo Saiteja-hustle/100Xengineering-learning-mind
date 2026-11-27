@@ -3,7 +3,7 @@ title: Run a Gradio app locally
 summary: Install Python and an IDE, put the Gradio Hello World in app.py, pip install gradio, run python app.py. Lecture 3, code track.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Run a Gradio app locally

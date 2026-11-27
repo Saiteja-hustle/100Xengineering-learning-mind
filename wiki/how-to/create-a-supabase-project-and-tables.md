@@ -3,7 +3,7 @@ title: Create a Supabase project and tables
 summary: Steps from Lecture 8: sign in to Supabase, make a project, find the URL and keys, run schema.sql, set the env variables.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Create a Supabase project and tables

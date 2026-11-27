@@ -3,7 +3,7 @@ title: Token budget
 summary: Lecture 14: the most tokens one question may send; 28,801 tokens of notes fit the window but not a free Groq key's 8,000 a minute.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Token budget

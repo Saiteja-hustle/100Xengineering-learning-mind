@@ -3,7 +3,7 @@ title: Lecture 4: API as the second interface
 summary: Lecture 4 (Sat 03 Oct 2026, both tracks): Round Three, the six parts of a request and reply, CRUD, the Request Builder and practice set.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 4: API as the second interface

@@ -3,7 +3,7 @@ title: Domain model
 summary: Domain model (Lecture 6): the smallest description of your user's world that still answers the product's questions; things, facts and links become tables, columns, pointers.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Domain model

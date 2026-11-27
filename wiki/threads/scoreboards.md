@@ -3,7 +3,7 @@ title: The scoreboards
 summary: Scores that moved as things were added around the model: track question 1, 5, 7 of 10; tool card 3, 4 or 5, 5; searches 5, 6, 8.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The scoreboards

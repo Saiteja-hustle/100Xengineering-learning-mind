@@ -3,7 +3,7 @@ title: Lecture 10: Tool calling and MCP
 summary: Lecture 10 (Sat 31 Oct 2026, both tracks): the track question scored 1, 5, 7 out of 10; golden pair; function calling as the reverse call.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 10: Tool calling and MCP

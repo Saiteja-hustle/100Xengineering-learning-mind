@@ -3,7 +3,7 @@ title: MCP (Model Context Protocol)
 summary: MCP, one standard way for AI apps to find and call tools on any server: initialize, tools/list, tools/call. Lecture 11; MCP server, USB-C analogy.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # MCP (Model Context Protocol)

@@ -3,7 +3,7 @@ title: Key (primary key)
 summary: Key (Lecture 6): the row's address, usually an id column, that never repeats; why a row's words cannot be its address.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Key (primary key)

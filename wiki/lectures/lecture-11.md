@@ -3,7 +3,7 @@ title: Lecture 11: Tool calling and MCP
 summary: Lecture 11 (Fri 13 Nov 2026, both tracks): Priya's sheet, tool schema, errors, execution record, MCP, host/client/server; Tool Bench card scores 3, 4 or 5, 5 of 5.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 11: Tool calling and MCP

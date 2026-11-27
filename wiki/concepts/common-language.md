@@ -3,7 +3,7 @@ title: Common language
 summary: Common language, from Lecture 2: a vocabulary both systems understand; step one of an interface, not the interface. Binary and HTML are examples.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Common language

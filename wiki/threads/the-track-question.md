@@ -3,7 +3,7 @@ title: The track question
 summary: The one question the model was asked in Lectures 9 to 12, which track to choose: exact wordings, invented tracks, scores 1, 5, 7, fix.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The track question

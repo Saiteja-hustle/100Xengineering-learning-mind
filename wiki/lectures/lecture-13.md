@@ -3,7 +3,7 @@ title: Lecture 13: Retrieval-augmented generation
 summary: Lecture 13 (Fri 20 Nov 2026, both tracks): RAG as retrieve, augment, generate; 2,834-token sheet, 128,000-token window, chunks, labels, index, Retrieval Bench.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 13: Retrieval-augmented generation

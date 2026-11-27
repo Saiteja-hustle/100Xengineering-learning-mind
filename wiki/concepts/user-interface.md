@@ -3,7 +3,7 @@ title: User interface (GUI, UI)
 summary: GUI, UI, from Lecture 2: the interface between a user and a machine, made of graphics; in ChatGPT the whole screen. The first interface.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # User interface (GUI, UI)

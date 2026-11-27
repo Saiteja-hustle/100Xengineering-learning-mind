@@ -3,7 +3,7 @@ title: Chapter 7: How does a guesser become an assistant?
 summary: Course chapter 7 (assistant, 7 lessons, about 18 min): pre-training, base model, supervised fine-tuning, RLHF and the judge, what can be checked, evals, Principle 12.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 7: How does a guesser become an assistant?

@@ -3,7 +3,7 @@ title: Pydantic
 summary: Pydantic, from Lecture 7: the data validation library FastAPI uses, the traffic police for everything that arrives at your route.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Pydantic

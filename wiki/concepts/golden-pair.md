@@ -3,7 +3,7 @@ title: Golden pair
 summary: An ideal input plus the ideal output, written before the run; Lecture 10 used one to diagnose a hallucination. One golden dataset entry.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Golden pair

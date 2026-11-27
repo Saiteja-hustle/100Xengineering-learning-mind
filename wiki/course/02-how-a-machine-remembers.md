@@ -3,7 +3,7 @@ title: Chapter 2: How does a machine remember?
 summary: Course chapter 2 (memory, 7 lessons, about 18 min): RAM, storage, file system, tables, keys, pointers, SQL, indexes, Principles 2 to 4.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 2: How does a machine remember?

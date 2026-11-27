@@ -3,7 +3,7 @@ title: The Verifier's Law
 summary: Lecture 1's law: if you cannot write the verifier, you cannot build the system or claim the capability. Why the 2% editor project failed.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The Verifier's Law

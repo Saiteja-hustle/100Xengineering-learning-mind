@@ -3,7 +3,7 @@ title: Falsifiable
 summary: A hypothesis written so a specific result would prove it wrong. Aarav's: under 60% of 250 within 90 days. Idea to App workshop, Week 0.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Falsifiable

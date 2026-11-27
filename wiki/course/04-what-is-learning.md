@@ -3,7 +3,7 @@ title: Chapter 4: What is learning?
 summary: Course chapter 4 (learning, 11 lessons, about 30 min): parameters, tokens, byte pair encoding, hallucination, loss, gradient, training, the recipe, Principles 7 to 9.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 4: What is learning?

@@ -3,7 +3,7 @@ title: Keep your Groq key safe
 summary: Get a Groq key, keep it out of pages and chats, revoke it when it leaks; free tier is 30 requests a minute and 1,000 a day per account. Lecture 4.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Keep your Groq key safe

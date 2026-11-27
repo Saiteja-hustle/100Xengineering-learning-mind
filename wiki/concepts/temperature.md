@@ -3,7 +3,7 @@ title: Temperature
 summary: Controls randomness in the model's output. Lecture 10: at 0 it still hallucinated; lowering it doesn't supply missing context.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Temperature

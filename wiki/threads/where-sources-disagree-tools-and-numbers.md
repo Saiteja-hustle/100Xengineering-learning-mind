@@ -3,7 +3,7 @@ title: Where sources disagree: tools, names and numbers
 summary: Course pages that disagree on deploy tools, Lecture 5's model, when tables reach Supabase, file counts, function names, bench size, coach time and Aarav's projects.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Where sources disagree: tools, names and numbers

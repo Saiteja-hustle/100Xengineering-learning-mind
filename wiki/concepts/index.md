@@ -3,7 +3,7 @@ title: Index
 summary: Index: the labels read like a contents page, so you go straight to the right chunk. Lecture 13; page indexing.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Index

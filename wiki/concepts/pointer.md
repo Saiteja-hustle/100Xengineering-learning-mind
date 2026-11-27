@@ -3,7 +3,7 @@ title: Pointer (foreign key)
 summary: Pointer (Lecture 6): a column on the many side holding another row's id; the three link shapes and the third table for many-to-many.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Pointer (foreign key)

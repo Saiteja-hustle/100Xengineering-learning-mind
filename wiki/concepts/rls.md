@@ -3,7 +3,7 @@ title: RLS (row level security)
 summary: Row level security: a policy in SQL on which rows each user can read or write, checked against auth.uid(). Lecture 8.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # RLS (row level security)

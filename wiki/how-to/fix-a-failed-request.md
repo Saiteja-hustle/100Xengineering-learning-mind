@@ -3,7 +3,7 @@ title: Fix a failed request
 summary: Read the status code to find the broken part (404, 405, 401, 400, 429, 5xx, CORS), fix one part at a time, and ask for help. Lecture 4.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Fix a failed request

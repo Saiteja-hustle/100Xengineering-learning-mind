@@ -3,7 +3,7 @@ title: Call an LLM with requests.post
 summary: Lecture 5's five steps: test the Groq endpoint in httpie.io/app, then replace the Gradio echo with a raw requests.post, then verify.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Call an LLM with requests.post

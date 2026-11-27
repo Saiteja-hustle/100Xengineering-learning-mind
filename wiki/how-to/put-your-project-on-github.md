@@ -3,7 +3,7 @@ title: Put your project on GitHub
 summary: Lecture 7 steps to get your code onto a public GitHub repository: install Git and the GitHub CLI, log in, commit after each step, push.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Put your project on GitHub

@@ -3,7 +3,7 @@ title: Lecture 14: Building RAG apps
 summary: Lecture 14 (Sat 21 Nov 2026, code track): token budget, golden set of ten, shared words 5, rare words 6, meaning 8 of 10; RAG Lab levels 5 to 9.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 14: Building RAG apps

@@ -3,7 +3,7 @@ title: Decide what your app stores
 summary: How to model your app's storage the Lecture 6 way: questions first, then things, facts, links, pointers, history rows, files, and a check.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Decide what your app stores

@@ -3,7 +3,7 @@ title: Verifier
 summary: A written judgment of how you decide an output is good, usable without you. Lecture 1: Ogilvy's 15 criteria, the stranger test, rule vs judgment.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Verifier

@@ -3,7 +3,7 @@ title: Vector database
 summary: Lecture 14: a database built to find the closest embeddings among millions; 183 passages fit a 281 KB file, 100 million need about 154 GB.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Vector database

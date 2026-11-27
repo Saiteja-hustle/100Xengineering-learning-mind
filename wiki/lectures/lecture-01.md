@@ -3,7 +3,7 @@ title: Lecture 1: Orientation and State of AI 2026
 summary: Lecture 1 (Sat 19 Sep 2026, both tracks): the Verifier's Law, the 2% editor project, the verify game, the three boxes, golden pairs task.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 1: Orientation and State of AI 2026

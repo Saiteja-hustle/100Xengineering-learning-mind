@@ -3,7 +3,7 @@ title: Manual MVP
 summary: A manual MVP runs the input to output loop by hand before building any technology. Lecture 3, with Aarav's status report example.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Manual MVP

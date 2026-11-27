@@ -3,7 +3,7 @@ title: Repository, commit and push
 summary: Repository, commit and push, from Lecture 7: a project on GitHub, a save of your progress, and sending saves up. Keep it public.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Repository, commit and push

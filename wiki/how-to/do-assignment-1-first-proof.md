@@ -3,7 +3,7 @@ title: Do Assignment 1, First Proof
 summary: Assignment 1 (mandatory, both tracks, due Fri 9 Oct 2026): North Star, observation, discovery-to-mvp-coach, tracker, manual MVP with 2 to 5 people, eight deliverables.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Do Assignment 1, First Proof

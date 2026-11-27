@@ -3,7 +3,7 @@ title: Golden set
 summary: Lecture 14: questions where you already know which passage holds the answer; score every search change on it with recall at 3.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Golden set

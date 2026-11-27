@@ -3,7 +3,7 @@ title: Chapter 5: What are attention and transformers?
 summary: Course chapter 5 (attention, 7 lessons, about 16 min): embeddings, vectors, attention (query, key, value), heads, layers, transformer, why long prompts cost more, Principle 10.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 5: What are attention and transformers?

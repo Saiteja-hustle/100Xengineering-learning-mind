@@ -3,7 +3,7 @@ title: Give an MCP address to a second app
 summary: Lecture 11 Tool Bench: switch the server on, move the card to an MCP server, then paste its address into the second app and ask.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Give an MCP address to a second app

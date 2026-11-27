@@ -3,7 +3,7 @@ title: North Star
 summary: A six-month goal with four elements (timeline, role and identity, level or income or scale, the specific thing). Idea to App workshop, Week 0.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # North Star

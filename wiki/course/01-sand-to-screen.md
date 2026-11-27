@@ -3,7 +3,7 @@ title: Chapter 1: How does sand do maths?
 summary: Course chapter 1 (sand to bits, 7 lessons, about 15 min): transistor, bit, byte, binary, adder, processor, program, clock, and Principle 1.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 1: How does sand do maths?

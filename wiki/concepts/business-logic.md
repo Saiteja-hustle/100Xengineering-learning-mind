@@ -3,7 +3,7 @@ title: Business logic
 summary: Business logic, from Lecture 7: the one function that takes the input and makes the output, such as Aarav's diagnose(workflow). Deploy it first.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Business logic

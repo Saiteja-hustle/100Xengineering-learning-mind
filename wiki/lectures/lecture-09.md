@@ -3,7 +3,7 @@ title: Lecture 9: LLMs from First Principles
 summary: Lecture 9 (Fri 30 Oct 2026, both tracks): verifiable means automatable, the track query that hallucinated (1/10 bare, 5 with tracks), Verifier's Rule, Practice set 1.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 9: LLMs from First Principles

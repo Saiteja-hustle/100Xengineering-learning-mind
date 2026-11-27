@@ -3,7 +3,7 @@ title: Status code
 summary: The three digits on every reply (2xx worked, 4xx yours, 5xx theirs) and which part of a request each code points to. Lecture 4.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Status code

@@ -3,7 +3,7 @@ title: The loop
 summary: The server repeating model call, tool run, hand back, until the LLM answers or the server stops it; up to three rounds on the Tool Bench. Lecture 11.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The loop

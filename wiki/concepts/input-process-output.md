@@ -3,7 +3,7 @@ title: Input, process, output
 summary: Lecture 1's first principle of building anything; most blocked questions have one of the three unclear. Name your task in one line with it.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Input, process, output

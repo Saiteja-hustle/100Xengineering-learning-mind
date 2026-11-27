@@ -3,7 +3,7 @@ title: Race condition
 summary: Two writers at once, and one write is lost; why memory.txt breaks once several people write. Lecture 8.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Race condition

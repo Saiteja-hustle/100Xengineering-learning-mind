@@ -3,7 +3,7 @@ title: Read the network tab
 summary: Open Chrome DevTools, filter to Fetch/XHR, and find the six parts of a request and reply, on this site, Groq and ChatGPT. Lecture 4.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Read the network tab

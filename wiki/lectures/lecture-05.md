@@ -3,7 +3,7 @@ title: Lecture 5: Building APIs and backend
 summary: Lecture 5 (Fri 9 Oct 2026, code track): a raw requests.post to Groq replaces the echo chat; status codes, endpoint, free tier limits, practice set.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 5: Building APIs and backend

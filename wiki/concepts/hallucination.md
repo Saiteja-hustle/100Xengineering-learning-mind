@@ -3,7 +3,7 @@ title: Hallucination
 summary: Lecture 9: a response with the right shape and the wrong data; the track query that listed tracks that do not exist.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Hallucination

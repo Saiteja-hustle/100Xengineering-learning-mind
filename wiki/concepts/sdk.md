@@ -3,7 +3,7 @@ title: SDK
 summary: A provider's code wrapped around address, action, key and package; Lecture 5 replaced the Groq SDK with a raw requests.post.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # SDK

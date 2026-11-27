@@ -3,7 +3,7 @@ title: Lecture 12: Building with tool calling and MCP
 summary: Lecture 12 (Sat 14 Nov 2026, code track notes): tool_call.py and mcp_server.py with Groq and FastMCP; Practice set 3 due before Lecture 13, Fri 20 Nov 2026.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 12: Building with tool calling and MCP

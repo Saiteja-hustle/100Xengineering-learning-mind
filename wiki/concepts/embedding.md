@@ -3,7 +3,7 @@ title: Embedding
 summary: Lecture 14: a list of numbers placing a text so like meanings land close; gte-small makes 384, cosine similarity scores closeness, 8 of 10 found.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Embedding

@@ -3,7 +3,7 @@ title: Verification by rule
 summary: Lecture 9: the output can be checked by writing rules, like 1 + 2 = 3; you can use an LLM but do not need one.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Verification by rule

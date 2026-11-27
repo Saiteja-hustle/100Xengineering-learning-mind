@@ -3,7 +3,7 @@ title: Domain knowledge
 summary: Domain knowledge: knowing your data's things well enough to label them. Lecture 13: needed for labels, schemas and LLM-written SQL.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Domain knowledge

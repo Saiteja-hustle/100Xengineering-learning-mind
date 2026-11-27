@@ -3,7 +3,7 @@ title: V0 / MVP
 summary: The V0 or MVP is the cheapest build that can test the hypothesis, and nothing more. Lecture 3: search, form or chat, picked by replay.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # V0 / MVP

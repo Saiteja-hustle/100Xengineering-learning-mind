@@ -3,7 +3,7 @@ title: Due dates and where to hand in
 summary: Every practice set, assignment and task with its due date exactly as written and where it goes: Assignment 1, Lectures 3 to 8, hackathon, Practice sets 1 to 3, RAG Lab.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Due dates and where to hand in

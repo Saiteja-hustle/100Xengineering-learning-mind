@@ -3,7 +3,7 @@ title: localhost
 summary: localhost (127.0.0.1) means this machine; a link to it works only on yours, so never share one. Lecture 8.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # localhost

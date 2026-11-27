@@ -3,7 +3,7 @@ title: Lecture 2: What is an interface; UI as the first interface
 summary: Lecture 2 (Fri 25 Sep 2026, both tracks): the smiley game, interface as common language plus protocol, UI, API, HTML, HTTP, and next steps.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 2: What is an interface; UI as the first interface

@@ -3,7 +3,7 @@ title: Chunk
 summary: Chunk: a piece of the data small enough to fit the context window. Lecture 13: 10 chunks of 100,000 tokens, and the cost of sending all.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chunk

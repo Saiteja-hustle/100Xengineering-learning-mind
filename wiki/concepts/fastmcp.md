@@ -3,7 +3,7 @@ title: FastMCP
 summary: FastMCP, the Python library that turns a function into an MCP server; @mcp.tool writes the card; fastmcp list and fastmcp call. Lecture 12.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # FastMCP

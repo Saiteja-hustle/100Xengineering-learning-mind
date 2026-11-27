@@ -3,7 +3,7 @@ title: Rate limit
 summary: Requests allowed per minute or day; Groq free tier is 30 per minute, roughly 200,000 tokens and 1,000 requests a day (Lecture 5).
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Rate limit

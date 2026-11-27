@@ -3,7 +3,7 @@ title: Deploy a Gradio app to Hugging Face Spaces
 summary: Put a tested app.py on a shareable link: free ZeroGPU, two Spaces, account must be 30 days old. Code track, Building UI office hour.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Deploy a Gradio app to Hugging Face Spaces

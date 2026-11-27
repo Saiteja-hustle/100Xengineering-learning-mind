@@ -3,7 +3,7 @@ title: Chapter 8: What do language models learn from now?
 summary: Course chapter 8 (checks, 7 lessons, about 19 min): post-training, learning by trying, rubrics, RL environments, trajectories, reward hacking, purple and orange halves, Principle 13.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 8: What do language models learn from now?

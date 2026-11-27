@@ -3,7 +3,7 @@ title: Chapter 6: What hardware runs a language model?
 summary: Course chapter 6 (chips, 6 lessons, about 16 min): GPUs, moving dials is the cost, batching, quantization, KV cache, scaling laws, Principle 11.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 6: What hardware runs a language model?

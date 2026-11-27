@@ -3,7 +3,7 @@ title: JSON
 summary: A text format, not a language, for the package in a request: keys and values in curly braces. Lecture 4, with the 400 errors it causes.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # JSON

@@ -3,7 +3,7 @@ title: Observation
 summary: An observation is what you saw a real person struggle with, with no solution in it. Lecture 3, with the stranger test and common mistakes.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Observation

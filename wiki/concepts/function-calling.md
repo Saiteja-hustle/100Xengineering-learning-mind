@@ -3,7 +3,7 @@ title: Function calling (tool calling)
 summary: The model asks a deterministic server to run a request for it. Lecture 10: tool call, execution environment, the four steps, 13 June 2023.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Function calling (tool calling)

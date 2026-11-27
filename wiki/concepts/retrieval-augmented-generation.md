@@ -3,7 +3,7 @@ title: Retrieval-augmented generation (RAG)
 summary: RAG: retrieve, augment, generate. Derived in Lecture 13 from the tool call; plain tool call vs RAG; cost.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Retrieval-augmented generation (RAG)

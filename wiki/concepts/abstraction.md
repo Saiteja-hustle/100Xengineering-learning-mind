@@ -3,7 +3,7 @@ title: Abstraction
 summary: Hiding detail so you work at a higher level; Lecture 5's passenger and driver picture and why SDKs are a cushion.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Abstraction

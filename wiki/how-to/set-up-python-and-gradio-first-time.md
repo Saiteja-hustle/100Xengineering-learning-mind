@@ -3,7 +3,7 @@ title: Set up Python and Gradio as a first-time coder
 summary: Install Python and an IDE, make app.py, pip install gradio, run Hello World on localhost port 7860, then the chat template. Code track, Building UI.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Set up Python and Gradio as a first-time coder

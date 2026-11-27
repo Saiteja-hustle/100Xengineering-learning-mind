@@ -3,7 +3,7 @@ title: Use the AI Delegation Framework
 summary: Sort your job's tasks into automate, augment or stays human by one question, can you check it? Write a verifier, then run ten tests.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Use the AI Delegation Framework

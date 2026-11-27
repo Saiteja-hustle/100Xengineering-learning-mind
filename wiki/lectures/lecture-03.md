@@ -3,7 +3,7 @@ title: Lecture 3: Building UI, design to deploy
 summary: Lecture 3 (Sat 26 Sep 2026, code track): 10 golden pairs, a verifier, the 17 to 13 vote a follow-up overturned, Gradio in four lines.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 3: Building UI, design to deploy

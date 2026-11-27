@@ -3,7 +3,7 @@ title: About the course: From Sand to Language Models
 summary: The self-paced first-principles course: eight chapters, one idea per lesson, 2.5 hours, both tracks, nothing to submit, from a switch to language models.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # About the course: From Sand to Language Models

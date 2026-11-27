@@ -3,7 +3,7 @@ title: Host, client, server
 summary: The three MCP roles: the AI app, the piece inside it that speaks MCP, and the program next to the data that offers tools. Lecture 11.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Host, client, server

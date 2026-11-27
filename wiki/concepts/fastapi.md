@@ -3,7 +3,7 @@ title: FastAPI
 summary: FastAPI, from Lecture 7: the Python framework that turns a function into an endpoint in four lines and documents it at /docs.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # FastAPI

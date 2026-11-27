@@ -3,7 +3,7 @@ title: Deploy
 summary: Deploy, from Lecture 7: put your code on a rented machine with a URL; vercel --prod is the production one. Laptop vs own server vs Vercel.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Deploy

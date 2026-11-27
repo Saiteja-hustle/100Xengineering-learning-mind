@@ -3,7 +3,7 @@ title: Atomic task
 summary: Lecture 9: a unit of work specific enough that you can be held accountable for it; Aarav's Monday; Practice set 1 lists 25 to 60.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Atomic task

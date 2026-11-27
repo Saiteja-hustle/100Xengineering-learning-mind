@@ -3,7 +3,7 @@ title: Environment variable
 summary: Where API keys live, outside your code; Lecture 5's GROQ_API_KEY, how to set it, and the KeyError when it is missing.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Environment variable

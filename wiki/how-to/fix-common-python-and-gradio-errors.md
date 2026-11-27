@@ -3,7 +3,7 @@ title: Fix common Python and Gradio errors
 summary: Cause and fix for python not found, No module named gradio, port 7860 in use, IndentationError, blank browser; when and how to post for help.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Fix common Python and Gradio errors

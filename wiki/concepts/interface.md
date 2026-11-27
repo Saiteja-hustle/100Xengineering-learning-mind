@@ -3,7 +3,7 @@ title: Interface
 summary: Interface, from Lecture 2: the bridge where two separate systems meet and communicate, built from a common language plus a protocol.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Interface

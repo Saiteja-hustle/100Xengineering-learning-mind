@@ -3,7 +3,7 @@ title: Hypothesis
 summary: A hypothesis is your assumed cause plus a test with a number, a deadline and a stop rule. Lecture 3, with Aarav's 60% in 90 days example.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Hypothesis

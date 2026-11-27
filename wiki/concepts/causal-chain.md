@@ -3,7 +3,7 @@ title: Causal chain
 summary: The causes you believe produced an observation, labelled as assumptions. Idea to App workshop, Week 0; Aarav's chain has seven links.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Causal chain

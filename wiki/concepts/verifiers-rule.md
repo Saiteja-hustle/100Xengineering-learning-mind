@@ -3,7 +3,7 @@ title: The Verifier's Rule
 summary: Lecture 9, from Jason Wei: how easy a task is to train AI on is proportional to how verifiable it is. Verifier first, data second.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The Verifier's Rule

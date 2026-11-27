@@ -3,7 +3,7 @@ title: Write a tool call and an MCP server in Python (Practice set 3)
 summary: Practice set 3 steps (code track, Lecture 12): fork c8-tools, six steps in tool_call.py, five in mcp_server.py, deploy, submit on the LMS.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Write a tool call and an MCP server in Python (Practice set 3)

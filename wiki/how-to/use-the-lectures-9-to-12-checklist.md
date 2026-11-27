@@ -3,7 +3,7 @@ title: Use the Lectures 9 to 12 checklist
 summary: The Lectures 9 to 12 checklist page: 23 items across eight sections, pick your track, tick what you have done, finish the rest before Lecture 13.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Use the Lectures 9 to 12 checklist

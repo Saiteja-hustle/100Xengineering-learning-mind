@@ -3,7 +3,7 @@ title: Protocol
 summary: Protocol, from Lecture 2: the rules both sides of an interface follow; who speaks, in what order, in what form. HTTP is the web's.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Protocol

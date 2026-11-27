@@ -3,7 +3,7 @@ title: Chapter 3: Can you trust a machine?
 summary: Course chapter 3 (trust, 6 lessons, about 15 min): write-ahead log, ACID, what saved means (201 Created), leader and follower, system of record, Principles 5 and 6.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Chapter 3: Can you trust a machine?

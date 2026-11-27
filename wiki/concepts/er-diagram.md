@@ -3,7 +3,7 @@ title: ER diagram
 summary: Entities and relationships: things and links, drawn; Lecture 8's users, workflows, diagnoses with one to many and one to one links.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # ER diagram

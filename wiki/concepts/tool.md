@@ -3,7 +3,7 @@ title: Tool
 summary: A tool is a function your code runs when the model asks for it. Named in Lecture 12 with get_lectures(track) on the curriculum sheet.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Tool

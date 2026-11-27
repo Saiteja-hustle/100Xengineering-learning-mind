@@ -3,7 +3,7 @@ title: Idea to App workshop (Week 0)
 summary: Week 0 workshop (Fri 18 Sep 2026, both tracks): North Star's four elements, the mom test, Aarav's observation, falsifiable hypothesis, cohort zero, input-process-output.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Idea to App workshop (Week 0)

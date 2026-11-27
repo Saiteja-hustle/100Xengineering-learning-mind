@@ -3,7 +3,7 @@ title: Deploy a FastAPI app to Vercel
 summary: Lecture 7 steps to deploy a FastAPI route to Vercel, set GROQ_API_KEY, test with httpie, and read 404, 500, 401 and 200.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Deploy a FastAPI app to Vercel

@@ -3,7 +3,7 @@ title: Hackathon (17 to 20 Oct 2026)
 summary: Hackathon Sat 17 to Tue 20 Oct 2026, 9 PM IST, results Thu 22 Oct: three problems (BillShield, Eval Co-pilot, Concept Check), nine rules, six check-ins.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Hackathon (17 to 20 Oct 2026)

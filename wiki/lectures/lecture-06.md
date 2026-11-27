@@ -3,7 +3,7 @@ title: Lecture 6: Databases and domain modelling
 summary: Lecture 6 (Sat 10 Oct, both tracks): Aarav's app forgets, memory.txt, storage on your server, the HLD, domain modelling, keys and pointers, Modelling Lab, practice set due Thu 15 Oct.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 6: Databases and domain modelling

@@ -3,7 +3,7 @@ title: Where sources disagree: status, titles and dates
 summary: Course pages that disagree on lecture status, lecture titles and numbers, hackathon end and the Practice set 2 date, with both versions and which wins.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Where sources disagree: status, titles and dates

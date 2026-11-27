@@ -3,7 +3,7 @@ title: The mom test
 summary: Two uses from the Idea to App workshop: checking a North Star someone else can verify, and The Mom Test book's four interview rules.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The mom test

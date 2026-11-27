@@ -3,7 +3,7 @@ title: From memory.txt to tables
 summary: How Aarav's app learned to remember: memory.txt (L6), the file dies on Vercel (L7, L8), Supabase tables (L8), then context, tools, search (L10 to L14).
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # From memory.txt to tables

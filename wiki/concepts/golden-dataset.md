@@ -3,7 +3,7 @@ title: Golden dataset
 summary: Your ideal input-output pairs, written by hand. Lecture 1: 1 plus 2 gives 3; task is three golden pairs plus one rejected.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Golden dataset

@@ -3,7 +3,7 @@ title: Execution record
 summary: The log of one tool call (tool, arguments, result, status), checked against a verifier written before the run. Lecture 11.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Execution record

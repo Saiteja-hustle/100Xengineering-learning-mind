@@ -3,7 +3,7 @@ title: The check comes first
 summary: Writing the check before the run: Verifier's Law, golden dataset (L1), Verifier's Rule (L9), golden pair (L10, L11), eval (PS2), golden set (L14).
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # The check comes first

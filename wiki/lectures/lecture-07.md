@@ -3,7 +3,7 @@ title: Lecture 7: Connect backend to database
 summary: Lecture 7 (Fri 16 Oct 2026, code track): the Groq key leaves the browser; one function behind FastAPI and Pydantic, deployed to Vercel; practice set due Sat 17 Oct.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 7: Connect backend to database

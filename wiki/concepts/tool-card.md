@@ -3,7 +3,7 @@ title: Tool card
 summary: The description of one tool (name, when to use it, what it needs), the only thing the LLM knows about a tool. Lecture 11 Tool Bench.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Tool card

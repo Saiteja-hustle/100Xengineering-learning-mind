@@ -3,7 +3,7 @@ title: Judgment-based verification
 summary: Lecture 1: verifying by judgment, not a rule; the Rolls-Royce refund case; probabilistic systems, weeks 4 to 8; contrast with rule-based.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Judgment-based verification

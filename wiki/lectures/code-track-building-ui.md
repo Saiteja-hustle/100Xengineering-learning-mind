@@ -3,7 +3,7 @@ title: Code track: Building UI pages
 summary: The first code-track pages: Building UI notes, the 17 to 13 vote, golden pairs, verifier, Gradio setup, practice set, office hour of 1 October.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Code track: Building UI pages

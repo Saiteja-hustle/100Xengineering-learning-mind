@@ -3,7 +3,7 @@ title: Write the eval (Practice set 2)
 summary: Practice set 2, both tracks: turn your Practice set 1 tested task into an eval; three parts, about 45 minutes, before Lecture 11, share on Discord.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Write the eval (Practice set 2)

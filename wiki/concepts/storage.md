@@ -3,7 +3,7 @@ title: Storage
 summary: Storage (Lecture 6): anything that keeps things and gives them back; memory.txt first, on your server, storing only what the app needs next time.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Storage

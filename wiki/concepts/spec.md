@@ -3,7 +3,7 @@ title: Spec
 summary: The spec is observation, North Star, hypothesis, user, golden dataset, verifiers. Lecture 3; posted in the code track channel.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Spec

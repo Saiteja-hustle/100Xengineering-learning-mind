@@ -3,7 +3,7 @@ title: High-level design (HLD)
 summary: High-level design (Lecture 6): the whiteboard of every box, whose machine it lives on, and the API calls between them; Aarav's HLD and the practice set.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # High-level design (HLD)

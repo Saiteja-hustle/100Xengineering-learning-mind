@@ -3,7 +3,7 @@ title: Write a tool card against tests
 summary: Lecture 11 Tool Bench: mark five questions before the run, then edit the tool card until all five pass; steps for the bench and your own sheet.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Write a tool card against tests

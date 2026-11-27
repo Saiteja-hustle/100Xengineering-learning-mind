@@ -3,7 +3,7 @@ title: Schedule: every lecture, date and title
 summary: The date, title and track of every lecture from 1 to 19, with holidays, the hackathon and the catch-up week. From the curriculum sheet, which wins on dates and titles.
 updated: 2026-11-27
 written_by: tools, from the curriculum sheet
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Schedule: every lecture, date and title

@@ -3,7 +3,7 @@ title: Backend
 summary: The machine between your UI and everything else; it holds keys and stores data. Why the key cannot live in the page. Lecture 4, built in Lecture 5.
 updated: 2026-11-27
 written_by: Claude Opus 5.5
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Backend
