@@ -4,7 +4,7 @@ Everything Cohort 8 has been taught, as one folder of plain files. An LLM can re
 
 Ask it a question about the course and it answers from a page. The page names the source it came from, so you can check the answer yourself.
 
-**Where it stands on 27 Nov 2026:** the sources are in: 126 course pages and the curriculum sheet, about 102,000 words (`raw/README.md` lists them). The wiki is next. `log.md` has one line for every change.
+**Where it stands on 27 Nov 2026:** 136 course pages and the curriculum sheet are in as sources, about 125,000 words (`raw/README.md` lists them), with 136 wiki pages written from them. `log.md` has one line for every change.
 
 ## How it works
 
@@ -64,7 +64,8 @@ A page goes into `raw/` when it is published, the curriculum map links to it, it
 | Way in | What you do |
 | --- | --- |
 | Browse | Open [index.md](index.md) here on GitHub and click through. Every line of a wiki page links to its source |
-| Ask | Give your chat app the brain's address, the way you added the sheet's server in Lecture 11, and ask a question |
+| Ask, by hand | Paste [index.md](index.md) into any chat with an LLM, with your question. It names a page. Open that page, paste it, and it answers |
+| Ask, through the address | Give your chat app the brain's address, the way you added the sheet's server in Lecture 11, and ask a question |
 | Copy | Start your own from [my-brain](https://github.com/Siddhant-Goswami/my-brain), a blank template with the same folders and rules |
 
 The address:
