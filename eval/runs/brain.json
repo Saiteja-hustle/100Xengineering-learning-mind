@@ -4,8 +4,8 @@
  "model": "openai/gpt-oss-120b",
  "runs_per_question": 1,
  "address": "http://localhost:8791/api/brain",
- "score": 1,
- "of": 1,
+ "score": 4,
+ "of": 4,
  "rows": [
   {
    "id": "A",
@@ -32,6 +32,93 @@
       }
      ],
      "tokens": 10542
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "group": "bench",
+   "q": "With the full curriculum pasted in, what did the model score out of 10?",
+   "want": "7",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The model scored **7 out of 10** when the full C8 curriculum was pasted in as CSV text.【raw/lectures/lecture-10-notes.md】",
+     "right": true,
+     "calls": [
+      {
+       "tool": "search",
+       "arguments": {
+        "words": "full curriculum pasted model score out of 10"
+       },
+       "characters": 2413
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "raw/lectures/lecture-10-notes.md",
+        "section": "02 More context helps, but doesn't cure it"
+       },
+       "characters": 1377
+      }
+     ],
+     "tokens": 3831
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "group": "bench",
+   "q": "In our notes, whose app forgets what he typed the day before?",
+   "want": "Aarav's",
+   "right": true,
+   "runs": [
+    {
+     "answer": "Aarav’s app is the one that “forgets what he typed the day before.” (See wiki/lectures/lecture-06.md).",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-06.md"
+       },
+       "characters": 6923
+      }
+     ],
+     "tokens": 10763
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "group": "bench",
+   "q": "How many requests per minute does Groq's free tier allow?",
+   "want": "30",
+   "right": true,
+   "runs": [
+    {
+     "answer": "The course notes state that Groq’s free tier permits **30 requests per minute** (about 200 k tokens and 1 000 requests per day). 【wiki/lectures/lecture-05.md】",
+     "right": true,
+     "calls": [
+      {
+       "tool": "read_index",
+       "arguments": {},
+       "characters": 11954
+      },
+      {
+       "tool": "open_page",
+       "arguments": {
+        "path": "wiki/lectures/lecture-05.md"
+       },
+       "characters": 6663
+      }
+     ],
+     "tokens": 10603
     }
    ]
   }
