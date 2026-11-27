@@ -3,7 +3,7 @@ title: Lecture 5, no-code track: Building APIs and backend
 summary: Lecture 5, no-code track (Fri 9 Oct 2026): the Magic Mirror app moves from Google AI Studio into Antigravity; a map of the files, pseudocode, keys in .env, one click traced with Groq, Replicate left to wire.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 5, no-code track: Building APIs and backend

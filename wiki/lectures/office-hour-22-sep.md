@@ -3,7 +3,7 @@ title: Office hour, Tue 22 Sep 2026: Tools change. The foundation stays.
 summary: Office hour (Tue 22 Sep 2026, after Lecture 1, both tracks): how office hours run, an LLM against a world model, the no-code track order, and how domain knowledge gets in as a second brain.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Office hour, Tue 22 Sep 2026: Tools change. The foundation stays.

@@ -3,7 +3,7 @@ title: Lecture 14, no-code track: Building RAG apps
 summary: Lecture 14, no-code track (Sat 21 Nov 2026): the Retrieval Bench's seven stations, an HR helper with six documents, chunks with overlap, metadata and filters; a car manual app with Antigravity, Supabase pgvector and Groq.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 14, no-code track: Building RAG apps

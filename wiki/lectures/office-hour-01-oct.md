@@ -3,7 +3,7 @@ title: Office hour, Thu 1 Oct 2026: When Software Stops Waiting for a Click
 summary: Office hour (Thu 1 Oct 2026, after Lecture 3, both tracks): Stitch questions, splitting a job before picking an LLM, and what an interface is for once you can say what you want (operate, consult, delegate).
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Office hour, Thu 1 Oct 2026: When Software Stops Waiting for a Click

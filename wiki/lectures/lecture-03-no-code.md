@@ -3,7 +3,7 @@ title: Lecture 3, no-code track: PRD to UI design to frontend app
 summary: Lecture 3, no-code track (Sat 26 Sep 2026): one salon's haircut preview from four questions to a flow, a PRD and design.md, screens in Stitch, an Android app from Google AI Studio.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 3, no-code track: PRD to UI design to frontend app

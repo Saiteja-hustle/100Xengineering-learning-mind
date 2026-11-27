@@ -3,7 +3,7 @@ title: Lecture 7, no-code track: Connect backend to database
 summary: Lecture 7, no-code track (Fri 16 Oct 2026): the MERN stack as a restaurant, a salon booking that vanishes on refresh, four tables, a to-do app connected to Supabase from Antigravity in eight steps.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 7, no-code track: Connect backend to database

@@ -3,7 +3,7 @@ title: Lecture 8, no-code track: End to end MVP build and deploy
 summary: Lecture 8, no-code track (Sat 17 Oct 2026): the salon app on Supabase with RLS and CRUD, then live with Git, GitHub and Vercel; two tests, environment variables, appointment 2041.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 8, no-code track: End to end MVP build and deploy

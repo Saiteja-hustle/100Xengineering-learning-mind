@@ -3,7 +3,7 @@ title: Office hour, Thu 15 Oct 2026: Write the Logic Before the Code
 summary: Office hour (Thu 15 Oct 2026, after Lecture 6, both tracks): pseudocode as sequence, selection and repetition; three levels of asking an LLM; Q&A on keys, tables, security and when to start building.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Office hour, Thu 15 Oct 2026: Write the Logic Before the Code

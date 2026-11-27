@@ -3,7 +3,7 @@ title: Office hour, Tue 24 Nov 2026: Your RAG app, part by part.
 summary: Office hour (Tue 24 Nov 2026, after Lecture 14, both tracks): chunk size, when RAG is the wrong tool, what Groq, gte-small, Supabase and pgvector each do, why build the app, and why an off-topic question still got sources (top-k, guardrail).
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Office hour, Tue 24 Nov 2026: Your RAG app, part by part.

@@ -3,7 +3,7 @@ title: Lecture 12, no-code track: Building with tool calling and MCP
 summary: Lecture 12, no-code track (Sat 14 Nov 2026): Priya's AI employee for Northwind Goods, eight tools, the card as a contract, the app holds the brakes; the Google Sheets MCP server in Antigravity, order 1051.
 updated: 2026-11-27
 written_by: Claude (Fable 5.2)
-approved_by:
+approved_by: Siddhant, 2026-11-27
 ---
 
 # Lecture 12, no-code track: Building with tool calling and MCP
