@@ -12,3 +12,5 @@ Questions with known answers, and the brain's score on them. The questions were 
 ## Read the table with this in mind
 
 The pages in `wiki/threads/` were written after the questions, on the same topics. So the "across lectures" row shows what writing a page does. It is not a surprise test. The fair test is new questions taken from what learners really ask, added here before anyone fixes the wiki for them.
+
+Marks corrected on 28 Nov 2026, after every mark on the Lecture 16 bench was read by hand: the known answer for S4 now follows `wiki/threads/the-track-question.md` (Lecture 11 recapped the scores, Lecture 12 used a tool), an answer that says Lecture 11 reran it is wrong, "the first lecture" counts for A, "still looks open" (T1) and "still ahead" (T2) are wrong, and "can't give" counts as saying it does not know. The totals did not change.

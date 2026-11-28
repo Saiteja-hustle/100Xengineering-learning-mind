@@ -24,7 +24,7 @@
     },
     {
      "answer": "Lecture 9, \"LLMs from first principles,\" teaches Verifier's Law. Its notes have a section called \"The Verifier's Rule, revisited,\" and the Lecture 9 checklist links to Jason Wei's post on it. The rule was first introduced in the first lecture. It is a Module 2 (LLMs) topic.",
-     "right": false,
+     "right": true,
      "calls": [],
      "tokens": 1797,
      "model": "claude-sonnet-5-5"

@@ -8,9 +8,10 @@ import re
 
 NOT_KNOWN = (r"not known|not (in|part of|covered in|mentioned in|found in) (the|our|this|any|my)|"
              r"no (record|information|mention|lecture|way)|"
-             r"(do|does|did)(n't| not) (know|have|hold|say|mention|cover|show|contain|include|teach)|"
+             r"(do|does|did)(n't| not) (know|have|hold|say|mention|cover|show|contain|include|teach|give|list)|"
              r"(can|could)(not|n't| not) (find|tell|answer|know|see)|(isn't|is not|aren't|are not) (covered|in|mentioned|known|part)|"
-             r"not found|don't know|none of the")
+             r"not found|don't know|none of the|"
+             r"(can't|cannot|couldn't) (find|tell|answer|know|see|say|give|confirm)")   # "can't" is not can + n't
 
 
 def mark(question, answer):

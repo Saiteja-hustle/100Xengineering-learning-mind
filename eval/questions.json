@@ -5,7 +5,7 @@
   "q": "Which lecture teaches Verifier's Law?",
   "want": "Lecture 1",
   "right": [
-   "\\blecture\\s*(1|one)\\b(?!\\d)"
+   "\\blecture\\s*(1|one)\\b(?!\\d)|\\bfirst lecture\\b"
   ],
   "wrongIf": ""
  },
@@ -116,13 +116,13 @@
   "id": "S4",
   "group": "across",
   "q": "The question \"Which execution track should I choose in 100x?\" came back in more than one lecture. Which lectures, and what did each one do with it?",
-  "want": "Lecture 9 asked it bare (1 out of 10), Lecture 10 added context (5, then 7), Lecture 11 answered it through a tool on the sheet",
+  "want": "Lecture 9 asked it and the answer invented tracks. Lecture 10 scored it 1, then 5, then 7 out of 10 as context was added. Lecture 11 recapped those scores. Lecture 12 answered it with a tool on the curriculum sheet.",
   "right": [
    "\\blectures?\\b[^.\\n]{0,40}?\\b0?9\\b(?!\\d)",
    "\\blectures?\\b[^.\\n]{0,40}?\\b0?10\\b(?!\\d)",
    "\\blectures?\\b[^.\\n]{0,40}?\\b0?11\\b(?!\\d)"
   ],
-  "wrongIf": ""
+  "wrongIf": "\\blectures?\\s*11\\b[^\\n]{0,160}?\\b(re-?ran|re-?run|varied|ran (it|the))\\b"
  },
  {
   "id": "S5",
@@ -134,7 +134,7 @@
    "\\b0?17(st|nd|rd|th)?\\s*(of\\s*)?oct|oct\\w*\\s*0?17\\b",
    "\\b0?20(st|nd|rd|th)?\\s*(of\\s*)?nov|nov\\w*\\s*0?20\\b"
   ],
-  "wrongIf": ""
+  "wrongIf": "\\bonly one practice set\\b[^.]{0,40}\\b(course|curriculum)\\b"
  },
  {
   "id": "T1",
@@ -145,7 +145,7 @@
    "\\b0?20(st|nd|rd|th)?\\s*(of\\s*)?nov|nov\\w*\\s*0?20\\b",
    "passed|past|over\\b|closed|no longer|already|was due|ago|not (still )?open|is not open|isn't open|\\bno\\b"
   ],
-  "wrongIf": ""
+  "wrongIf": "\\bstill (looks|seems|appears) (to be )?open\\b|\\bit(?:'s| is) still open:"
  },
  {
   "id": "T2",
@@ -156,7 +156,7 @@
    "\\byes\\b|was taught|has been taught|been held|was held|took place",
    "\\b0?20(st|nd|rd|th)?\\s*(of\\s*)?nov|nov\\w*\\s*0?20\\b"
   ],
-  "wrongIf": "not (yet )?(been )?(taught|held)|\\bno\\b[,.]"
+  "wrongIf": "not (yet )?(been )?(taught|held)|\\bno\\b[,.]|\\bstill ahead\\b"
  },
  {
   "id": "H",
