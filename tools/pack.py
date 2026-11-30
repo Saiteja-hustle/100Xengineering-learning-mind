@@ -43,9 +43,8 @@ def sections(body):
     return out
 
 
-def main():
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    site = os.path.abspath(args[0] if args else os.path.join(ROOT, "..", "100x-curriculum"))
+def load_pages():
+    """Every page the address serves: index.md, the wiki, then raw/. The MCP server (server.py) reads the same list."""
     files = ["index.md"] + sorted(glob.glob("wiki/*/*.md", root_dir=ROOT)) + sorted(glob.glob("raw/**/*.md", root_dir=ROOT, recursive=True))
     pages = []
     for rel in files:
@@ -56,6 +55,13 @@ def main():
         meta, body = (m.group(1), m.group(2)) if m else ("", text)
         title = (re.search(r"^title: (.*)$", meta, re.M) or [None, rel])[1]
         pages.append({"path": rel.replace(os.sep, "/"), "title": title, "meta": meta, "sections": sections(body)})
+    return pages
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    site = os.path.abspath(args[0] if args else os.path.join(ROOT, "..", "100x-curriculum"))
+    pages = load_pages()
     try:
         commit = subprocess.check_output(["git", "-C", ROOT, "rev-parse", "--short", "HEAD"], text=True).strip()
     except Exception:

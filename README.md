@@ -71,10 +71,12 @@ A page goes into `raw/` when it is published, the curriculum map links to it, it
 The address:
 
 ```
-https://100x-curriculum.vercel.app/api/brain
+https://100x-brain.fastmcp.app/mcp
 ```
 
-It has three tools, all read only: `read_index`, `open_page` and `search`. It serves exactly the files in this folder, packed by `tools/pack.py`.
+It has three tools, all read only: `read_index`, `open_page` and `search`. The same brain as plain text, for a chat that opens a pasted link instead of connecting: `https://100x-brain.fastmcp.app/` (the index), `/?page=wiki/threads/schedule.md`, `/?q=some+words`.
+
+`server.py` is the server. It reads the files in this folder when it starts. It runs on FastMCP Gateway (horizon.prefect.io, entrypoint `server.py:mcp`), which redeploys on every push to `main`: what is on `main` is what the address serves, about a minute later. Run it locally with `pip install -r requirements.txt` and `python3 server.py` (http://localhost:8000/mcp).
 
 Your own brain does not copy the course notes. It keeps your files, and asks this one about the course.
 
@@ -88,7 +90,7 @@ Your own brain does not copy the course notes. It keeps your files, and asks thi
 python3 tools/ingest.py      # take in new and changed course pages
 python3 tools/lint.py        # check every wiki page against the rules, rebuild index.md
 python3 eval/run.py brain    # score the 17 questions again
-python3 tools/pack.py        # pack the approved pages for the address
+git push                     # the address redeploys from main
 ```
 
 `ingest.py` needs the course site's repo next to this one, and `pip install beautifulsoup4`. A second run on an unchanged site changes nothing.
