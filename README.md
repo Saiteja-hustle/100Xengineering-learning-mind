@@ -42,7 +42,8 @@ If the answer is not there, it says "not known" and the question goes into `gaps
 | `wiki/` | Pages written from the sources: `lectures/`, `concepts/`, `threads/`, `how-to/`, `course/` | An LLM, approved by a person |
 | `decisions/` | Why the course is taught the way it is. One dated file per decision | A person |
 | `eval/` | Questions with known answers, and the score after each change | A person writes the questions |
-| `tools/` | `ingest.py` copies pages into `raw/`. `lint.py` checks every wiki page and rebuilds `index.md`. `pack.py` packs the pages for the address | A person |
+| `tools/` | `ingest.py` copies pages into `raw/`. `lint.py` checks every wiki page and rebuilds `index.md`. `pack.py` cuts pages into sections for the server (it can still write the old packed file) | A person |
+| `server.py`, `requirements.txt` | The address: a FastMCP server over these files, redeployed on every push to `main` | A person |
 
 ## The rules, in short
 
@@ -76,7 +77,9 @@ https://100x-brain.fastmcp.app/mcp
 
 It has three tools, all read only: `read_index`, `open_page` and `search`. The same brain as plain text, for a chat that opens a pasted link instead of connecting: `https://100x-brain.fastmcp.app/` (the index), `/?page=wiki/threads/schedule.md`, `/?q=some+words`.
 
-`server.py` is the server. It reads the files in this folder when it starts. It runs on FastMCP Gateway (horizon.prefect.io, entrypoint `server.py:mcp`), which redeploys on every push to `main`: what is on `main` is what the address serves, about a minute later. Run it locally with `pip install -r requirements.txt` and `python3 server.py` (http://localhost:8000/mcp).
+`server.py` is the server. It reads the files in this folder when it starts. It runs on FastMCP Gateway (horizon.prefect.io, entrypoint `server.py:mcp`), which redeploys on every push to `main`: what is on `main` is what the address serves, two to three minutes later. The old address, `https://100x-curriculum.vercel.app/api/brain`, forwards here. Run it locally with `pip install -r requirements.txt` and `python3 server.py` (http://localhost:8000/mcp).
+
+What the address records: every call is sent to the course's PostHog project as a `brain_call` event (tagged `site: 100x-brain`) with the tool, the search words or the page opened, what came back (`found`, `hits`, `top_paths`), whether it came through an MCP connection or a pasted link (`via`), and the app's name (`client`, `user_agent`). No names and no IP addresses. Searches with `found = false` are questions the brain could not answer: read them before adding pages. Set `POSTHOG_KEY=off` to turn it off; it is off on localhost.
 
 Your own brain does not copy the course notes. It keeps your files, and asks this one about the course.
 
