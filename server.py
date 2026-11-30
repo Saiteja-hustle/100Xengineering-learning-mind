@@ -199,8 +199,9 @@ LINK = re.compile(r"\]\((?:\.\./|\./)*((?:wiki|raw)/[^)\s#]+)(#[^)\s]*)?\)")
 
 @mcp.custom_route("/", methods=["GET"])
 async def readable(request: Request) -> PlainTextResponse:
-    proto = request.headers.get("x-forwarded-proto", request.url.scheme)
-    base = "%s://%s/" % (proto, request.headers.get("host", request.url.netloc))
+    host = request.headers.get("host", request.url.netloc)
+    proto = "http" if host.split(":")[0] in ("localhost", "127.0.0.1") else "https"   # the gateway does not pass the scheme on
+    base = "%s://%s/" % (proto, host)
 
     def link(path, sec=""):
         return base + "?page=" + quote(path, safe="") + ("&section=" + quote(sec, safe="") if sec else "")
