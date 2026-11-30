@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pack the brain into one file for its address (the course site's /api/brain).
+"""Pack the brain into one file for its address (the old /api/brain on the course site; the address is now server.py).
 
     python3 tools/pack.py                    # writes ../100x-curriculum/api/_brain.mjs
     python3 tools/pack.py /path/to/site

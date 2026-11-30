@@ -28,7 +28,7 @@ MODEL = os.environ.get("MODEL", "sonnet")
 SYSTEM = "Answer the question you are given."
 WORKERS = int(os.environ.get("WORKERS", "5"))
 EMPTY = tempfile.mkdtemp(prefix="brain-eval-")   # sessions start in an empty folder
-BRAIN = os.environ.get("BRAIN_URL", "https://100x-curriculum.vercel.app/api/brain")
+BRAIN = os.environ.get("BRAIN_URL", "https://100x-brain.fastmcp.app/mcp")
 RUNS, ROUNDS = int(os.environ.get("RUNS", "3")), 8
 TODAY = "Today is Fri 27 Nov 2026."
 ASK = "Question about the 100xEngineers Cohort 8 course: "
