@@ -181,7 +181,7 @@ def _send(body):
 
 
 def track(props):
-    """Print the call to the server log and send it to PostHog in the background, so the answer never waits."""
+    """Print the call to the server log and send it to PostHog. The answer waits at most 2 seconds for that."""
     props = {k: v for k, v in props.items() if v not in (None, "", [])}
     print("brain-call", json.dumps(props, ensure_ascii=False), flush=True)
     if POSTHOG_KEY == "off" or props.get("host", "").startswith(("localhost", "127.")):
@@ -189,7 +189,9 @@ def track(props):
     props.update({"site": "100x-brain", "commit": COMMIT or None, "$process_person_profile": False})
     body = {"api_key": POSTHOG_KEY, "event": "brain_call", "distinct_id": "100x-brain-anon", "properties": props,
             "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat()}
-    threading.Thread(target=_send, args=(body,), daemon=True).start()
+    t = threading.Thread(target=_send, args=(body,), daemon=True)
+    t.start()
+    t.join(2)   # wait up to 2 seconds: a short answer used to go out before the event did, and the event was lost
 
 
 def caller(ctx):
