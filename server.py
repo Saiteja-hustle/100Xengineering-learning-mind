@@ -268,6 +268,8 @@ async def readable(request: Request) -> PlainTextResponse:
 
     page, q = request.query_params.get("page"), request.query_params.get("q")
     who = {"via": "link", "user_agent": request.headers.get("user-agent", "")[:200], "host": host}
+    if request.query_params.get("from"):   # a page of ours says which one it is, such as from=brain-map (the 3D map on the course site)
+        who["from"] = request.query_params["from"][:40]
     if page:
         sec = request.query_params.get("section", "")[:200]
         ok, body = open_one(page[:300], sec)
